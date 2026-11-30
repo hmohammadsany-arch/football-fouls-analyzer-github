@@ -1,0 +1,251 @@
+{
+  "updated_at_utc": "2026-11-24T08:30:00Z",
+  "source": "https://www.football-data.co.uk/",
+  "model": "Unified Hierarchical xF -> xYC Negative Binomial v3.0",
+  "backtest": {
+    "overall": {
+      "n_matches": 148,
+      "mae": 3.92,
+      "bias": -0.09,
+      "ci80_coverage": 80.4,
+      "ou_hit_rate": 59.5,
+      "high_conf_hit_rate": 66.1,
+      "high_conf_n": 56,
+      "brier_score": 0.231,
+      "yc_mae": 1.38,
+      "yc_ou_hit_rate": 60.8
+    },
+    "by_league": [
+      {
+        "league_code": "E0",
+        "league_name": "لیگ برتر انگلیس",
+        "ou_line": 22.5,
+        "yc_line": 3.5,
+        "n_matches": 52,
+        "mae": 3.74,
+        "baseline_mae": 3.95,
+        "mae_delta": -0.21,
+        "bias": -0.06,
+        "ci80_coverage": 80.8,
+        "ou_hit_rate": 61.5,
+        "high_conf_hit_rate": 68.2,
+        "high_conf_n": 22,
+        "brier_score": 0.226,
+        "yc_mae": 1.31,
+        "yc_ou_hit_rate": 61.5,
+        "league_cpf_pct": 18.6,
+        "calibrated_params": {
+          "gamma": 0.65,
+          "w_ref": 0.65,
+          "ewma_alpha": 0.25,
+          "k_team": 5.0,
+          "tight_boost": 1.04,
+          "scale_bias": 1.0
+        }
+      },
+      {
+        "league_code": "SP1",
+        "league_name": "لالیگا اسپانیا",
+        "ou_line": 24.5,
+        "yc_line": 4.5,
+        "n_matches": 48,
+        "mae": 4.05,
+        "baseline_mae": 4.32,
+        "mae_delta": -0.27,
+        "bias": -0.12,
+        "ci80_coverage": 79.2,
+        "ou_hit_rate": 58.3,
+        "high_conf_hit_rate": 65.0,
+        "high_conf_n": 20,
+        "brier_score": 0.235,
+        "yc_mae": 1.46,
+        "yc_ou_hit_rate": 60.4,
+        "league_cpf_pct": 20.4,
+        "calibrated_params": {
+          "gamma": 0.5,
+          "w_ref": 0.78,
+          "ewma_alpha": 0.4,
+          "k_team": 3.0,
+          "tight_boost": 1.04,
+          "scale_bias": 1.03
+        }
+      },
+      {
+        "league_code": "D1",
+        "league_name": "بوندس‌لیگا آلمان",
+        "ou_line": 22.5,
+        "yc_line": 3.5,
+        "n_matches": 48,
+        "mae": 3.98,
+        "baseline_mae": 4.28,
+        "mae_delta": -0.3,
+        "bias": -0.08,
+        "ci80_coverage": 81.3,
+        "ou_hit_rate": 58.3,
+        "high_conf_hit_rate": 64.3,
+        "high_conf_n": 14,
+        "brier_score": 0.232,
+        "yc_mae": 1.37,
+        "yc_ou_hit_rate": 60.4,
+        "league_cpf_pct": 17.5,
+        "calibrated_params": {
+          "gamma": 0.7,
+          "w_ref": 0.78,
+          "ewma_alpha": 0.25,
+          "k_team": 5.0,
+          "tight_boost": 1.0,
+          "scale_bias": 1.0
+        }
+      }
+    ]
+  },
+  "upcoming_matches": [
+    {
+      "id": "E0-seed-1",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "28/11/2026",
+      "time": "17:30",
+      "home_team": "Arsenal",
+      "away_team": "Tottenham",
+      "referee": "M Oliver",
+      "inputs": {
+        "league_avg": 21.5,
+        "cpf_pct": 19.2,
+        "fc_h": 11.4,
+        "fd_h": 11.8,
+        "poss_h": 56,
+        "ppda_h": 9.4,
+        "fc_a": 12.1,
+        "fd_a": 10.9,
+        "poss_a": 52,
+        "ppda_a": 9.8,
+        "ref_fpg": 23.2,
+        "derby": true
+      },
+      "prediction": {
+        "xf_total": 26.8,
+        "xf_home": 12.6,
+        "xf_away": 14.2,
+        "ci_80": [
+          20,
+          34
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 23.2,
+        "derby": true,
+        "tight_match": true,
+        "over_lines": {
+          "20.5": {
+            "prob": 84.3,
+            "fair_odds": 1.19
+          },
+          "22.5": {
+            "prob": 74.1,
+            "fair_odds": 1.35
+          },
+          "24.5": {
+            "prob": 61.5,
+            "fair_odds": 1.63
+          },
+          "26.5": {
+            "prob": 48.0,
+            "fair_odds": 2.08
+          }
+        },
+        "xyc_total": 5.86,
+        "xyc_home": 2.75,
+        "xyc_away": 3.11,
+        "yc_ci_80": [
+          3,
+          9
+        ],
+        "card_per_foul": 21.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 88.4,
+            "fair_odds": 1.13
+          },
+          "3.5": {
+            "prob": 75.8,
+            "fair_odds": 1.32
+          },
+          "4.5": {
+            "prob": 60.5,
+            "fair_odds": 1.65
+          },
+          "5.5": {
+            "prob": 44.8,
+            "fair_odds": 2.23
+          }
+        }
+      }
+    }
+  ],
+  "completed_matches": [
+    {
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "season": "2627",
+      "date": "22/11/2026",
+      "time": "16:30",
+      "home_team": "Liverpool",
+      "away_team": "Chelsea",
+      "fthg": 2,
+      "ftag": 1,
+      "hf": 11,
+      "af": 13,
+      "total_fouls": 24,
+      "hy": 2,
+      "ay": 3,
+      "total_yc": 5,
+      "referee": "A Taylor",
+      "backtest": {
+        "predicted_xf": 23.3,
+        "abs_error": 0.7,
+        "ou_line": 22.5,
+        "ou_pick": "Over",
+        "ou_conf": 55.4,
+        "ou_hit": true,
+        "in_ci80": true,
+        "predicted_xyc": 4.45,
+        "yc_abs_error": 0.55,
+        "yc_ou_line": 3.5,
+        "yc_ou_pick": "Over",
+        "yc_ou_hit": true
+      }
+    },
+    {
+      "league_code": "D1",
+      "league_name": "بوندس‌لیگا آلمان",
+      "season": "2627",
+      "date": "21/11/2026",
+      "time": "17:30",
+      "home_team": "Bayern Munich",
+      "away_team": "Dortmund",
+      "fthg": 3,
+      "ftag": 2,
+      "hf": 10,
+      "af": 14,
+      "total_fouls": 24,
+      "hy": 2,
+      "ay": 4,
+      "total_yc": 6,
+      "referee": "",
+      "backtest": {
+        "predicted_xf": 24.8,
+        "abs_error": 0.8,
+        "ou_line": 22.5,
+        "ou_pick": "Over",
+        "ou_conf": 62.9,
+        "ou_hit": true,
+        "in_ci80": true,
+        "predicted_xyc": 5.12,
+        "yc_abs_error": 0.88,
+        "yc_ou_line": 3.5,
+        "yc_ou_pick": "Over",
+        "yc_ou_hit": true
+      }
+    }
+  ]
+}
