@@ -1,0 +1,11 @@
+{
+  "appId": "com.fouls.analyzer",
+  "appName": "تحلیلگر خطا و کارت زرد",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
