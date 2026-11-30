@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1220">
+  <title>تحلیلگر خطا و کارت زرد فوتبال (xF + xYC)</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #131c31;
+      --surface-2: #1b2742;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --accent: #10b981;
+      --warn: #f59e0b;
+      --danger: #f43f5e;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+      line-height: 1.55;
+      padding-bottom: 84px;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 18, 32, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: calc(12px + env(safe-area-inset-top)) 16px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header h1 { margin: 0; font-size: 16px; font-weight: 700; }
+    header .badge {
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.16);
+      color: #fcd34d;
+      font-weight: 600;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 14px; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 10px; scrollbar-width: none; }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .chip.active { background: var(--primary); color: #082f49; border-color: var(--primary); font-weight: 700; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .match-head { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); margin-bottom: 8px; gap: 6px; }
+    .tag-derby { background: rgba(244, 63, 94, 0.16); color: #fda4af; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+    .tag-tight { background: rgba(245, 158, 11, 0.16); color: #fcd34d; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+    .tag-hit { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+    .tag-miss { background: rgba(244, 63, 94, 0.16); color: #fda4af; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
+    .teams-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+    .team-name { font-size: 15px; font-weight: 700; }
+    .dual-pills { display: flex; gap: 6px; }
+    .xf-pill {
+      background: rgba(16, 185, 129, 0.15);
+      color: #6ee7b7;
+      padding: 5px 10px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      text-align: center;
+      min-width: 68px;
+    }
+    .xyc-pill {
+      background: rgba(245, 158, 11, 0.16);
+      color: #fcd34d;
+      padding: 5px 10px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      text-align: center;
+      min-width: 68px;
+    }
+    .metrics-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
+    .metric-box { background: var(--surface-2); border-radius: 10px; padding: 8px 8px; text-align: center; }
+    .metric-lbl { font-size: 11px; color: var(--muted); }
+    .metric-val { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; margin-top: 2px; }
+    .lines-lbl { font-size: 11px; color: var(--muted); margin: 6px 0 4px; }
+    .lines-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 8px; }
+    .line-box { background: rgba(56, 189, 248, 0.08); border: 1px solid var(--border); border-radius: 8px; padding: 5px 3px; text-align: center; font-size: 11px; }
+    .line-box b { display: block; font-size: 12px; color: var(--primary); font-variant-numeric: tabular-nums; }
+    .line-box.yc { background: rgba(245, 158, 11, 0.08); }
+    .line-box.yc b { color: #fcd34d; }
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      background: var(--surface-2);
+      color: var(--primary);
+      margin-top: 4px;
+    }
+    .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .field { display: flex; flex-direction: column; gap: 4px; }
+    .field label { font-size: 12px; color: var(--muted); }
+    .field input, .field select {
+      width: 100%;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 9px 10px;
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+    .section-title { font-size: 14px; font-weight: 700; margin: 14px 0 8px; color: var(--primary); }
+    .kpi-hero-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 12px; }
+    .kpi-card { background: var(--surface-2); border-radius: 12px; padding: 10px; text-align: center; }
+    .kpi-card .big { font-size: 20px; font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
+    .bar-wrap { width: 100%; overflow: hidden; margin-top: 8px; }
+    table.bt-table { width: 100%; border-collapse: collapse; font-size: 11px; }
+    table.bt-table th, table.bt-table td { padding: 8px 4px; text-align: center; border-bottom: 1px solid var(--border); font-variant-numeric: tabular-nums; }
+    table.bt-table th { color: var(--muted); font-weight: 600; }
+    table.bt-table td:first-child, table.bt-table th:first-child { text-align: right; }
+    nav.bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(19, 28, 49, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      padding: 8px 4px calc(10px + env(safe-area-inset-bottom));
+      z-index: 30;
+    }
+    nav.bottom-nav button {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 8px 2px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    nav.bottom-nav button.active { background: rgba(56, 189, 248, 0.14); color: var(--primary); }
+    .ref-link { color: var(--primary); text-decoration: none; }
+    .status-note { font-size: 11px; color: var(--muted); text-align: center; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>تحلیلگر خطا و کارت زرد (xF + xYC)</h1>
+    <span class="badge">v3.0 Unified</span>
+  </header>
+
+  <main>
+    <!-- Tab 1: Upcoming Fixtures -->
+    <section id="tab-fixtures" class="tab-panel active">
+      <div class="chips" id="league-chips-up"></div>
+      <div class="status-note" id="data-status">در حال بارگذاری داده‌ها...</div>
+      <div id="upcoming-list"></div>
+    </section>
+
+    <!-- Tab 2: Completed Matches -->
+    <section id="tab-completed" class="tab-panel">
+      <div class="chips" id="league-chips-done"></div>
+      <div id="completed-list"></div>
+    </section>
+
+    <!-- Tab 3: Model Accuracy & Backtest -->
+    <section id="tab-accuracy" class="tab-panel">
+      <div class="card">
+        <div class="section-title" style="margin-top:0">عملکرد خارج‌ازنمونه مدل (xF و xYC)</div>
+        <div class="kpi-hero-2">
+          <div class="kpi-card">
+            <div class="metric-lbl">MAE خطاها (xF)</div>
+            <div class="big" id="bt-mae" style="color:var(--primary)">-</div>
+            <div class="metric-lbl" id="bt-n">بر اساس ۰ بازی</div>
+          </div>
+          <div class="kpi-card">
+            <div class="metric-lbl">دقت Over/Under خطا</div>
+            <div class="big" id="bt-ou">-</div>
+            <div class="metric-lbl" id="bt-hi">سیگنال ≥۶۰٪: -</div>
+          </div>
+          <div class="kpi-card">
+            <div class="metric-lbl">MAE کارت زرد (xYC)</div>
+            <div class="big" id="bt-yc-mae" style="color:var(--warn)">-</div>
+            <div class="metric-lbl" id="bt-ci">پوشش بازه ۸۰٪: -</div>
+          </div>
+          <div class="kpi-card">
+            <div class="metric-lbl">دقت Over/Under کارت زرد</div>
+            <div class="big" id="bt-yc-ou" style="color:var(--warn)">-</div>
+            <div class="metric-lbl" id="bt-brier">Brier خطا: -</div>
+          </div>
+        </div>
+        <div class="section-title">مقایسه پیش‌بینی xF (آبی) در برابر خطای واقعی (سبز)</div>
+        <div class="bar-wrap" id="bt-chart-wrap"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-title" style="margin-top:0">دقت مدل به تفکیک لیگ (xF و xYC)</div>
+        <div style="overflow-x:auto">
+          <table class="bt-table">
+            <thead>
+              <tr><th>لیگ</th><th>MAE خطا</th><th>O/U خطا</th><th>MAE کارت</th><th>O/U کارت</th></tr>
+            </thead>
+            <tbody id="bt-league-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title" style="margin-top:0">ضرایب بهینه‌شده خودکار هر لیگ</div>
+        <div style="overflow-x:auto">
+          <table class="bt-table">
+            <thead>
+              <tr><th>لیگ</th><th>تغییر MAE</th><th>مالکیت (γ)</th><th>داور</th><th>کارت/خطا</th></tr>
+            </thead>
+            <tbody id="bt-params-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="section-title">ممیزی بازی‌به‌بازی</div>
+      <div id="bt-audit-list"></div>
+    </section>
+
+    <!-- Tab 4: Manual Calculator -->
+    <section id="tab-calc" class="tab-panel">
+      <div class="card">
+        <div class="kpi-hero-2">
+          <div class="kpi-card">
+            <div class="metric-lbl">خطای مورد انتظار (xF)</div>
+            <div class="big" id="c-total">22.4</div>
+            <div class="metric-lbl" id="c-split">میزبان ۱۰.۴ / میهمان ۱۲.۰</div>
+          </div>
+          <div class="kpi-card">
+            <div class="metric-lbl">کارت زرد مورد انتظار (xYC)</div>
+            <div class="big" id="c-xyc" style="color:var(--warn)">4.14</div>
+            <div class="metric-lbl" id="c-xyc-split">میزبان ۱.۹ / میهمان ۲.۲</div>
+          </div>
+          <div class="kpi-card">
+            <div class="metric-lbl" id="c-over-lbl">بالای ۲۲.۵ خطا</div>
+            <div class="big" id="c-over" style="color:var(--primary)">47.2%</div>
+            <div class="metric-lbl" id="c-odds">ضریب: ۲.۱۲</div>
+          </div>
+          <div class="kpi-card">
+            <div class="metric-lbl" id="c-yc-over-lbl">بالای ۳.۵ کارت زرد</div>
+            <div class="big" id="c-yc-over" style="color:var(--warn)">58.0%</div>
+            <div class="metric-lbl" id="c-yc-odds">ضریب: ۱.۷۲</div>
+          </div>
+        </div>
+        <div class="bar-wrap" id="nb-svg-wrap"></div>
+      </div>
+
+      <div class="card">
+        <div class="section-title" style="margin-top:0">تنظیمات لیگ، داور و نسبت کارت به خطا</div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="f-league">میانگین خطای لیگ</label>
+            <select id="f-league">
+              <option value="21.5">لیگ برتر انگلیس (21.5)</option>
+              <option value="21.9">بوندس‌لیگا آلمان (21.9)</option>
+              <option value="23.2">لیگ ۱ فرانسه (23.2)</option>
+              <option value="23.8">سری آ ایتالیا (23.8)</option>
+              <option value="24.6">لالیگا اسپانیا (24.6)</option>
+              <option value="26.5">لیگ پرتغال (26.5)</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-ref">میانگین سوت داور (FPG)</label><input id="f-ref" type="number" step="0.1" value="22.5"></div>
+          <div class="field"><label for="f-cpf">نسبت کارت به خطای داور/لیگ (٪)</label><input id="f-cpf" type="number" step="0.5" value="18.5"></div>
+          <div class="field"><label for="f-line">خط هدف خطا (O/U)</label><input id="f-line" type="number" step="0.5" value="22.5"></div>
+          <div class="field"><label for="f-ycline">خط هدف کارت زرد (O/U)</label><input id="f-ycline" type="number" step="0.5" value="3.5"></div>
+          <div class="field">
+            <label for="f-ctx">بافت و حساسیت بازی</label>
+            <select id="f-ctx">
+              <option value="1.00">عادی (×1.00)</option>
+              <option value="1.06">حساس / سقوط و قهرمانی (×1.06)</option>
+              <option value="1.12">دربی پرخصومت (×1.12)</option>
+              <option value="0.92">تشریفاتی (×0.92)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-venue">شرایط میزبانی</label>
+            <select id="f-venue">
+              <option value="crowd">ورزشگاه با تماشاگر</option>
+              <option value="neutral">بی‌طرف / بدون تماشاگر</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-temp">دمای هوا (°C)</label><input id="f-temp" type="number" step="1" value="18"></div>
+        </div>
+
+        <div class="section-title">آمار تیم میزبان</div>
+        <div class="form-grid">
+          <div class="field"><label for="h-fc">خطای ارتکابی (FC)</label><input id="h-fc" type="number" step="0.1" value="10.8"></div>
+          <div class="field"><label for="h-fd">خطای گرفته (FD)</label><input id="h-fd" type="number" step="0.1" value="11.2"></div>
+          <div class="field"><label for="h-poss">مالکیت / برتری (٪)</label><input id="h-poss" type="number" step="1" value="54"></div>
+          <div class="field"><label for="h-ppda">شاخص پرسینگ (PPDA)</label><input id="h-ppda" type="number" step="0.1" value="10.5"></div>
+        </div>
+
+        <div class="section-title">آمار تیم میهمان</div>
+        <div class="form-grid">
+          <div class="field"><label for="a-fc">خطای ارتکابی (FC)</label><input id="a-fc" type="number" step="0.1" value="11.6"></div>
+          <div class="field"><label for="a-fd">خطای گرفته (FD)</label><input id="a-fd" type="number" step="0.1" value="10.5"></div>
+          <div class="field"><label for="a-poss">مالکیت / برتری (٪)</label><input id="a-poss" type="number" step="1" value="48"></div>
+          <div class="field"><label for="a-ppda">شاخص پرسینگ (PPDA)</label><input id="a-ppda" type="number" step="0.1" value="11.8"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 5: Methodology -->
+    <section id="tab-guide" class="tab-panel">
+      <div class="card">
+        <div class="section-title" style="margin-top:0">مدل سلسله‌مراتبی دومرحله‌ای (xF → xYC)</div>
+        <p style="font-size:13px; color:var(--muted)">
+          داده‌های واقعی از <a class="ref-link" href="https://www.football-data.co.uk/" target="_blank">football-data.co.uk</a> هر ۶ ساعت دریافت می‌شوند. ابتدا خطای مورد انتظار هر تیم (<b>xF</b>) با ضرایب کالیبره‌شده همان لیگ محاسبه می‌شود، سپس در مرحله دوم با ضرب <b>xF</b> در نسبت کارت به خطای لیگ، داور (با انقباض بیزی) و شدت خطای هر تیم، <b>کارت زرد مورد انتظار (xYC)</b> و احتمالات Over/Under آن با توزیع دوجمله‌ای منفی برآورد می‌گردد.
+        </p>
+        <ul style="font-size:13px; padding-right:18px; color:var(--text)">
+          <li><b>نرمال‌سازی زمان بدون توپ:</b> (<a class="ref-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8607766/" target="_blank">PMC8607766</a>)</li>
+          <li><b>اثر میزبانی و تماشاگران:</b> (<a class="ref-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8566522/" target="_blank">PMC8566522</a>)</li>
+          <li><b>دما، داور و مقطع فصل:</b> (<a class="ref-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12131515/" target="_blank">PMC12131515</a>)</li>
+          <li><b>توزیع دوجمله‌ای منفی:</b> (<a class="ref-link" href="https://arxiv.org/html/2112.13001v3" target="_blank">arXiv:2112.13001v3</a>)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button type="button" class="active" data-tab="tab-fixtures">پیش‌رو</button>
+    <button type="button" data-tab="tab-completed">انجام‌شده</button>
+    <button type="button" data-tab="tab-accuracy">دقت مدل</button>
+    <button type="button" data-tab="tab-calc">ماشین‌حساب</button>
+    <button type="button" data-tab="tab-guide">علمی</button>
+  </nav>
+
+  <script>
+    const DATA_URLS = [
+      './data/matches.json',
+      'https://cdn.jsdelivr.net/gh/hmohammadsany-arch/bar@main/www/data/matches.json',
+      'https://raw.githubusercontent.com/hmohammadsany-arch/bar/main/www/data/matches.json'
+    ];
+
+    let upcomingMatches = [];
+    let completedMatches = [];
+    let backtestData = null;
+    let activeUpLeague = 'ALL';
+    let activeDoneLeague = 'ALL';
+
+    function logGamma(z) {
+      const g = 7;
+      const p = [0.99999999999980993, 676.5203681218851, -1259.1392167224028,
+        771.32342877765313, -176.61502916214059, 12.507343278686905,
+        -0.13857109526572012, 9.9843695780195716e-6, 1.5056327351493116e-7];
+      if (z < 0.5) return Math.log(Math.PI / Math.sin(Math.PI * z)) - logGamma(1 - z);
+      z -= 1;
+      let x = p[0];
+      for (let i = 1; i < g + 2; i++) x += p[i] / (z + i);
+      const t = z + g + 0.5;
+      return 0.5 * Math.log(2 * Math.PI) + (z + 0.5) * Math.log(t) - t + Math.log(x);
+    }
+    function nbPmf(k, mu, r) {
+      const p = r / (r + mu);
+      const logC = logGamma(k + r) - logGamma(r) - logGamma(k + 1);
+      return Math.exp(logC + r * Math.log(p) + k * Math.log(1 - p));
+    }
+
+    function runCalc() {
+      const lgAvg = parseFloat(document.getElementById('f-league').value) || 22.0;
+      const refFpg = parseFloat(document.getElementById('f-ref').value) || lgAvg;
+      const cpf = Math.max(0.08, Math.min(0.35, (parseFloat(document.getElementById('f-cpf').value) || 18.5) / 100));
+      const line = parseFloat(document.getElementById('f-line').value) || 22.5;
+      const ycLine = parseFloat(document.getElementById('f-ycline').value) || 3.5;
+      const ctxMult = parseFloat(document.getElementById('f-ctx').value) || 1.0;
+      const venue = document.getElementById('f-venue').value;
+      const tempC = parseFloat(document.getElementById('f-temp').value) || 18;
+
+      const fcH = parseFloat(document.getElementById('h-fc').value) || 11.0;
+      const fdH = parseFloat(document.getElementById('h-fd').value) || 11.0;
+      const possH = Math.min(0.75, Math.max(0.25, (parseFloat(document.getElementById('h-poss').value) || 50) / 100));
+      const ppdaH = parseFloat(document.getElementById('h-ppda').value) || 11.5;
+
+      const fcA = parseFloat(document.getElementById('a-fc').value) || 11.0;
+      const fdA = parseFloat(document.getElementById('a-fd').value) || 11.0;
+      const possA = Math.min(0.75, Math.max(0.25, (parseFloat(document.getElementById('a-poss').value) || 50) / 100));
+      const ppdaA = parseFloat(document.getElementById('a-ppda').value) || 11.5;
+
+      const muTeam = lgAvg / 2.0;
+      const expPossH = Math.min(0.72, Math.max(0.28, (possH / (possH + possA)) + (venue === 'crowd' ? 0.02 : 0)));
+      const expPossA = 1.0 - expPossH;
+
+      const fcNormH = fcH * (0.50 / (1 - possH));
+      const fdNormA = fdA * (0.50 / possA);
+      const fcNormA = fcA * (0.50 / (1 - possA));
+      const fdNormH = fdH * (0.50 / possH);
+
+      const gamma = 0.70;
+      const baseH = ((fcNormH * fdNormA) / muTeam) * Math.pow((1 - expPossH) / 0.50, gamma);
+      const baseA = ((fcNormA * fdNormH) / muTeam) * Math.pow((1 - expPossA) / 0.50, gamma);
+
+      const refShrunk = (12 * refFpg + 10 * lgAvg) / 22;
+      const mRef = Math.pow(refShrunk / lgAvg, 0.78);
+      const mPressH = Math.max(0.88, Math.min(1.12, Math.exp(0.02 * (11.5 - ppdaH))));
+      const mPressA = Math.max(0.88, Math.min(1.12, Math.exp(0.02 * (11.5 - ppdaA))));
+      const mVenH = venue === 'crowd' ? 0.96 : 1.00;
+      const mVenA = venue === 'crowd' ? 1.04 : 1.00;
+      const mEnv = tempC <= 20 ? 1.00 : (tempC <= 25 ? 0.97 : (tempC <= 30 ? 0.91 : 0.89));
+
+      const lamH = baseH * mRef * mPressH * mVenH * ctxMult * mEnv;
+      const lamA = baseA * mRef * mPressA * mVenA * ctxMult * mEnv;
+      const total = lamH + lamA;
+      const rDisp = ctxMult >= 1.10 ? 42 : 52;
+
+      const ycHeat = ctxMult >= 1.10 ? 1.14 : (ctxMult >= 1.05 ? 1.05 : 1.00);
+      const xycH = lamH * cpf * ycHeat;
+      const xycA = lamA * cpf * ycHeat;
+      const totalXyc = xycH + xycA;
+      const rYc = ctxMult >= 1.10 ? 9 : 11;
+
+      let pUnder = 0;
+      const bars = [];
+      let maxP = 0.01;
+      for (let k = 0; k <= 55; k++) {
+        const pk = nbPmf(k, total, rDisp);
+        if (k < line) pUnder += pk;
+        if (k >= 12 && k <= 36) {
+          bars.push({ k, pk });
+          if (pk > maxP) maxP = pk;
+        }
+      }
+      let pYcUnder = 0;
+      for (let k = 0; k <= 20; k++) {
+        const pk = nbPmf(k, totalXyc, rYc);
+        if (k < ycLine) pYcUnder += pk;
+      }
+
+      const pOver = Math.max(0.01, Math.min(0.99, 1 - pUnder));
+      const pYcOver = Math.max(0.01, Math.min(0.99, 1 - pYcUnder));
+
+      document.getElementById('c-total').textContent = total.toFixed(1);
+      document.getElementById('c-split').textContent = `میزبان ${lamH.toFixed(1)} / میهمان ${lamA.toFixed(1)}`;
+      document.getElementById('c-xyc').textContent = totalXyc.toFixed(2);
+      document.getElementById('c-xyc-split').textContent = `میزبان ${xycH.toFixed(1)} / میهمان ${xycA.toFixed(1)}`;
+      document.getElementById('c-over-lbl').textContent = `بالای ${line.toFixed(1)} خطا`;
+      document.getElementById('c-over').textContent = `${(pOver * 100).toFixed(1)}%`;
+      document.getElementById('c-odds').textContent = `ضریب: ${(1 / pOver).toFixed(2)}`;
+      document.getElementById('c-yc-over-lbl').textContent = `بالای ${ycLine.toFixed(1)} کارت زرد`;
+      document.getElementById('c-yc-over').textContent = `${(pYcOver * 100).toFixed(1)}%`;
+      document.getElementById('c-yc-odds').textContent = `ضریب: ${(1 / pYcOver).toFixed(2)}`;
+
+      const w = 360, h = 105, bw = w / bars.length;
+      const rects = bars.map((b, i) => {
+        const bh = Math.max(3, (b.pk / maxP) * (h - 24));
+        const x = i * bw + 1.5;
+        const y = h - 18 - bh;
+        const fill = b.k > line ? '#10b981' : '#38bdf8';
+        const lbl = b.k % 4 === 0 ? `<text x="${x + bw / 2}" y="${h - 4}" fill="#94a3b8" font-size="9" text-anchor="middle">${b.k}</text>` : '';
+        return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(bw - 3).toFixed(1)}" height="${bh.toFixed(1)}" rx="2" fill="${fill}" opacity="0.88"/>${lbl}`;
+      }).join('');
+      document.getElementById('nb-svg-wrap').innerHTML = `<svg viewBox="0 0 ${w} ${h}" width="100%" height="105">${rects}</svg>`;
+    }
+
+    function sendToCalc(match) {
+      const inp = match.inputs;
+      document.getElementById('f-ref').value = inp.ref_fpg;
+      if (inp.cpf_pct) document.getElementById('f-cpf').value = inp.cpf_pct;
+      document.getElementById('f-ctx').value = inp.derby ? '1.12' : '1.00';
+      document.getElementById('h-fc').value = inp.fc_h;
+      document.getElementById('h-fd').value = inp.fd_h;
+      document.getElementById('h-poss').value = inp.poss_h;
+      document.getElementById('h-ppda').value = inp.ppda_h;
+      document.getElementById('a-fc').value = inp.fc_a;
+      document.getElementById('a-fd').value = inp.fd_a;
+      document.getElementById('a-poss').value = inp.poss_a;
+      document.getElementById('a-ppda').value = inp.ppda_a;
+      runCalc();
+      switchTab('tab-calc');
+    }
+
+    function buildChips(containerId, items, activeVal, onSelect) {
+      const leagues = [['ALL', 'همه لیگ‌ها']];
+      const seen = new Set();
+      items.forEach(m => {
+        if (!seen.has(m.league_code)) {
+          seen.add(m.league_code);
+          leagues.push([m.league_code, m.league_name]);
+        }
+      });
+      const el = document.getElementById(containerId);
+      el.innerHTML = leagues.map(([code, name]) =>
+        `<button type="button" class="chip ${code === activeVal ? 'active' : ''}" data-lg="${code}">${name}</button>`
+      ).join('');
+      el.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => onSelect(c.dataset.lg)));
+    }
+
+    function renderUpcoming() {
+      buildChips('league-chips-up', upcomingMatches, activeUpLeague, code => { activeUpLeague = code; renderUpcoming(); });
+      const filtered = activeUpLeague === 'ALL' ? upcomingMatches : upcomingMatches.filter(m => m.league_code === activeUpLeague);
+      const wrap = document.getElementById('upcoming-list');
+      if (!filtered.length) {
+        wrap.innerHTML = '<div class="card" style="text-align:center;color:var(--muted)">در حال حاضر بازی پیش‌رویی در fixtures.csv ثبت نشده است.</div>';
+        return;
+      }
+      wrap.innerHTML = filtered.map((m, idx) => {
+        const p = m.prediction;
+        const lns = ['20.5', '22.5', '24.5', '26.5'].map(k => {
+          const o = (p.over_lines && p.over_lines[k]) || { prob: '-', fair_odds: '-' };
+          return `<div class="line-box">O ${k}<b>${o.prob}%</b><span>${o.fair_odds}</span></div>`;
+        }).join('');
+        const ycLns = ['2.5', '3.5', '4.5', '5.5'].map(k => {
+          const o = (p.yc_over_lines && p.yc_over_lines[k]) || { prob: '-', fair_odds: '-' };
+          return `<div class="line-box yc">O ${k}<b>${o.prob}%</b><span>${o.fair_odds}</span></div>`;
+        }).join('');
+        const tag = p.derby ? '<span class="tag-derby">دربی پرفشار</span>' : (p.tight_match ? '<span class="tag-tight">بازی نزدیک</span>' : `<span>${m.date} ${m.time || ''}</span>`);
+        return `
+          <div class="card">
+            <div class="match-head"><span>${m.league_name}</span>${tag}</div>
+            <div class="teams-row">
+              <div>
+                <div class="team-name">${m.home_team}</div>
+                <div class="team-name" style="color:var(--muted);font-weight:500">${m.away_team}</div>
+              </div>
+              <div class="dual-pills">
+                <div class="xf-pill">${p.xf_total} xF</div>
+                <div class="xyc-pill">${p.xyc_total ?? '-'} xYC</div>
+              </div>
+            </div>
+            <div class="metrics-grid">
+              <div class="metric-box"><div class="metric-lbl">خطا (م/م)</div><div class="metric-val">${p.xf_home} / ${p.xf_away}</div></div>
+              <div class="metric-box"><div class="metric-lbl">کارت زرد (م/م)</div><div class="metric-val" style="color:#fcd34d">${p.xyc_home ?? '-'} / ${p.xyc_away ?? '-'}</div></div>
+              <div class="metric-box"><div class="metric-lbl">کارت به خطا</div><div class="metric-val">${p.card_per_foul ?? '-'}%</div></div>
+            </div>
+            <div class="lines-lbl">احتمال Over خطاها:</div>
+            <div class="lines-row">${lns}</div>
+            <div class="lines-lbl">احتمال Over کارت زرد:</div>
+            <div class="lines-row">${ycLns}</div>
+            <button type="button" class="btn" data-idx="${idx}">ارسال به ماشین‌حساب xF + xYC</button>
+          </div>`;
+      }).join('');
+      wrap.querySelectorAll('button[data-idx]').forEach(btn =>
+        btn.addEventListener('click', () => sendToCalc(filtered[parseInt(btn.dataset.idx, 10)]))
+      );
+    }
+
+    function renderCompleted() {
+      buildChips('league-chips-done', completedMatches, activeDoneLeague, code => { activeDoneLeague = code; renderCompleted(); });
+      const filtered = activeDoneLeague === 'ALL' ? completedMatches : completedMatches.filter(m => m.league_code === activeDoneLeague);
+      const wrap = document.getElementById('completed-list');
+      if (!filtered.length) {
+        wrap.innerHTML = '<div class="card" style="text-align:center;color:var(--muted)">بازی انجام‌شده‌ای یافت نشد.</div>';
+        return;
+      }
+      wrap.innerHTML = filtered.map(m => {
+        const bt = m.backtest;
+        const totYc = m.total_yc != null ? m.total_yc : ((m.hy || 0) + (m.ay || 0));
+        const btBadge = bt
+          ? `<span class="${bt.ou_hit ? 'tag-hit' : 'tag-miss'}">خطا: ${bt.ou_hit ? 'موفق' : 'ناموفق'}</span>`
+          : `<span>${m.date}</span>`;
+        return `
+          <div class="card">
+            <div class="match-head"><span>${m.league_name} · ${m.date}</span>${btBadge}</div>
+            <div class="teams-row">
+              <div>
+                <div class="team-name">${m.home_team} (${m.fthg})</div>
+                <div class="team-name" style="color:var(--muted);font-weight:500">${m.away_team} (${m.ftag})</div>
+              </div>
+              <div class="dual-pills">
+                <div class="xf-pill">${m.total_fouls} خطا</div>
+                <div class="xyc-pill">${totYc} کارت</div>
+              </div>
+            </div>
+            <div class="metrics-grid" style="margin-bottom:0">
+              <div class="metric-box"><div class="metric-lbl">پیش‌بینی xF</div><div class="metric-val" style="color:var(--primary)">${bt ? bt.predicted_xf : '-'}</div></div>
+              <div class="metric-box"><div class="metric-lbl">پیش‌بینی xYC</div><div class="metric-val" style="color:#fcd34d">${bt && bt.predicted_xyc != null ? bt.predicted_xyc : '-'}</div></div>
+              <div class="metric-box"><div class="metric-lbl">O/U کارت زرد</div><div class="metric-val">${bt && bt.yc_ou_hit != null ? (bt.yc_ou_hit ? 'موفق' : 'ناموفق') : '-'}</div></div>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function renderAccuracy() {
+      const ov = (backtestData && backtestData.overall) || {};
+      const byLg = (backtestData && backtestData.by_league) || [];
+      document.getElementById('bt-mae').textContent = ov.n_matches ? `${ov.mae} خطا` : '-';
+      document.getElementById('bt-n').textContent = `بر اساس ${ov.n_matches || 0} بازی`;
+      document.getElementById('bt-ou').textContent = ov.n_matches ? `${ov.ou_hit_rate}%` : '-';
+      document.getElementById('bt-hi').textContent = `سیگنال ≥۶۰٪: ${ov.high_conf_n ? ov.high_conf_hit_rate + '%' : '-'}`;
+      document.getElementById('bt-yc-mae').textContent = ov.n_matches && ov.yc_mae != null ? `${ov.yc_mae} کارت` : '-';
+      document.getElementById('bt-ci').textContent = `پوشش بازه ۸۰٪: ${ov.ci80_coverage ?? '-'}%`;
+      document.getElementById('bt-yc-ou').textContent = ov.n_matches && ov.yc_ou_hit_rate != null ? `${ov.yc_ou_hit_rate}%` : '-';
+      document.getElementById('bt-brier').textContent = `Brier خطا: ${ov.brier_score ?? '-'}`;
+
+      const tbody = document.getElementById('bt-league-body');
+      tbody.innerHTML = byLg.length ? byLg.map(lg => `
+        <tr>
+          <td>${lg.league_name}</td>
+          <td>${lg.mae}</td>
+          <td style="color:${lg.ou_hit_rate >= 55 ? 'var(--accent)' : 'var(--text)'};font-weight:700">${lg.ou_hit_rate}%</td>
+          <td style="color:#fcd34d">${lg.yc_mae ?? '-'}</td>
+          <td style="color:${(lg.yc_ou_hit_rate || 0) >= 55 ? '#fcd34d' : 'var(--text)'};font-weight:700">${lg.yc_ou_hit_rate ?? '-'}%</td>
+        </tr>`).join('') : '<tr><td colspan="5" style="color:var(--muted)">داده بک‌تست کافی نیست.</td></tr>';
+
+      const pbody = document.getElementById('bt-params-body');
+      pbody.innerHTML = byLg.length ? byLg.map(lg => {
+        const cp = lg.calibrated_params || {};
+        const d = lg.mae_delta || 0;
+        const dStr = `${d > 0 ? '+' : ''}${d}`;
+        const dCol = d < 0 ? 'var(--accent)' : 'var(--muted)';
+        return `<tr>
+          <td>${lg.league_name}</td>
+          <td style="color:${dCol};font-weight:700">${dStr}</td>
+          <td>${cp.gamma ?? '-'}</td>
+          <td>${cp.w_ref ?? '-'}</td>
+          <td>${lg.league_cpf_pct ?? '-'}%</td>
+        </tr>`;
+      }).join('') : '<tr><td colspan="5" style="color:var(--muted)">کالیبراسیون انجام نشده است.</td></tr>';
+
+      const audited = completedMatches.filter(m => m.backtest).slice(0, 12);
+      const chartWrap = document.getElementById('bt-chart-wrap');
+      if (audited.length) {
+        const w = 360, h = 110, grpW = w / audited.length;
+        const maxV = Math.max(32, ...audited.map(m => Math.max(m.total_fouls, m.backtest.predicted_xf)));
+        const bars = audited.map((m, i) => {
+          const x = i * grpW + 3;
+          const bw = Math.max(4, (grpW - 8) / 2);
+          const hPred = (m.backtest.predicted_xf / maxV) * (h - 24);
+          const hAct = (m.total_fouls / maxV) * (h - 24);
+          return `
+            <rect x="${x.toFixed(1)}" y="${(h - 16 - hPred).toFixed(1)}" width="${bw.toFixed(1)}" height="${hPred.toFixed(1)}" rx="2" fill="#38bdf8" opacity="0.88"/>
+            <rect x="${(x + bw + 1.5).toFixed(1)}" y="${(h - 16 - hAct).toFixed(1)}" width="${bw.toFixed(1)}" height="${hAct.toFixed(1)}" rx="2" fill="#10b981" opacity="0.88"/>
+            <text x="${(x + bw).toFixed(1)}" y="${h - 3}" fill="#94a3b8" font-size="8" text-anchor="middle">${m.total_fouls}</text>`;
+        }).join('');
+        chartWrap.innerHTML = `<svg viewBox="0 0 ${w} ${h}" width="100%" height="110">${bars}</svg>`;
+      }
+
+      document.getElementById('bt-audit-list').innerHTML = audited.map(m => {
+        const bt = m.backtest;
+        const totYc = m.total_yc != null ? m.total_yc : ((m.hy || 0) + (m.ay || 0));
+        return `
+          <div class="card">
+            <div class="match-head">
+              <span>${m.home_team} - ${m.away_team} (${m.date})</span>
+              <span class="${bt.yc_ou_hit ? 'tag-hit' : 'tag-miss'}">کارت ${bt.yc_ou_pick} ${bt.yc_ou_line}</span>
+            </div>
+            <div class="metrics-grid" style="margin-bottom:0">
+              <div class="metric-box"><div class="metric-lbl">xF / واقعی</div><div class="metric-val">${bt.predicted_xf} / ${m.total_fouls}</div></div>
+              <div class="metric-box"><div class="metric-lbl">xYC / واقعی</div><div class="metric-val" style="color:#fcd34d">${bt.predicted_xyc ?? '-'} / ${totYc}</div></div>
+              <div class="metric-box"><div class="metric-lbl">O/U خطا</div><div class="metric-val" style="color:${bt.ou_hit ? 'var(--accent)' : 'var(--danger)'}">${bt.ou_hit ? 'موفق' : 'ناموفق'}</div></div>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    async function loadData() {
+      for (const url of DATA_URLS) {
+        try {
+          const res = await fetch(url, { cache: 'no-store' });
+          if (!res.ok) continue;
+          const json = await res.json();
+          if (json && (Array.isArray(json.upcoming_matches) || Array.isArray(json.completed_matches))) {
+            upcomingMatches = json.upcoming_matches || [];
+            completedMatches = json.completed_matches || [];
+            backtestData = json.backtest || null;
+            document.getElementById('data-status').textContent =
+              `بروزرسانی از football-data.co.uk: ${new Date(json.updated_at_utc).toLocaleString('fa-IR')} (${upcomingMatches.length} پیش‌رو · ${completedMatches.length} انجام‌شده)`;
+            renderUpcoming();
+            renderCompleted();
+            renderAccuracy();
+            return;
+          }
+        } catch (_) {}
+      }
+      document.getElementById('data-status').textContent = 'حالت آفلاین: می‌توانید از تب ماشین‌حساب استفاده کنید.';
+    }
+
+    function switchTab(id) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === id));
+      document.querySelectorAll('.bottom-nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
+    }
+
+    document.querySelectorAll('.bottom-nav button').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+    document.querySelectorAll('#tab-calc input, #tab-calc select').forEach(el => el.addEventListener('input', runCalc));
+    runCalc();
+    loadData();
+  </script>
+</body>
+</html>
