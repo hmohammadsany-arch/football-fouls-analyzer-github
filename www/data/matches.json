@@ -1,10 +1,10 @@
 {
-  "updated_at_utc": "2026-12-04T07:03:19.257756+00:00",
+  "updated_at_utc": "2026-12-04T13:08:14.201552+00:00",
   "source": "https://www.football-data.co.uk/",
   "model": "Unified Hierarchical xF -> xYC Negative Binomial v3.0",
   "backtest": {
     "overall": {
-      "n_matches": 837,
+      "n_matches": 838,
       "mae": 4.34,
       "bias": 0.23,
       "ci80_coverage": 86.6,
@@ -21,17 +21,17 @@
         "league_name": "لیگ برتر انگلیس",
         "ou_line": 22.5,
         "yc_line": 3.5,
-        "n_matches": 114,
-        "mae": 4.22,
+        "n_matches": 115,
+        "mae": 4.19,
         "bias": 0.24,
-        "ci80_coverage": 87.7,
-        "ou_hit_rate": 60.5,
+        "ci80_coverage": 87.8,
+        "ou_hit_rate": 60.9,
         "high_conf_hit_rate": 63.5,
         "high_conf_n": 63,
         "brier_score": 0.25,
-        "yc_mae": 1.68,
-        "yc_ou_hit_rate": 59.6,
-        "baseline_mae": 4.35,
+        "yc_mae": 1.67,
+        "yc_ou_hit_rate": 59.1,
+        "baseline_mae": 4.32,
         "mae_delta": -0.13,
         "calibrated_params": {
           "gamma": 0.7,
@@ -263,7 +263,7 @@
         "fd_a": 11.75,
         "poss_a": 42,
         "ppda_a": 11.2,
-        "ref_fpg": 23.25,
+        "ref_fpg": 23.24,
         "derby": false
       },
       "prediction": {
@@ -272,7 +272,7 @@
         "xf_away": 12.4,
         "ci_80": [
           16,
-          31
+          30
         ],
         "expected_poss_home": 53,
         "ref_fpg": 23.2,
@@ -284,7 +284,7 @@
             "fair_odds": 1.47
           },
           "22.5": {
-            "prob": 53.7,
+            "prob": 53.6,
             "fair_odds": 1.86
           },
           "24.5": {
@@ -292,8 +292,8 @@
             "fair_odds": 2.54
           },
           "26.5": {
-            "prob": 26.9,
-            "fair_odds": 3.72
+            "prob": 26.8,
+            "fair_odds": 3.73
           }
         },
         "xyc_total": 3.68,
@@ -306,7 +306,7 @@
         "card_per_foul": 15.8,
         "yc_over_lines": {
           "2.5": {
-            "prob": 67.0,
+            "prob": 66.9,
             "fair_odds": 1.49
           },
           "3.5": {
@@ -314,12 +314,12 @@
             "fair_odds": 2.08
           },
           "4.5": {
-            "prob": 31.6,
-            "fair_odds": 3.16
+            "prob": 31.5,
+            "fair_odds": 3.17
           },
           "5.5": {
-            "prob": 19.2,
-            "fair_odds": 5.22
+            "prob": 19.1,
+            "fair_odds": 5.23
           }
         }
       }
@@ -344,7 +344,7 @@
         "fd_a": 10.76,
         "poss_a": 41,
         "ppda_a": 11.2,
-        "ref_fpg": 22.98,
+        "ref_fpg": 22.97,
         "derby": false
       },
       "prediction": {
@@ -365,19 +365,19 @@
             "fair_odds": 2.21
           },
           "22.5": {
-            "prob": 30.7,
+            "prob": 30.6,
             "fair_odds": 3.26
           },
           "24.5": {
-            "prob": 19.1,
-            "fair_odds": 5.25
+            "prob": 19.0,
+            "fair_odds": 5.26
           },
           "26.5": {
-            "prob": 10.9,
-            "fair_odds": 9.21
+            "prob": 10.8,
+            "fair_odds": 9.24
           }
         },
-        "xyc_total": 3.87,
+        "xyc_total": 3.86,
         "xyc_home": 1.82,
         "xyc_away": 2.04,
         "yc_ci_80": [
@@ -387,20 +387,20 @@
         "card_per_foul": 19.2,
         "yc_over_lines": {
           "2.5": {
-            "prob": 69.7,
-            "fair_odds": 1.43
+            "prob": 69.6,
+            "fair_odds": 1.44
           },
           "3.5": {
-            "prob": 51.4,
+            "prob": 51.3,
             "fair_odds": 1.95
           },
           "4.5": {
-            "prob": 34.7,
-            "fair_odds": 2.88
+            "prob": 34.6,
+            "fair_odds": 2.89
           },
           "5.5": {
-            "prob": 21.7,
-            "fair_odds": 4.61
+            "prob": 21.6,
+            "fair_odds": 4.62
           }
         }
       }
@@ -425,7 +425,7 @@
         "fd_a": 10.74,
         "poss_a": 52,
         "ppda_a": 11.2,
-        "ref_fpg": 23.93,
+        "ref_fpg": 23.92,
         "derby": false
       },
       "prediction": {
@@ -442,7 +442,7 @@
         "tight_match": false,
         "over_lines": {
           "20.5": {
-            "prob": 61.6,
+            "prob": 61.5,
             "fair_odds": 1.62
           },
           "22.5": {
@@ -454,8 +454,8 @@
             "fair_odds": 3.05
           },
           "26.5": {
-            "prob": 21.3,
-            "fair_odds": 4.7
+            "prob": 21.2,
+            "fair_odds": 4.71
           }
         },
         "xyc_total": 3.91,
@@ -472,16 +472,16 @@
             "fair_odds": 1.42
           },
           "3.5": {
-            "prob": 52.2,
+            "prob": 52.1,
             "fair_odds": 1.92
           },
           "4.5": {
-            "prob": 35.5,
-            "fair_odds": 2.82
+            "prob": 35.4,
+            "fair_odds": 2.83
           },
           "5.5": {
             "prob": 22.3,
-            "fair_odds": 4.48
+            "fair_odds": 4.49
           }
         }
       }
@@ -506,7 +506,7 @@
         "fd_a": 12.48,
         "poss_a": 44,
         "ppda_a": 11.2,
-        "ref_fpg": 22.23,
+        "ref_fpg": 22.22,
         "derby": false
       },
       "prediction": {
@@ -523,19 +523,19 @@
         "tight_match": false,
         "over_lines": {
           "20.5": {
-            "prob": 66.5,
-            "fair_odds": 1.5
+            "prob": 66.4,
+            "fair_odds": 1.51
           },
           "22.5": {
             "prob": 52.0,
             "fair_odds": 1.92
           },
           "24.5": {
-            "prob": 37.8,
+            "prob": 37.7,
             "fair_odds": 2.65
           },
           "26.5": {
-            "prob": 25.5,
+            "prob": 25.4,
             "fair_odds": 3.93
           }
         },
@@ -549,20 +549,20 @@
         "card_per_foul": 18.3,
         "yc_over_lines": {
           "2.5": {
-            "prob": 74.3,
+            "prob": 74.2,
             "fair_odds": 1.35
           },
           "3.5": {
-            "prob": 57.1,
+            "prob": 57.0,
             "fair_odds": 1.75
           },
           "4.5": {
-            "prob": 40.5,
+            "prob": 40.4,
             "fair_odds": 2.47
           },
           "5.5": {
-            "prob": 26.7,
-            "fair_odds": 3.75
+            "prob": 26.6,
+            "fair_odds": 3.76
           }
         }
       }
@@ -584,7 +584,7 @@
         "poss_h": 58,
         "ppda_h": 11.2,
         "fc_a": 12.76,
-        "fd_a": 11.34,
+        "fd_a": 11.33,
         "poss_a": 53,
         "ppda_a": 11.2,
         "ref_fpg": 24.83,
@@ -612,7 +612,7 @@
             "fair_odds": 1.41
           },
           "24.5": {
-            "prob": 57.9,
+            "prob": 57.8,
             "fair_odds": 1.73
           },
           "26.5": {
@@ -620,7 +620,7 @@
             "fair_odds": 2.26
           }
         },
-        "xyc_total": 4.1,
+        "xyc_total": 4.09,
         "xyc_home": 1.68,
         "xyc_away": 2.41,
         "yc_ci_80": [
@@ -634,16 +634,16 @@
             "fair_odds": 1.37
           },
           "3.5": {
-            "prob": 55.3,
+            "prob": 55.2,
             "fair_odds": 1.81
           },
           "4.5": {
-            "prob": 38.6,
-            "fair_odds": 2.59
+            "prob": 38.5,
+            "fair_odds": 2.6
           },
           "5.5": {
             "prob": 25.0,
-            "fair_odds": 4.0
+            "fair_odds": 4.01
           }
         }
       }
@@ -659,7 +659,7 @@
       "referee": "T Bramall",
       "inputs": {
         "league_avg": 23.47,
-        "cpf_pct": 16.7,
+        "cpf_pct": 16.6,
         "fc_h": 11.23,
         "fd_h": 13.59,
         "poss_h": 49,
@@ -702,7 +702,7 @@
           }
         },
         "xyc_total": 3.74,
-        "xyc_home": 1.7,
+        "xyc_home": 1.69,
         "xyc_away": 2.04,
         "yc_ci_80": [
           1,
@@ -715,16 +715,16 @@
             "fair_odds": 1.47
           },
           "3.5": {
-            "prob": 49.2,
-            "fair_odds": 2.03
+            "prob": 49.1,
+            "fair_odds": 2.04
           },
           "4.5": {
-            "prob": 32.6,
+            "prob": 32.5,
             "fair_odds": 3.07
           },
           "5.5": {
-            "prob": 20.0,
-            "fair_odds": 5.01
+            "prob": 19.9,
+            "fair_odds": 5.02
           }
         }
       }
@@ -746,7 +746,7 @@
         "poss_h": 53,
         "ppda_h": 11.2,
         "fc_a": 13.3,
-        "fd_a": 10.54,
+        "fd_a": 10.53,
         "poss_a": 58,
         "ppda_a": 11.2,
         "ref_fpg": 23.42,
@@ -770,11 +770,11 @@
             "fair_odds": 1.18
           },
           "22.5": {
-            "prob": 74.5,
+            "prob": 74.4,
             "fair_odds": 1.34
           },
           "24.5": {
-            "prob": 62.1,
+            "prob": 62.0,
             "fair_odds": 1.61
           },
           "26.5": {
@@ -782,7 +782,7 @@
             "fair_odds": 2.05
           }
         },
-        "xyc_total": 4.69,
+        "xyc_total": 4.68,
         "xyc_home": 1.77,
         "xyc_away": 2.91,
         "yc_ci_80": [
@@ -792,20 +792,20 @@
         "card_per_foul": 17.6,
         "yc_over_lines": {
           "2.5": {
-            "prob": 79.5,
+            "prob": 79.4,
             "fair_odds": 1.26
           },
           "3.5": {
-            "prob": 64.1,
+            "prob": 64.0,
             "fair_odds": 1.56
           },
           "4.5": {
-            "prob": 48.0,
-            "fair_odds": 2.08
+            "prob": 47.9,
+            "fair_odds": 2.09
           },
           "5.5": {
-            "prob": 33.6,
-            "fair_odds": 2.98
+            "prob": 33.5,
+            "fair_odds": 2.99
           }
         }
       }
@@ -821,7 +821,7 @@
       "referee": "S Barrott",
       "inputs": {
         "league_avg": 23.47,
-        "cpf_pct": 16.0,
+        "cpf_pct": 15.9,
         "fc_h": 11.5,
         "fd_h": 10.82,
         "poss_h": 45,
@@ -882,11 +882,11 @@
           },
           "4.5": {
             "prob": 29.3,
-            "fair_odds": 3.41
+            "fair_odds": 3.42
           },
           "5.5": {
             "prob": 17.3,
-            "fair_odds": 5.77
+            "fair_odds": 5.78
           }
         }
       }
@@ -902,7 +902,7 @@
       "referee": "D England",
       "inputs": {
         "league_avg": 23.47,
-        "cpf_pct": 17.5,
+        "cpf_pct": 17.4,
         "fc_h": 12.9,
         "fd_h": 11.1,
         "poss_h": 45,
@@ -958,8 +958,8 @@
             "fair_odds": 1.22
           },
           "3.5": {
-            "prob": 67.4,
-            "fair_odds": 1.48
+            "prob": 67.3,
+            "fair_odds": 1.49
           },
           "4.5": {
             "prob": 51.7,
@@ -983,72 +983,72 @@
       "referee": "P Tierney",
       "inputs": {
         "league_avg": 23.47,
-        "cpf_pct": 17.3,
-        "fc_h": 13.13,
-        "fd_h": 12.61,
+        "cpf_pct": 17.1,
+        "fc_h": 13.25,
+        "fd_h": 12.2,
         "poss_h": 57,
         "ppda_h": 11.2,
-        "fc_a": 11.28,
-        "fd_a": 10.03,
-        "poss_a": 50,
+        "fc_a": 11.04,
+        "fd_a": 10.45,
+        "poss_a": 48,
         "ppda_a": 11.2,
-        "ref_fpg": 23.67,
+        "ref_fpg": 23.63,
         "derby": false
       },
       "prediction": {
-        "xf_total": 22.9,
-        "xf_home": 11.0,
-        "xf_away": 11.8,
+        "xf_total": 22.8,
+        "xf_home": 12.0,
+        "xf_away": 10.8,
         "ci_80": [
           16,
           30
         ],
         "expected_poss_home": 57,
-        "ref_fpg": 23.7,
+        "ref_fpg": 23.6,
         "derby": false,
         "tight_match": false,
         "over_lines": {
           "20.5": {
-            "prob": 65.2,
-            "fair_odds": 1.53
+            "prob": 64.8,
+            "fair_odds": 1.54
           },
           "22.5": {
-            "prob": 50.6,
-            "fair_odds": 1.98
+            "prob": 50.2,
+            "fair_odds": 1.99
           },
           "24.5": {
-            "prob": 36.5,
-            "fair_odds": 2.74
+            "prob": 36.1,
+            "fair_odds": 2.77
           },
           "26.5": {
-            "prob": 24.3,
-            "fair_odds": 4.11
+            "prob": 24.0,
+            "fair_odds": 4.17
           }
         },
-        "xyc_total": 3.8,
-        "xyc_home": 1.71,
-        "xyc_away": 2.09,
+        "xyc_total": 3.72,
+        "xyc_home": 1.81,
+        "xyc_away": 1.9,
         "yc_ci_80": [
           1,
           7
         ],
-        "card_per_foul": 16.6,
+        "card_per_foul": 16.3,
         "yc_over_lines": {
           "2.5": {
-            "prob": 68.7,
-            "fair_odds": 1.46
+            "prob": 67.5,
+            "fair_odds": 1.48
           },
           "3.5": {
-            "prob": 50.2,
-            "fair_odds": 1.99
+            "prob": 48.7,
+            "fair_odds": 2.05
           },
           "4.5": {
-            "prob": 33.6,
-            "fair_odds": 2.98
+            "prob": 32.2,
+            "fair_odds": 3.11
           },
           "5.5": {
-            "prob": 20.8,
-            "fair_odds": 4.81
+            "prob": 19.6,
+            "fair_odds": 5.09
           }
         }
       }
@@ -1217,6 +1217,38 @@
     }
   ],
   "completed_matches": [
+    {
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "season": "2627",
+      "date": "03/12/2026",
+      "time": "20:00",
+      "home_team": "Tottenham",
+      "away_team": "Fulham",
+      "fthg": 1,
+      "ftag": 1,
+      "hf": 15,
+      "af": 8,
+      "total_fouls": 23,
+      "hy": 1,
+      "ay": 2,
+      "total_yc": 3,
+      "referee": "P Tierney",
+      "backtest": {
+        "predicted_xf": 22.8,
+        "abs_error": 0.2,
+        "ou_line": 22.5,
+        "ou_pick": "Over",
+        "ou_conf": 50.6,
+        "ou_hit": true,
+        "in_ci80": true,
+        "predicted_xyc": 3.8,
+        "yc_abs_error": 0.8,
+        "yc_ou_line": 3.5,
+        "yc_ou_pick": "Over",
+        "yc_ou_hit": false
+      }
+    },
     {
       "league_code": "E0",
       "league_name": "لیگ برتر انگلیس",
@@ -1983,38 +2015,6 @@
         "yc_ou_line": 3.5,
         "yc_ou_pick": "Under",
         "yc_ou_hit": false
-      }
-    },
-    {
-      "league_code": "E0",
-      "league_name": "لیگ برتر انگلیس",
-      "season": "2627",
-      "date": "21/11/2026",
-      "time": "15:00",
-      "home_team": "Coventry",
-      "away_team": "Crystal Palace",
-      "fthg": 3,
-      "ftag": 2,
-      "hf": 12,
-      "af": 14,
-      "total_fouls": 26,
-      "hy": 1,
-      "ay": 2,
-      "total_yc": 3,
-      "referee": "D England",
-      "backtest": {
-        "predicted_xf": 20.9,
-        "abs_error": 5.1,
-        "ou_line": 22.5,
-        "ou_pick": "Under",
-        "ou_conf": 64.2,
-        "ou_hit": false,
-        "in_ci80": true,
-        "predicted_xyc": 3.42,
-        "yc_abs_error": 0.42,
-        "yc_ou_line": 3.5,
-        "yc_ou_pick": "Under",
-        "yc_ou_hit": true
       }
     },
     {
