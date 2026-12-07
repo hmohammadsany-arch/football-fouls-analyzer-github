@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Fetch completed matches & upcoming fixtures from https://www.football-data.co.uk/,
-auto-calibrate per-league xF parameters via L2-regularized coordinate descent,
-compute two-stage hierarchical Expected Fouls (xF) -> Expected Yellow Cards (xYC)
-predictions using league/referee/team card-per-foul ratios, and run strict
-out-of-sample Walk-Forward backtesting for both xF and xYC.
+"""Hybrid Football Expected Fouls (xF) & Yellow Cards (xYC) Engine v3.1.
+- Completed matches, real foul/card stats, auto-calibration & Walk-Forward backtest:
+  https://www.football-data.co.uk/ (8 European leagues)
+- Upcoming matches (strictly today + next 7 days, zero past matches):
+  Combines future rows from football-data.co.uk/fixtures.csv with live daily
+  fixtures from ESPN public scoreboard API mapped to real football-data team profiles.
 Uses Python 3 standard library only (zero pip dependencies).
 """
 
@@ -12,19 +13,80 @@ import datetime
 import io
 import json
 import math
+import re
+import unicodedata
 import urllib.request
 from collections import defaultdict
 from pathlib import Path
 
 LEAGUES = {
-    "E0": {"name": "لیگ برتر انگلیس", "default_avg": 21.5, "ou_line": 22.5, "yc_line": 3.5, "default_cpf": 0.185},
-    "SP1": {"name": "لالیگا اسپانیا", "default_avg": 24.6, "ou_line": 24.5, "yc_line": 4.5, "default_cpf": 0.205},
-    "D1": {"name": "بوندس‌لیگا آلمان", "default_avg": 21.9, "ou_line": 22.5, "yc_line": 3.5, "default_cpf": 0.175},
-    "I1": {"name": "سری آ ایتالیا", "default_avg": 23.8, "ou_line": 24.5, "yc_line": 4.5, "default_cpf": 0.190},
-    "F1": {"name": "لیگ ۱ فرانسه", "default_avg": 23.2, "ou_line": 22.5, "yc_line": 3.5, "default_cpf": 0.170},
-    "N1": {"name": "اردیویژه هلند", "default_avg": 22.0, "ou_line": 22.5, "yc_line": 3.5, "default_cpf": 0.160},
-    "P1": {"name": "لیگ برتر پرتغال", "default_avg": 26.5, "ou_line": 26.5, "yc_line": 4.5, "default_cpf": 0.200},
-    "T1": {"name": "سوپرلیگ ترکیه", "default_avg": 25.5, "ou_line": 24.5, "yc_line": 4.5, "default_cpf": 0.195},
+    "E0": {"name": "لیگ برتر انگلیس", "espn": "eng.1", "default_avg": 21.5, "ou_line": 22.5, "yc_line": 3.5, "default_cpf": 0.185},
+    "SP1": {"name": "لالیگا اسپانیا", "espn": "esp.1", "default_avg": 24.6, "ou_line": 24.5, "yc_line": 4.5, "default_cpf": 0.205},
+    "D1": {"name": "بوندس‌لیگا آلمان", "espn": "ger.1", "default_avg": 21.9, "ou_line": 22.5, "yc_line": 3.5, "default_cpf": 0.175},
+    "I1": {"name": "سری آ ایتالیا", "espn": "ita.1", "default_avg": 23.8, "ou_line": 24.5, "yc_line": 4.5, "default_cpf": 0.190},
+    "F1": {"name": "لیگ ۱ فرانسه", "espn": "fra.1", "default_avg": 23.2, "ou_line": 22.5, "yc_line": 3.5, "default_cpf": 0.170},
+    "N1": {"name": "اردیویژه هلند", "espn": "ned.1", "default_avg": 22.0, "ou_line": 22.5, "yc_line": 3.5, "default_cpf": 0.160},
+    "P1": {"name": "لیگ برتر پرتغال", "espn": "por.1", "default_avg": 26.5, "ou_line": 26.5, "yc_line": 4.5, "default_cpf": 0.200},
+    "T1": {"name": "سوپرلیگ ترکیه", "espn": "tur.1", "default_avg": 25.5, "ou_line": 24.5, "yc_line": 4.5, "default_cpf": 0.195},
+}
+
+TEAM_ALIASES = {
+    "manchester united": "Man United",
+    "manchester city": "Man City",
+    "nottingham forest": "Nott'm Forest",
+    "wolverhampton wanderers": "Wolves",
+    "wolverhampton": "Wolves",
+    "tottenham hotspur": "Tottenham",
+    "newcastle united": "Newcastle",
+    "west ham united": "West Ham",
+    "brighton hove albion": "Brighton",
+    "brighton and hove albion": "Brighton",
+    "leicester city": "Leicester",
+    "ipswich town": "Ipswich",
+    "leeds united": "Leeds",
+    "atletico madrid": "Ath Madrid",
+    "athletic club": "Ath Bilbao",
+    "athletic bilbao": "Ath Bilbao",
+    "real betis": "Betis",
+    "real sociedad": "Sociedad",
+    "celta vigo": "Celta",
+    "rayo vallecano": "Vallecano",
+    "espanyol": "Espanol",
+    "borussia dortmund": "Dortmund",
+    "borussia monchengladbach": "M'gladbach",
+    "bayer leverkusen": "Leverkusen",
+    "eintracht frankfurt": "Ein Frankfurt",
+    "fc koln": "FC Koln",
+    "1 fc koln": "FC Koln",
+    "fsv mainz 05": "Mainz",
+    "mainz 05": "Mainz",
+    "vfb stuttgart": "Stuttgart",
+    "vfl wolfsburg": "Wolfsburg",
+    "sc freiburg": "Freiburg",
+    "tsg hoffenheim": "Hoffenheim",
+    "fc augsburg": "Augsburg",
+    "st pauli": "St Pauli",
+    "ac milan": "Milan",
+    "internazionale": "Inter",
+    "inter milan": "Inter",
+    "as roma": "Roma",
+    "hellas verona": "Verona",
+    "paris saint germain": "Paris SG",
+    "psg": "Paris SG",
+    "olympique de marseille": "Marseille",
+    "olympique marseille": "Marseille",
+    "olympique lyonnais": "Lyon",
+    "as monaco": "Monaco",
+    "saint etienne": "St Etienne",
+    "sporting cp": "Sp Lisbon",
+    "sporting lisbon": "Sp Lisbon",
+    "fc porto": "Porto",
+    "sl benfica": "Benfica",
+    "sc braga": "Sp Braga",
+    "fenerbahce": "Fenerbahce",
+    "besiktas": "Besiktas",
+    "galatasaray": "Galatasaray",
+    "trabzonspor": "Trabzonspor",
 }
 
 DEFAULT_PARAMS = {
@@ -64,8 +126,50 @@ DERBY_PAIRS = [
 ]
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; FootballFoulsAnalyzer/3.0; +https://github.com/)"
+    "User-Agent": "Mozilla/5.0 (compatible; FootballFoulsAnalyzer/3.1; +https://github.com/)"
 }
+
+
+def norm_name(name: str) -> str:
+    s = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode("ascii")
+    s = re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+    return s
+
+
+def resolve_team_name(raw_name: str, known_teams: dict) -> str:
+    """Map ESPN or external team name to the exact football-data.co.uk team key."""
+    if raw_name in known_teams:
+        return raw_name
+    n = norm_name(raw_name)
+    alias = TEAM_ALIASES.get(n)
+    if alias and alias in known_teams:
+        return alias
+    for k in known_teams:
+        if norm_name(k) == n:
+            return k
+    n_tokens = {t for t in n.split() if len(t) > 2 and t not in {"fc", "sc", "cf", "afc", "real", "club", "sporting"}}
+    best_k, best_score = raw_name, 0
+    for k in known_teams:
+        kn = norm_name(k)
+        if n and kn and (n in kn or kn in n):
+            return k
+        k_tokens = {t for t in kn.split() if len(t) > 2}
+        score = len(n_tokens & k_tokens)
+        if score > best_score:
+            best_score = score
+            best_k = k
+    return best_k if best_score > 0 else (alias or raw_name)
+
+
+def parse_fd_date(date_str: str):
+    """Parse DD/MM/YYYY or DD/MM/YY from football-data.co.uk."""
+    s = (date_str or "").strip()
+    for fmt in ("%d/%m/%Y", "%d/%m/%y", "%Y-%m-%d"):
+        try:
+            return datetime.datetime.strptime(s, fmt).date()
+        except ValueError:
+            continue
+    return None
 
 
 def current_season_codes() -> list:
@@ -82,6 +186,12 @@ def fetch_csv_rows(url: str) -> list:
         raw = resp.read().decode("utf-8-sig", errors="replace")
     reader = csv.DictReader(io.StringIO(raw))
     return [row for row in reader if row and any(row.values())]
+
+
+def fetch_json(url: str) -> dict:
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return json.loads(resp.read().decode("utf-8"))
 
 
 def safe_float(val, default=None):
@@ -244,7 +354,6 @@ def predict_match_xf_xyc(
     r_eff = max(32.0, r_disp - 10.0) if derby else r_disp
     ci_80, over_lines = nb_over_lines(total_xf, r_eff, [20.5, 22.5, 24.5, 26.5], max_k=65)
 
-    # Stage 2: Hierarchical xYC from xF * Card-per-Foul Ratio
     ref_cpf_mult = (ref_cpf_shrunk / max(0.05, league_cpf)) ** 0.75
     h_cpf_mult = (home_prof.get("cpf", league_cpf) / max(0.05, league_cpf)) ** 0.55
     a_cpf_mult = (away_prof.get("cpf", league_cpf) / max(0.05, league_cpf)) ** 0.55
@@ -302,16 +411,10 @@ def _snapshot_team(
 
 def _eval_walk_forward_mae(cleaned_rows: list, params: dict, burn_in: int = 15) -> float:
     totals = []
-    team_fc = defaultdict(list)
-    team_fd = defaultdict(list)
-    team_dom = defaultdict(list)
-    team_yc = defaultdict(list)
+    team_fc, team_fd, team_dom, team_yc = defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list)
     ref_totals = defaultdict(list)
-    err_sum = 0.0
-    n_eval = 0
-
-    alpha = params["ewma_alpha"]
-    k_team = params["k_team"]
+    err_sum, n_eval = 0.0, 0
+    alpha, k_team = params["ewma_alpha"], params["k_team"]
 
     for m in cleaned_rows:
         if len(totals) >= burn_in:
@@ -325,7 +428,6 @@ def _eval_walk_forward_mae(cleaned_rows: list, params: dict, burn_in: int = 15) 
                 r_shrunk = (rn * (sum(ref_totals[rf]) / rn) + 10.0 * cur_avg) / (rn + 10.0)
             else:
                 r_shrunk = cur_avg
-
             lam_h, lam_a, _, _ = _fast_predict_total(
                 cur_avg, h_prof, a_prof, r_shrunk, m["derby"], params,
                 m["b365h"], m["b365d"], m["b365a"]
@@ -351,20 +453,15 @@ def _eval_walk_forward_mae(cleaned_rows: list, params: dict, burn_in: int = 15) 
 def calibrate_league_params(train_rows: list) -> dict:
     if len(train_rows) < 35:
         return dict(DEFAULT_PARAMS)
-
     reg_lambda = 0.035
 
     def objective(p: dict) -> float:
         mae = _eval_walk_forward_mae(train_rows, p, burn_in=15)
-        penalty = sum(
-            ((p[k] - DEFAULT_PARAMS[k]) / PARAM_SCALES[k]) ** 2
-            for k in DEFAULT_PARAMS
-        )
+        penalty = sum(((p[k] - DEFAULT_PARAMS[k]) / PARAM_SCALES[k]) ** 2 for k in DEFAULT_PARAMS)
         return mae + reg_lambda * penalty
 
     best = dict(DEFAULT_PARAMS)
     best_loss = objective(best)
-
     for _ in range(2):
         improved = False
         for key, candidates in PARAM_GRID.items():
@@ -380,7 +477,6 @@ def calibrate_league_params(train_rows: list) -> dict:
                     improved = True
         if not improved:
             break
-
     return best
 
 
@@ -426,8 +522,7 @@ def build_league_profiles_and_backtest(
         cal_params = calibrate_league_params(prev_clean)
         cal_source = "prev_season"
     elif len(cur_clean) >= 60:
-        split_idx = int(len(cur_clean) * 0.45)
-        cal_params = calibrate_league_params(cur_clean[:split_idx])
+        cal_params = calibrate_league_params(cur_clean[:int(len(cur_clean) * 0.45)])
         cal_source = "early_season_split"
     else:
         cal_params = dict(DEFAULT_PARAMS)
@@ -436,32 +531,23 @@ def build_league_profiles_and_backtest(
     baseline_mae = round(_eval_walk_forward_mae(cur_clean, DEFAULT_PARAMS, burn_in=15), 2) if len(cur_clean) > 15 else 0.0
 
     totals, totals_yc = [], []
-    team_fc = defaultdict(list)
-    team_fd = defaultdict(list)
-    team_dom = defaultdict(list)
-    team_yc = defaultdict(list)
-    ref_totals = defaultdict(list)
-    ref_yc_totals = defaultdict(list)
-    completed = []
-    bt_records = []
+    team_fc, team_fd, team_dom, team_yc = defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list)
+    ref_totals, ref_yc_totals = defaultdict(list), defaultdict(list)
+    completed, bt_records = [], []
     burn_in = 15
-
-    alpha = cal_params["ewma_alpha"]
-    k_team = cal_params["k_team"]
+    alpha, k_team = cal_params["ewma_alpha"], cal_params["k_team"]
 
     for m in cur_clean:
         pred_info = None
         if len(totals) >= burn_in:
             cur_avg = sum(totals) / len(totals)
             var = sum((x - cur_avg) ** 2 for x in totals) / (len(totals) - 1)
-            cur_r = (cur_avg ** 2) / max(1.5, var - cur_avg) if var > cur_avg + 1.0 else 54.0
-            cur_r = max(28.0, min(75.0, cur_r))
+            cur_r = max(28.0, min(75.0, (cur_avg ** 2) / max(1.5, var - cur_avg) if var > cur_avg + 1.0 else 54.0))
 
             cur_yc_avg = sum(totals_yc) / len(totals_yc)
             cur_cpf = max(0.08, min(0.32, sum(totals_yc) / max(1.0, sum(totals))))
             var_yc = sum((x - cur_yc_avg) ** 2 for x in totals_yc) / (len(totals_yc) - 1)
-            cur_r_yc = (cur_yc_avg ** 2) / max(0.4, var_yc - cur_yc_avg) if var_yc > cur_yc_avg + 0.3 else 11.0
-            cur_r_yc = max(5.0, min(25.0, cur_r_yc))
+            cur_r_yc = max(5.0, min(25.0, (cur_yc_avg ** 2) / max(0.4, var_yc - cur_yc_avg) if var_yc > cur_yc_avg + 0.3 else 11.0))
 
             mu_t = cur_avg / 2.0
             h_prof = _snapshot_team(m["home"], team_fc, team_fd, team_dom, team_yc, mu_t, cur_cpf, alpha, k_team)
@@ -473,8 +559,7 @@ def build_league_profiles_and_backtest(
                 r_raw_cpf = sum(ref_yc_totals[rf]) / max(1.0, sum(ref_totals[rf]))
                 r_cpf_shrunk = (rn * r_raw_cpf + 12.0 * cur_cpf) / (rn + 12.0)
             else:
-                r_shrunk = cur_avg
-                r_cpf_shrunk = cur_cpf
+                r_shrunk, r_cpf_shrunk = cur_avg, cur_cpf
 
             pred = predict_match_xf_xyc(
                 cur_avg, cur_r, cur_cpf, cur_r_yc,
@@ -499,16 +584,11 @@ def build_league_profiles_and_backtest(
                 "bias": round(pred["xf_total"] - m["total"], 1),
                 "ci_80": pred["ci_80"],
                 "in_ci80": pred["ci_80"][0] <= m["total"] <= pred["ci_80"][1],
-                "ou_line": ou_line,
-                "ou_pick": pick,
-                "ou_conf": round(conf * 100.0, 1),
-                "ou_hit": hit,
+                "ou_line": ou_line, "ou_pick": pick, "ou_conf": round(conf * 100.0, 1), "ou_hit": hit,
                 "brier": (p_over - actual_over) ** 2,
                 "predicted_xyc": pred["xyc_total"],
                 "yc_abs_error": round(abs(pred["xyc_total"] - m["total_yc"]), 2),
-                "yc_ou_line": yc_line,
-                "yc_ou_pick": yc_pick,
-                "yc_ou_hit": yc_hit,
+                "yc_ou_line": yc_line, "yc_ou_pick": yc_pick, "yc_ou_hit": yc_hit,
             }
             bt_records.append(pred_info)
 
@@ -536,18 +616,11 @@ def build_league_profiles_and_backtest(
         }
         if pred_info:
             item["backtest"] = {
-                "predicted_xf": pred_info["predicted_xf"],
-                "abs_error": pred_info["abs_error"],
-                "ou_line": pred_info["ou_line"],
-                "ou_pick": pred_info["ou_pick"],
-                "ou_conf": pred_info["ou_conf"],
-                "ou_hit": pred_info["ou_hit"],
-                "in_ci80": pred_info["in_ci80"],
-                "predicted_xyc": pred_info["predicted_xyc"],
-                "yc_abs_error": pred_info["yc_abs_error"],
-                "yc_ou_line": pred_info["yc_ou_line"],
-                "yc_ou_pick": pred_info["yc_ou_pick"],
-                "yc_ou_hit": pred_info["yc_ou_hit"],
+                "predicted_xf": pred_info["predicted_xf"], "abs_error": pred_info["abs_error"],
+                "ou_line": pred_info["ou_line"], "ou_pick": pred_info["ou_pick"],
+                "ou_conf": pred_info["ou_conf"], "ou_hit": pred_info["ou_hit"], "in_ci80": pred_info["in_ci80"],
+                "predicted_xyc": pred_info["predicted_xyc"], "yc_abs_error": pred_info["yc_abs_error"],
+                "yc_ou_line": pred_info["yc_ou_line"], "yc_ou_pick": pred_info["yc_ou_pick"], "yc_ou_hit": pred_info["yc_ou_hit"],
             }
         completed.append(item)
 
@@ -555,12 +628,10 @@ def build_league_profiles_and_backtest(
     league_cpf = max(0.08, min(0.32, sum(totals_yc) / sum(totals))) if totals and sum(totals) > 0 else default_cpf
     if len(totals) >= 15:
         var = sum((x - league_avg) ** 2 for x in totals) / (len(totals) - 1)
-        r_disp = (league_avg ** 2) / max(1.5, var - league_avg) if var > league_avg + 1.0 else 54.0
-        r_disp = max(28.0, min(75.0, r_disp))
+        r_disp = max(28.0, min(75.0, (league_avg ** 2) / max(1.5, var - league_avg) if var > league_avg + 1.0 else 54.0))
         yc_avg = sum(totals_yc) / len(totals_yc)
         var_yc = sum((x - yc_avg) ** 2 for x in totals_yc) / (len(totals_yc) - 1)
-        r_disp_yc = (yc_avg ** 2) / max(0.4, var_yc - yc_avg) if var_yc > yc_avg + 0.3 else 11.0
-        r_disp_yc = max(5.0, min(25.0, r_disp_yc))
+        r_disp_yc = max(5.0, min(25.0, (yc_avg ** 2) / max(0.4, var_yc - yc_avg) if var_yc > yc_avg + 0.3 else 11.0))
     else:
         r_disp, r_disp_yc = 52.0, 11.0
 
@@ -599,7 +670,98 @@ def build_league_profiles_and_backtest(
     }
 
 
+def fetch_espn_upcoming(div: str, espn_code: str, prof: dict, today_utc: datetime.date) -> list:
+    """Fetch upcoming matches for today through next 7 days from ESPN scoreboard API."""
+    end_date = today_utc + datetime.timedelta(days=7)
+    date_range = f"{today_utc.strftime('%Y%m%d')}-{end_date.strftime('%Y%m%d')}"
+    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_code}/scoreboard?dates={date_range}"
+    data = fetch_json(url)
+    results = []
+    for ev in data.get("events", []):
+        status_state = ev.get("status", {}).get("type", {}).get("state", "pre")
+        if status_state == "post":
+            continue
+        comps = ev.get("competitions", [])
+        if not comps:
+            continue
+        competitors = comps[0].get("competitors", [])
+        home_c = next((c for c in competitors if c.get("homeAway") == "home"), None)
+        away_c = next((c for c in competitors if c.get("homeAway") == "away"), None)
+        if not home_c or not away_c:
+            continue
+
+        dt_raw = ev.get("date", "")
+        try:
+            dt = datetime.datetime.fromisoformat(dt_raw.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if dt.date() < today_utc:
+            continue
+
+        raw_h = home_c.get("team", {}).get("displayName") or home_c.get("team", {}).get("shortDisplayName", "")
+        raw_a = away_c.get("team", {}).get("displayName") or away_c.get("team", {}).get("shortDisplayName", "")
+        home_name = resolve_team_name(raw_h, prof["teams"])
+        away_name = resolve_team_name(raw_a, prof["teams"])
+
+        results.append({
+            "div": div,
+            "sort_key": dt.isoformat(),
+            "date": dt.strftime("%d/%m/%Y"),
+            "time": dt.strftime("%H:%M"),
+            "home_team": home_name,
+            "away_team": away_name,
+            "referee": "",
+            "b365h": None, "b365d": None, "b365a": None,
+        })
+    return results
+
+
+def build_upcoming_entry(idx: int, fx: dict, prof: dict) -> dict:
+    div = fx["div"]
+    lg_avg, lg_cpf = prof["league_avg"], prof["league_cpf"]
+    mu_t = lg_avg / 2.0
+    default_team = {"matches": 0, "fc": mu_t, "fd": mu_t, "poss": 0.50, "cpf": lg_cpf}
+    h_prof = prof["teams"].get(fx["home_team"], default_team)
+    a_prof = prof["teams"].get(fx["away_team"], default_team)
+
+    ref_name = fx.get("referee", "")
+    ref_info = prof["referees"].get(ref_name, {})
+    ref_shrunk = ref_info.get("shrunk", lg_avg)
+    ref_cpf_shrunk = ref_info.get("cpf_shrunk", lg_cpf)
+    derby_flag = is_derby(fx["home_team"], fx["away_team"])
+
+    pred = predict_match_xf_xyc(
+        league_avg=lg_avg, r_disp=prof["r_disp"],
+        league_cpf=lg_cpf, r_disp_yc=prof["r_disp_yc"],
+        home_prof=h_prof, away_prof=a_prof,
+        ref_shrunk=ref_shrunk, ref_cpf_shrunk=ref_cpf_shrunk,
+        derby=derby_flag, params=prof["params"],
+        b365h=fx.get("b365h"), b365d=fx.get("b365d"), b365a=fx.get("b365a"),
+    )
+
+    return {
+        "id": f"{div}-{idx}",
+        "league_code": div,
+        "league_name": LEAGUES[div]["name"],
+        "date": fx["date"],
+        "time": fx["time"],
+        "home_team": fx["home_team"],
+        "away_team": fx["away_team"],
+        "referee": ref_name,
+        "inputs": {
+            "league_avg": lg_avg,
+            "cpf_pct": round(ref_cpf_shrunk * 100.0, 1),
+            "fc_h": h_prof["fc"], "fd_h": h_prof["fd"], "poss_h": round(h_prof["poss"] * 100), "ppda_h": 11.2,
+            "fc_a": a_prof["fc"], "fd_a": a_prof["fd"], "poss_a": round(a_prof["poss"] * 100), "ppda_a": 11.2,
+            "ref_fpg": ref_shrunk, "derby": derby_flag,
+        },
+        "prediction": pred,
+    }
+
+
 def main() -> None:
+    now_utc = datetime.datetime.now(datetime.timezone.utc)
+    today_utc = now_utc.date()
     cur_season, prev_season = current_season_codes()
     league_data = {}
     completed_matches = []
@@ -632,86 +794,70 @@ def main() -> None:
         all_bt_records.extend(prof["bt_records"])
         if prof["bt_summary"]["n_matches"] > 0:
             by_league_bt.append({
-                "league_code": div,
-                "league_name": meta["name"],
-                "ou_line": meta["ou_line"],
-                "yc_line": meta["yc_line"],
+                "league_code": div, "league_name": meta["name"],
+                "ou_line": meta["ou_line"], "yc_line": meta["yc_line"],
                 **prof["bt_summary"],
             })
         for cm in prof["completed"]:
             completed_matches.append({
-                "league_code": div,
-                "league_name": meta["name"],
-                "season": used_season,
-                **cm,
+                "league_code": div, "league_name": meta["name"], "season": used_season, **cm,
             })
 
-    upcoming_matches = []
+    # 1) Read ONLY future rows (>= today_utc) from football-data.co.uk/fixtures.csv
+    merged_fixtures = {}
     try:
         fix_rows = fetch_csv_rows("https://www.football-data.co.uk/fixtures.csv")
-        for idx, r in enumerate(fix_rows):
+        for r in fix_rows:
             div = (r.get("Div") or "").strip()
             if div not in LEAGUES:
+                continue
+            d_obj = parse_fd_date(r.get("Date"))
+            if d_obj is None or d_obj < today_utc:
                 continue
             home = (r.get("HomeTeam") or "").strip()
             away = (r.get("AwayTeam") or "").strip()
             if not home or not away:
                 continue
-
-            prof = league_data[div]
-            lg_avg = prof["league_avg"]
-            lg_cpf = prof["league_cpf"]
-            mu_t = lg_avg / 2.0
-            default_team = {"matches": 0, "fc": mu_t, "fd": mu_t, "poss": 0.50, "cpf": lg_cpf}
-            h_prof = prof["teams"].get(home, default_team)
-            a_prof = prof["teams"].get(away, default_team)
-
-            ref_name = (r.get("Referee") or "").strip()
-            ref_info = prof["referees"].get(ref_name, {})
-            ref_shrunk = ref_info.get("shrunk", lg_avg)
-            ref_cpf_shrunk = ref_info.get("cpf_shrunk", lg_cpf)
-            derby_flag = is_derby(home, away)
-
-            b365h = safe_float(r.get("B365H") or r.get("AvgH"))
-            b365d = safe_float(r.get("B365D") or r.get("AvgD"))
-            b365a = safe_float(r.get("B365A") or r.get("AvgA"))
-
-            pred = predict_match_xf_xyc(
-                league_avg=lg_avg, r_disp=prof["r_disp"],
-                league_cpf=lg_cpf, r_disp_yc=prof["r_disp_yc"],
-                home_prof=h_prof, away_prof=a_prof,
-                ref_shrunk=ref_shrunk, ref_cpf_shrunk=ref_cpf_shrunk,
-                derby=derby_flag, params=prof["params"],
-                b365h=b365h, b365d=b365d, b365a=b365a,
-            )
-
-            upcoming_matches.append({
-                "id": f"{div}-{idx}",
-                "league_code": div,
-                "league_name": LEAGUES[div]["name"],
-                "date": (r.get("Date") or "").strip(),
-                "time": (r.get("Time") or "").strip(),
+            t_str = (r.get("Time") or "15:00").strip()
+            key = (div, norm_name(home), norm_name(away))
+            merged_fixtures[key] = {
+                "div": div,
+                "sort_key": f"{d_obj.isoformat()}T{t_str}",
+                "date": d_obj.strftime("%d/%m/%Y"),
+                "time": t_str,
                 "home_team": home,
                 "away_team": away,
-                "referee": ref_name,
-                "inputs": {
-                    "league_avg": lg_avg,
-                    "cpf_pct": round(ref_cpf_shrunk * 100.0, 1),
-                    "fc_h": h_prof["fc"], "fd_h": h_prof["fd"], "poss_h": round(h_prof["poss"] * 100), "ppda_h": 11.2,
-                    "fc_a": a_prof["fc"], "fd_a": a_prof["fd"], "poss_a": round(a_prof["poss"] * 100), "ppda_a": 11.2,
-                    "ref_fpg": ref_shrunk, "derby": derby_flag,
-                },
-                "prediction": pred,
-            })
+                "referee": (r.get("Referee") or "").strip(),
+                "b365h": safe_float(r.get("B365H") or r.get("AvgH")),
+                "b365d": safe_float(r.get("B365D") or r.get("AvgD")),
+                "b365a": safe_float(r.get("B365A") or r.get("AvgA")),
+            }
     except Exception as exc:
         print(f"Warning: failed fetching fixtures.csv: {exc}")
+
+    # 2) Supplement with live daily ESPN upcoming fixtures (today .. +7 days)
+    for div, meta in LEAGUES.items():
+        try:
+            espn_fx = fetch_espn_upcoming(div, meta["espn"], league_data[div], today_utc)
+            for fx in espn_fx:
+                key = (div, norm_name(fx["home_team"]), norm_name(fx["away_team"]))
+                if key not in merged_fixtures:
+                    merged_fixtures[key] = fx
+        except Exception as exc:
+            print(f"Note: ESPN upcoming {meta['espn']} unavailable ({exc})")
+
+    sorted_fx = sorted(merged_fixtures.values(), key=lambda x: x["sort_key"])
+    upcoming_matches = [
+        build_upcoming_entry(idx, fx, league_data[fx["div"]])
+        for idx, fx in enumerate(sorted_fx)
+    ]
 
     out_path = Path(__file__).resolve().parent.parent / "www" / "data" / "matches.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
     payload = {
-        "updated_at_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        "source": "https://www.football-data.co.uk/",
-        "model": "Unified Hierarchical xF -> xYC Negative Binomial v3.0",
+        "updated_at_utc": now_utc.isoformat(),
+        "source": "football-data.co.uk + ESPN Live Fixtures",
+        "model": "Unified Hierarchical xF -> xYC Negative Binomial v3.1",
         "backtest": {
             "overall": summarize_backtest(all_bt_records),
             "by_league": by_league_bt,
@@ -721,7 +867,7 @@ def main() -> None:
     }
     if upcoming_matches or completed_matches or not out_path.exists():
         out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"Saved {len(upcoming_matches)} upcoming, {len(completed_matches[:120])} completed, backtest n={len(all_bt_records)}.")
+        print(f"Saved {len(upcoming_matches)} upcoming (future-only), {len(completed_matches[:120])} completed, backtest n={len(all_bt_records)}.")
 
 
 if __name__ == "__main__":
