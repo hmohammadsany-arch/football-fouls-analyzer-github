@@ -39,16 +39,21 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 8px;
     }
-    header h1 { margin: 0; font-size: 16px; font-weight: 700; }
-    header .badge {
-      font-size: 11px;
-      padding: 4px 10px;
+    header h1 { margin: 0; font-size: 15px; font-weight: 700; }
+    .refresh-btn {
+      font-size: 12px;
+      padding: 6px 12px;
       border-radius: 999px;
-      background: rgba(245, 158, 11, 0.16);
-      color: #fcd34d;
-      font-weight: 600;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--primary);
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
     }
+    .refresh-btn:disabled { opacity: 0.6; cursor: default; }
     main { max-width: 760px; margin: 0 auto; padding: 14px; }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
@@ -177,14 +182,14 @@
 <body>
   <header>
     <h1>تحلیلگر خطا و کارت زرد (xF + xYC)</h1>
-    <span class="badge">v3.0 Unified</span>
+    <button type="button" id="btn-refresh" class="refresh-btn">↻ بروزرسانی</button>
   </header>
 
   <main>
     <!-- Tab 1: Upcoming Fixtures -->
     <section id="tab-fixtures" class="tab-panel active">
       <div class="chips" id="league-chips-up"></div>
-      <div class="status-note" id="data-status">در حال بارگذاری داده‌ها...</div>
+      <div class="status-note" id="data-status">در حال دریافت آخرین داده‌ها...</div>
       <div id="upcoming-list"></div>
     </section>
 
@@ -361,11 +366,14 @@
   </nav>
 
   <script>
-    const DATA_URLS = [
-      './data/matches.json',
-      'https://cdn.jsdelivr.net/gh/hmohammadsany-arch/bar@main/www/data/matches.json',
-      'https://raw.githubusercontent.com/hmohammadsany-arch/bar/main/www/data/matches.json'
-    ];
+    function getDataSources() {
+      const bust = Date.now();
+      return [
+        { url: `https://raw.githubusercontent.com/hmohammadsany-arch/bar/main/www/data/matches.json?t=${bust}`, mode: 'آنلاین (GitHub)' },
+        { url: `https://cdn.jsdelivr.net/gh/hmohammadsany-arch/bar@main/www/data/matches.json?t=${bust}`, mode: 'آنلاین (CDN)' },
+        { url: './data/matches.json', mode: 'آفلاین (کش داخلی)' }
+      ];
+    }
 
     let upcomingMatches = [];
     let completedMatches = [];
@@ -677,26 +685,46 @@
       }).join('');
     }
 
-    async function loadData() {
-      for (const url of DATA_URLS) {
+    async function fetchWithTimeout(url, ms = 8000) {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), ms);
+      try {
+        return await fetch(url, { cache: 'no-store', signal: ctrl.signal });
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    async function loadData(isManual = false) {
+      const btn = document.getElementById('btn-refresh');
+      const statusEl = document.getElementById('data-status');
+      btn.disabled = true;
+      btn.textContent = 'در حال دریافت...';
+      if (isManual) statusEl.textContent = 'در حال اتصال به گیت‌هاب و بروزرسانی داده‌ها...';
+
+      for (const src of getDataSources()) {
         try {
-          const res = await fetch(url, { cache: 'no-store' });
+          const res = await fetchWithTimeout(src.url, 8000);
           if (!res.ok) continue;
           const json = await res.json();
           if (json && (Array.isArray(json.upcoming_matches) || Array.isArray(json.completed_matches))) {
             upcomingMatches = json.upcoming_matches || [];
             completedMatches = json.completed_matches || [];
             backtestData = json.backtest || null;
-            document.getElementById('data-status').textContent =
-              `بروزرسانی از football-data.co.uk: ${new Date(json.updated_at_utc).toLocaleString('fa-IR')} (${upcomingMatches.length} پیش‌رو · ${completedMatches.length} انجام‌شده)`;
+            statusEl.textContent =
+              `${src.mode} · ${new Date(json.updated_at_utc).toLocaleString('fa-IR')} (${upcomingMatches.length} پیش‌رو · ${completedMatches.length} انجام‌شده)`;
             renderUpcoming();
             renderCompleted();
             renderAccuracy();
+            btn.disabled = false;
+            btn.textContent = '↻ بروزرسانی';
             return;
           }
         } catch (_) {}
       }
-      document.getElementById('data-status').textContent = 'حالت آفلاین: می‌توانید از تب ماشین‌حساب استفاده کنید.';
+      statusEl.textContent = 'اتصال اینترنت برقرار نشد؛ می‌توانید از تب ماشین‌حساب استفاده کنید.';
+      btn.disabled = false;
+      btn.textContent = '↻ بروزرسانی';
     }
 
     function switchTab(id) {
@@ -704,10 +732,12 @@
       document.querySelectorAll('.bottom-nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
     }
 
+    document.getElementById('btn-refresh').addEventListener('click', () => loadData(true));
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) loadData(false); });
     document.querySelectorAll('.bottom-nav button').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
     document.querySelectorAll('#tab-calc input, #tab-calc select').forEach(el => el.addEventListener('input', runCalc));
     runCalc();
-    loadData();
+    loadData(false);
   </script>
 </body>
 </html>
