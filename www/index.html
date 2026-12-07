@@ -32,32 +32,42 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(11, 18, 32, 0.92);
+      background: rgba(11, 18, 32, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
-      padding: calc(12px + env(safe-area-inset-top)) 16px 12px;
+      padding: calc(12px + env(safe-area-inset-top)) 14px 12px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
     }
     header h1 { margin: 0; font-size: 15px; font-weight: 700; }
+    .header-actions { display: flex; align-items: center; gap: 6px; }
     .refresh-btn {
-      font-size: 12px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: rgba(56, 189, 248, 0.16);
       border: 1px solid rgba(56, 189, 248, 0.35);
+      background: rgba(56, 189, 248, 0.12);
       color: var(--primary);
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 11px;
       font-weight: 700;
       cursor: pointer;
       white-space: nowrap;
     }
-    .refresh-btn:disabled { opacity: 0.6; cursor: default; }
+    .refresh-btn:disabled { opacity: 0.55; cursor: wait; }
+    header .badge {
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.16);
+      color: #fcd34d;
+      font-weight: 600;
+      white-space: nowrap;
+    }
     main { max-width: 760px; margin: 0 auto; padding: 14px; }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
-    .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 10px; scrollbar-width: none; }
+    .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 8px; scrollbar-width: none; }
     .chips::-webkit-scrollbar { display: none; }
     .chip {
       border: 1px solid var(--border);
@@ -70,6 +80,38 @@
       cursor: pointer;
     }
     .chip.active { background: var(--primary); color: #082f49; border-color: var(--primary); font-weight: 700; }
+    .sort-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+      scrollbar-width: none;
+    }
+    .sort-bar::-webkit-scrollbar { display: none; }
+    .sort-lbl {
+      font-size: 11px;
+      color: var(--muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .sort-chip {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--muted);
+      padding: 5px 11px;
+      border-radius: 10px;
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .sort-chip.active {
+      background: rgba(245, 158, 11, 0.18);
+      color: #fcd34d;
+      border-color: rgba(245, 158, 11, 0.48);
+    }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -77,7 +119,8 @@
       padding: 14px;
       margin-bottom: 12px;
     }
-    .match-head { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); margin-bottom: 8px; gap: 6px; }
+    .match-head { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); margin-bottom: 8px; gap: 6px; flex-wrap: wrap; }
+    .head-right { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .tag-derby { background: rgba(244, 63, 94, 0.16); color: #fda4af; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; }
     .tag-tight { background: rgba(245, 158, 11, 0.16); color: #fcd34d; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; }
     .tag-hit { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; }
@@ -181,21 +224,40 @@
 </head>
 <body>
   <header>
-    <h1>تحلیلگر خطا و کارت زرد (xF + xYC)</h1>
-    <button type="button" id="btn-refresh" class="refresh-btn">↻ بروزرسانی</button>
+    <h1>تحلیلگر خطا و کارت زرد</h1>
+    <div class="header-actions">
+      <button type="button" id="refresh-btn" class="refresh-btn">↻ بروزرسانی</button>
+      <span class="badge">v3.1</span>
+    </div>
   </header>
 
   <main>
     <!-- Tab 1: Upcoming Fixtures -->
     <section id="tab-fixtures" class="tab-panel active">
       <div class="chips" id="league-chips-up"></div>
-      <div class="status-note" id="data-status">در حال دریافت آخرین داده‌ها...</div>
+      <div class="sort-bar" id="sort-bar-up">
+        <span class="sort-lbl">مرتب‌سازی:</span>
+        <button type="button" class="sort-chip active" data-sort="date_asc">نزدیک‌ترین تاریخ</button>
+        <button type="button" class="sort-chip" data-sort="xyc_desc">بیشترین کارت زرد</button>
+        <button type="button" class="sort-chip" data-sort="xyc_asc">کمترین کارت زرد</button>
+        <button type="button" class="sort-chip" data-sort="xf_desc">بیشترین خطا</button>
+        <button type="button" class="sort-chip" data-sort="xf_asc">کمترین خطا</button>
+      </div>
+      <div class="status-note" id="data-status">در حال بارگذاری داده‌ها...</div>
       <div id="upcoming-list"></div>
     </section>
 
     <!-- Tab 2: Completed Matches -->
     <section id="tab-completed" class="tab-panel">
       <div class="chips" id="league-chips-done"></div>
+      <div class="sort-bar" id="sort-bar-done">
+        <span class="sort-lbl">مرتب‌سازی:</span>
+        <button type="button" class="sort-chip active" data-sort="date_desc">جدیدترین تاریخ</button>
+        <button type="button" class="sort-chip" data-sort="yc_desc">بیشترین کارت زرد</button>
+        <button type="button" class="sort-chip" data-sort="yc_asc">کمترین کارت زرد</button>
+        <button type="button" class="sort-chip" data-sort="fouls_desc">بیشترین خطا</button>
+        <button type="button" class="sort-chip" data-sort="fouls_asc">کمترین خطا</button>
+      </div>
       <div id="completed-list"></div>
     </section>
 
@@ -345,7 +407,7 @@
       <div class="card">
         <div class="section-title" style="margin-top:0">مدل سلسله‌مراتبی دومرحله‌ای (xF → xYC)</div>
         <p style="font-size:13px; color:var(--muted)">
-          داده‌های واقعی از <a class="ref-link" href="https://www.football-data.co.uk/" target="_blank">football-data.co.uk</a> هر ۶ ساعت دریافت می‌شوند. ابتدا خطای مورد انتظار هر تیم (<b>xF</b>) با ضرایب کالیبره‌شده همان لیگ محاسبه می‌شود، سپس در مرحله دوم با ضرب <b>xF</b> در نسبت کارت به خطای لیگ، داور (با انقباض بیزی) و شدت خطای هر تیم، <b>کارت زرد مورد انتظار (xYC)</b> و احتمالات Over/Under آن با توزیع دوجمله‌ای منفی برآورد می‌گردد.
+          داده‌های واقعی از <a class="ref-link" href="https://www.football-data.co.uk/" target="_blank">football-data.co.uk</a> و برنامه روزانه بازی‌ها از ESPN هر ۶ ساعت دریافت می‌شوند. ابتدا خطای مورد انتظار هر تیم (<b>xF</b>) با ضرایب کالیبره‌شده همان لیگ محاسبه می‌شود، سپس در مرحله دوم با ضرب <b>xF</b> در نسبت کارت به خطای لیگ، داور (با انقباض بیزی) و شدت خطای هر تیم، <b>کارت زرد مورد انتظار (xYC)</b> و احتمالات Over/Under آن با توزیع دوجمله‌ای منفی برآورد می‌گردد.
         </p>
         <ul style="font-size:13px; padding-right:18px; color:var(--text)">
           <li><b>نرمال‌سازی زمان بدون توپ:</b> (<a class="ref-link" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8607766/" target="_blank">PMC8607766</a>)</li>
@@ -366,20 +428,90 @@
   </nav>
 
   <script>
-    function getDataSources() {
-      const bust = Date.now();
-      return [
-        { url: `https://raw.githubusercontent.com/hmohammadsany-arch/bar/main/www/data/matches.json?t=${bust}`, mode: 'آنلاین (GitHub)' },
-        { url: `https://cdn.jsdelivr.net/gh/hmohammadsany-arch/bar@main/www/data/matches.json?t=${bust}`, mode: 'آنلاین (CDN)' },
-        { url: './data/matches.json', mode: 'آفلاین (کش داخلی)' }
-      ];
-    }
+    const DATA_URLS = [
+      'https://raw.githubusercontent.com/hmohammadsany-arch/bar/main/www/data/matches.json',
+      'https://cdn.jsdelivr.net/gh/hmohammadsany-arch/bar@main/www/data/matches.json',
+      './data/matches.json'
+    ];
 
     let upcomingMatches = [];
     let completedMatches = [];
     let backtestData = null;
     let activeUpLeague = 'ALL';
     let activeDoneLeague = 'ALL';
+    let activeUpSort = 'date_asc';
+    let activeDoneSort = 'date_desc';
+
+    function parseMatchTimestamp(m) {
+      const rawDate = (m && m.date ? String(m.date) : '').trim();
+      const rawTime = (m && m.time ? String(m.time) : '00:00').trim();
+      let y = 0, mo = 1, d = 1;
+      if (rawDate.includes('/')) {
+        const parts = rawDate.split('/').map(Number);
+        if (parts.length === 3 && !parts.some(isNaN)) {
+          d = parts[0];
+          mo = parts[1];
+          y = parts[2] < 100 ? 2000 + parts[2] : parts[2];
+        }
+      } else if (rawDate.includes('-')) {
+        const parts = rawDate.split('-').map(Number);
+        if (parts.length === 3 && !parts.some(isNaN)) {
+          y = parts[0];
+          mo = parts[1];
+          d = parts[2];
+        }
+      }
+      let hh = 0, mm = 0;
+      if (rawTime.includes(':')) {
+        const tp = rawTime.split(':').map(Number);
+        if (tp.length >= 2 && !isNaN(tp[0]) && !isNaN(tp[1])) {
+          hh = tp[0];
+          mm = tp[1];
+        }
+      }
+      if (!y) return Number.MAX_SAFE_INTEGER;
+      return Date.UTC(y, mo - 1, d, hh, mm);
+    }
+
+    function getCompletedYc(m) {
+      return m.total_yc != null ? Number(m.total_yc) : ((Number(m.hy) || 0) + (Number(m.ay) || 0));
+    }
+
+    function sortUpcomingList(list) {
+      const copy = list.slice();
+      copy.sort((a, b) => {
+        const ta = parseMatchTimestamp(a);
+        const tb = parseMatchTimestamp(b);
+        const xycA = Number(a.prediction && a.prediction.xyc_total) || 0;
+        const xycB = Number(b.prediction && b.prediction.xyc_total) || 0;
+        const xfA = Number(a.prediction && a.prediction.xf_total) || 0;
+        const xfB = Number(b.prediction && b.prediction.xf_total) || 0;
+        if (activeUpSort === 'xyc_desc') return (xycB - xycA) || (ta - tb);
+        if (activeUpSort === 'xyc_asc') return (xycA - xycB) || (ta - tb);
+        if (activeUpSort === 'xf_desc') return (xfB - xfA) || (ta - tb);
+        if (activeUpSort === 'xf_asc') return (xfA - xfB) || (ta - tb);
+        return (ta - tb) || (xycB - xycA);
+      });
+      return copy;
+    }
+
+    function sortCompletedList(list) {
+      const copy = list.slice();
+      copy.sort((a, b) => {
+        const ta = parseMatchTimestamp(a);
+        const tb = parseMatchTimestamp(b);
+        const ycA = getCompletedYc(a);
+        const ycB = getCompletedYc(b);
+        const fA = Number(a.total_fouls) || 0;
+        const fB = Number(b.total_fouls) || 0;
+        if (activeDoneSort === 'yc_desc') return (ycB - ycA) || (tb - ta);
+        if (activeDoneSort === 'yc_asc') return (ycA - ycB) || (tb - ta);
+        if (activeDoneSort === 'fouls_desc') return (fB - fA) || (tb - ta);
+        if (activeDoneSort === 'fouls_asc') return (fA - fB) || (tb - ta);
+        return (tb - ta) || (ycB - ycA);
+      });
+      return copy;
+    }
 
     function logGamma(z) {
       const g = 7;
@@ -529,10 +661,11 @@
 
     function renderUpcoming() {
       buildChips('league-chips-up', upcomingMatches, activeUpLeague, code => { activeUpLeague = code; renderUpcoming(); });
-      const filtered = activeUpLeague === 'ALL' ? upcomingMatches : upcomingMatches.filter(m => m.league_code === activeUpLeague);
+      const baseList = activeUpLeague === 'ALL' ? upcomingMatches : upcomingMatches.filter(m => m.league_code === activeUpLeague);
+      const filtered = sortUpcomingList(baseList);
       const wrap = document.getElementById('upcoming-list');
       if (!filtered.length) {
-        wrap.innerHTML = '<div class="card" style="text-align:center;color:var(--muted)">در حال حاضر بازی پیش‌رویی در fixtures.csv ثبت نشده است.</div>';
+        wrap.innerHTML = '<div class="card" style="text-align:center;color:var(--muted)">در حال حاضر بازی پیش‌رویی در ۷ روز آینده ثبت نشده است.</div>';
         return;
       }
       wrap.innerHTML = filtered.map((m, idx) => {
@@ -545,10 +678,16 @@
           const o = (p.yc_over_lines && p.yc_over_lines[k]) || { prob: '-', fair_odds: '-' };
           return `<div class="line-box yc">O ${k}<b>${o.prob}%</b><span>${o.fair_odds}</span></div>`;
         }).join('');
-        const tag = p.derby ? '<span class="tag-derby">دربی پرفشار</span>' : (p.tight_match ? '<span class="tag-tight">بازی نزدیک</span>' : `<span>${m.date} ${m.time || ''}</span>`);
+        const badge = p.derby
+          ? '<span class="tag-derby">دربی پرفشار</span>'
+          : (p.tight_match ? '<span class="tag-tight">بازی نزدیک</span>' : '');
+        const dtStr = `${m.date || ''}${m.time ? ' · ' + m.time : ''}`;
         return `
           <div class="card">
-            <div class="match-head"><span>${m.league_name}</span>${tag}</div>
+            <div class="match-head">
+              <div class="head-right"><span>${m.league_name}</span>${badge}</div>
+              <span dir="ltr">${dtStr}</span>
+            </div>
             <div class="teams-row">
               <div>
                 <div class="team-name">${m.home_team}</div>
@@ -578,7 +717,8 @@
 
     function renderCompleted() {
       buildChips('league-chips-done', completedMatches, activeDoneLeague, code => { activeDoneLeague = code; renderCompleted(); });
-      const filtered = activeDoneLeague === 'ALL' ? completedMatches : completedMatches.filter(m => m.league_code === activeDoneLeague);
+      const baseList = activeDoneLeague === 'ALL' ? completedMatches : completedMatches.filter(m => m.league_code === activeDoneLeague);
+      const filtered = sortCompletedList(baseList);
       const wrap = document.getElementById('completed-list');
       if (!filtered.length) {
         wrap.innerHTML = '<div class="card" style="text-align:center;color:var(--muted)">بازی انجام‌شده‌ای یافت نشد.</div>';
@@ -586,7 +726,7 @@
       }
       wrap.innerHTML = filtered.map(m => {
         const bt = m.backtest;
-        const totYc = m.total_yc != null ? m.total_yc : ((m.hy || 0) + (m.ay || 0));
+        const totYc = getCompletedYc(m);
         const btBadge = bt
           ? `<span class="${bt.ou_hit ? 'tag-hit' : 'tag-miss'}">خطا: ${bt.ou_hit ? 'موفق' : 'ناموفق'}</span>`
           : `<span>${m.date}</span>`;
@@ -649,7 +789,11 @@
         </tr>`;
       }).join('') : '<tr><td colspan="5" style="color:var(--muted)">کالیبراسیون انجام نشده است.</td></tr>';
 
-      const audited = completedMatches.filter(m => m.backtest).slice(0, 12);
+      const audited = completedMatches
+        .filter(m => m.backtest)
+        .slice()
+        .sort((a, b) => parseMatchTimestamp(b) - parseMatchTimestamp(a))
+        .slice(0, 12);
       const chartWrap = document.getElementById('bt-chart-wrap');
       if (audited.length) {
         const w = 360, h = 110, grpW = w / audited.length;
@@ -669,7 +813,7 @@
 
       document.getElementById('bt-audit-list').innerHTML = audited.map(m => {
         const bt = m.backtest;
-        const totYc = m.total_yc != null ? m.total_yc : ((m.hy || 0) + (m.ay || 0));
+        const totYc = getCompletedYc(m);
         return `
           <div class="card">
             <div class="match-head">
@@ -695,36 +839,45 @@
       }
     }
 
-    async function loadData(isManual = false) {
-      const btn = document.getElementById('btn-refresh');
+    async function loadData(manual = false) {
+      const btn = document.getElementById('refresh-btn');
       const statusEl = document.getElementById('data-status');
-      btn.disabled = true;
-      btn.textContent = 'در حال دریافت...';
-      if (isManual) statusEl.textContent = 'در حال اتصال به گیت‌هاب و بروزرسانی داده‌ها...';
+      if (btn) {
+        btn.disabled = true;
+        btn.textContent = 'در حال دریافت...';
+      }
+      if (manual) statusEl.textContent = 'در حال دریافت آخرین آمار از سرور...';
 
-      for (const src of getDataSources()) {
+      const bust = `?t=${Date.now()}`;
+      for (const baseUrl of DATA_URLS) {
         try {
-          const res = await fetchWithTimeout(src.url, 8000);
+          const isRemote = baseUrl.startsWith('http');
+          const res = await fetchWithTimeout(isRemote ? baseUrl + bust : baseUrl, 8000);
           if (!res.ok) continue;
           const json = await res.json();
           if (json && (Array.isArray(json.upcoming_matches) || Array.isArray(json.completed_matches))) {
             upcomingMatches = json.upcoming_matches || [];
             completedMatches = json.completed_matches || [];
             backtestData = json.backtest || null;
+            const srcTag = isRemote ? 'آنلاین' : 'آفلاین (ذخیره‌شده)';
             statusEl.textContent =
-              `${src.mode} · ${new Date(json.updated_at_utc).toLocaleString('fa-IR')} (${upcomingMatches.length} پیش‌رو · ${completedMatches.length} انجام‌شده)`;
+              `بروزرسانی ${srcTag}: ${new Date(json.updated_at_utc).toLocaleString('fa-IR')} (${upcomingMatches.length} پیش‌رو · ${completedMatches.length} انجام‌شده)`;
             renderUpcoming();
             renderCompleted();
             renderAccuracy();
-            btn.disabled = false;
-            btn.textContent = '↻ بروزرسانی';
+            if (btn) {
+              btn.disabled = false;
+              btn.textContent = '↻ بروزرسانی';
+            }
             return;
           }
         } catch (_) {}
       }
-      statusEl.textContent = 'اتصال اینترنت برقرار نشد؛ می‌توانید از تب ماشین‌حساب استفاده کنید.';
-      btn.disabled = false;
-      btn.textContent = '↻ بروزرسانی';
+      statusEl.textContent = 'حالت آفلاین: اتصال به اینترنت برقرار نشد. می‌توانید از تب ماشین‌حساب استفاده کنید.';
+      if (btn) {
+        btn.disabled = false;
+        btn.textContent = '↻ بروزرسانی';
+      }
     }
 
     function switchTab(id) {
@@ -732,8 +885,27 @@
       document.querySelectorAll('.bottom-nav button').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
     }
 
-    document.getElementById('btn-refresh').addEventListener('click', () => loadData(true));
-    document.addEventListener('visibilitychange', () => { if (!document.hidden) loadData(false); });
+    document.getElementById('refresh-btn').addEventListener('click', () => loadData(true));
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') loadData(false);
+    });
+
+    document.querySelectorAll('#sort-bar-up .sort-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeUpSort = btn.dataset.sort;
+        document.querySelectorAll('#sort-bar-up .sort-chip').forEach(b => b.classList.toggle('active', b === btn));
+        renderUpcoming();
+      });
+    });
+
+    document.querySelectorAll('#sort-bar-done .sort-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeDoneSort = btn.dataset.sort;
+        document.querySelectorAll('#sort-bar-done .sort-chip').forEach(b => b.classList.toggle('active', b === btn));
+        renderCompleted();
+      });
+    });
+
     document.querySelectorAll('.bottom-nav button').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
     document.querySelectorAll('#tab-calc input, #tab-calc select').forEach(el => el.addEventListener('input', runCalc));
     runCalc();
