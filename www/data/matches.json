@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-11T07:33:38.314875+00:00",
+  "updated_at_utc": "2026-12-11T13:18:24.158507+00:00",
   "source": "football-data.co.uk + ESPN Live Fixtures",
   "model": "Unified Hierarchical xF -> xYC Negative Binomial v3.1",
   "backtest": {
@@ -242,7 +242,6002 @@
       }
     ]
   },
-  "upcoming_matches": [],
+  "upcoming_matches": [
+    {
+      "id": "T1-0",
+      "league_code": "T1",
+      "league_name": "سوپرلیگ ترکیه",
+      "date": "11/12/2026",
+      "time": "17:00",
+      "home_team": "Corum",
+      "away_team": "Amedspor",
+      "referee": "",
+      "inputs": {
+        "league_avg": 25.97,
+        "cpf_pct": 15.6,
+        "fc_h": 13.15,
+        "fd_h": 11.7,
+        "poss_h": 48,
+        "ppda_h": 11.2,
+        "fc_a": 14.07,
+        "fd_a": 10.81,
+        "poss_a": 59,
+        "ppda_a": 11.2,
+        "ref_fpg": 25.97,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.1,
+        "xf_home": 8.8,
+        "xf_away": 16.3,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 48,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 78.3,
+            "fair_odds": 1.28
+          },
+          "22.5": {
+            "prob": 66.0,
+            "fair_odds": 1.51
+          },
+          "24.5": {
+            "prob": 52.3,
+            "fair_odds": 1.91
+          },
+          "26.5": {
+            "prob": 38.8,
+            "fair_odds": 2.58
+          }
+        },
+        "xyc_total": 4.17,
+        "xyc_home": 1.35,
+        "xyc_away": 2.82,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 16.6,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 73.6,
+            "fair_odds": 1.36
+          },
+          "3.5": {
+            "prob": 56.3,
+            "fair_odds": 1.78
+          },
+          "4.5": {
+            "prob": 39.7,
+            "fair_odds": 2.52
+          },
+          "5.5": {
+            "prob": 26.1,
+            "fair_odds": 3.83
+          }
+        }
+      }
+    },
+    {
+      "id": "D1-1",
+      "league_code": "D1",
+      "league_name": "بوندس‌لیگا آلمان",
+      "date": "11/12/2026",
+      "time": "19:30",
+      "home_team": "Hamburg",
+      "away_team": "Schalke 04",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.81,
+        "cpf_pct": 16.5,
+        "fc_h": 11.84,
+        "fd_h": 11.46,
+        "poss_h": 45,
+        "ppda_h": 11.2,
+        "fc_a": 10.0,
+        "fd_a": 10.88,
+        "poss_a": 43,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.81,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.9,
+        "xf_home": 11.0,
+        "xf_away": 10.9,
+        "ci_80": [
+          15,
+          29
+        ],
+        "expected_poss_home": 53,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 57.9,
+            "fair_odds": 1.73
+          },
+          "22.5": {
+            "prob": 43.5,
+            "fair_odds": 2.3
+          },
+          "24.5": {
+            "prob": 30.4,
+            "fair_odds": 3.29
+          },
+          "26.5": {
+            "prob": 19.8,
+            "fair_odds": 5.05
+          }
+        },
+        "xyc_total": 3.43,
+        "xyc_home": 1.72,
+        "xyc_away": 1.71,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 15.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 63.0,
+            "fair_odds": 1.59
+          },
+          "3.5": {
+            "prob": 43.6,
+            "fair_odds": 2.29
+          },
+          "4.5": {
+            "prob": 27.4,
+            "fair_odds": 3.64
+          },
+          "5.5": {
+            "prob": 15.9,
+            "fair_odds": 6.29
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-2",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "11/12/2026",
+      "time": "19:45",
+      "home_team": "Auxerre",
+      "away_team": "Toulouse",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.85,
+        "cpf_pct": 14.2,
+        "fc_h": 16.05,
+        "fd_h": 11.3,
+        "poss_h": 41,
+        "ppda_h": 11.2,
+        "fc_a": 14.37,
+        "fd_a": 12.41,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.85,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 28.6,
+        "xf_home": 14.4,
+        "xf_away": 14.2,
+        "ci_80": [
+          21,
+          37
+        ],
+        "expected_poss_home": 47,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 90.8,
+            "fair_odds": 1.1
+          },
+          "22.5": {
+            "prob": 83.4,
+            "fair_odds": 1.2
+          },
+          "24.5": {
+            "prob": 73.4,
+            "fair_odds": 1.36
+          },
+          "26.5": {
+            "prob": 61.4,
+            "fair_odds": 1.63
+          }
+        },
+        "xyc_total": 3.92,
+        "xyc_home": 1.96,
+        "xyc_away": 1.96,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 13.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 70.5,
+            "fair_odds": 1.42
+          },
+          "3.5": {
+            "prob": 52.3,
+            "fair_odds": 1.91
+          },
+          "4.5": {
+            "prob": 35.7,
+            "fair_odds": 2.8
+          },
+          "5.5": {
+            "prob": 22.5,
+            "fair_odds": 4.44
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-3",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "11/12/2026",
+      "time": "19:45",
+      "home_team": "Udinese",
+      "away_team": "Frosinone",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.82,
+        "cpf_pct": 14.6,
+        "fc_h": 10.08,
+        "fd_h": 10.56,
+        "poss_h": 47,
+        "ppda_h": 11.2,
+        "fc_a": 14.99,
+        "fd_a": 10.93,
+        "poss_a": 55,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.82,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.1,
+        "xf_home": 8.3,
+        "xf_away": 16.8,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 47,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 77.2,
+            "fair_odds": 1.3
+          },
+          "22.5": {
+            "prob": 65.2,
+            "fair_odds": 1.53
+          },
+          "24.5": {
+            "prob": 52.0,
+            "fair_odds": 1.92
+          },
+          "26.5": {
+            "prob": 39.0,
+            "fair_odds": 2.56
+          }
+        },
+        "xyc_total": 3.46,
+        "xyc_home": 1.24,
+        "xyc_away": 2.22,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 13.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 63.4,
+            "fair_odds": 1.58
+          },
+          "3.5": {
+            "prob": 44.1,
+            "fair_odds": 2.27
+          },
+          "4.5": {
+            "prob": 27.9,
+            "fair_odds": 3.59
+          },
+          "5.5": {
+            "prob": 16.3,
+            "fair_odds": 6.15
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-4",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "11/12/2026",
+      "time": "20:00",
+      "home_team": "Elche",
+      "away_team": "Sevilla",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.68,
+        "cpf_pct": 18.2,
+        "fc_h": 12.64,
+        "fd_h": 13.01,
+        "poss_h": 50,
+        "ppda_h": 11.2,
+        "fc_a": 15.1,
+        "fd_a": 13.01,
+        "poss_a": 54,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.68,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 28.7,
+        "xf_home": 12.0,
+        "xf_away": 16.7,
+        "ci_80": [
+          21,
+          37
+        ],
+        "expected_poss_home": 48,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 91.0,
+            "fair_odds": 1.1
+          },
+          "22.5": {
+            "prob": 83.8,
+            "fair_odds": 1.19
+          },
+          "24.5": {
+            "prob": 73.9,
+            "fair_odds": 1.35
+          },
+          "26.5": {
+            "prob": 62.1,
+            "fair_odds": 1.61
+          }
+        },
+        "xyc_total": 5.35,
+        "xyc_home": 2.23,
+        "xyc_away": 3.12,
+        "yc_ci_80": [
+          2,
+          9
+        ],
+        "card_per_foul": 18.6,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 85.1,
+            "fair_odds": 1.18
+          },
+          "3.5": {
+            "prob": 72.2,
+            "fair_odds": 1.38
+          },
+          "4.5": {
+            "prob": 57.6,
+            "fair_odds": 1.74
+          },
+          "5.5": {
+            "prob": 43.2,
+            "fair_odds": 2.32
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-5",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "11/12/2026",
+      "time": "20:15",
+      "home_team": "Academico Viseu",
+      "away_team": "Arouca",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.01,
+        "cpf_pct": 17.5,
+        "fc_h": 12.29,
+        "fd_h": 12.61,
+        "poss_h": 44,
+        "ppda_h": 11.2,
+        "fc_a": 11.4,
+        "fd_a": 10.7,
+        "poss_a": 49,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.9,
+        "xf_home": 8.8,
+        "xf_away": 12.1,
+        "ci_80": [
+          14,
+          28
+        ],
+        "expected_poss_home": 49,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 51.1,
+            "fair_odds": 1.96
+          },
+          "22.5": {
+            "prob": 36.1,
+            "fair_odds": 2.77
+          },
+          "24.5": {
+            "prob": 23.5,
+            "fair_odds": 4.26
+          },
+          "26.5": {
+            "prob": 14.0,
+            "fair_odds": 7.13
+          }
+        },
+        "xyc_total": 4.18,
+        "xyc_home": 1.68,
+        "xyc_away": 2.49,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 20.0,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 73.8,
+            "fair_odds": 1.35
+          },
+          "3.5": {
+            "prob": 56.6,
+            "fair_odds": 1.77
+          },
+          "4.5": {
+            "prob": 39.9,
+            "fair_odds": 2.51
+          },
+          "5.5": {
+            "prob": 26.2,
+            "fair_odds": 3.82
+          }
+        }
+      }
+    },
+    {
+      "id": "T1-6",
+      "league_code": "T1",
+      "league_name": "سوپرلیگ ترکیه",
+      "date": "12/12/2026",
+      "time": "10:30",
+      "home_team": "Erzurumspor",
+      "away_team": "Kasimpasa",
+      "referee": "",
+      "inputs": {
+        "league_avg": 25.97,
+        "cpf_pct": 15.6,
+        "fc_h": 12.57,
+        "fd_h": 11.74,
+        "poss_h": 44,
+        "ppda_h": 11.2,
+        "fc_a": 15.21,
+        "fd_a": 13.66,
+        "poss_a": 47,
+        "ppda_a": 11.2,
+        "ref_fpg": 25.97,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 27.4,
+        "xf_home": 12.0,
+        "xf_away": 15.5,
+        "ci_80": [
+          20,
+          35
+        ],
+        "expected_poss_home": 51,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 87.5,
+            "fair_odds": 1.14
+          },
+          "22.5": {
+            "prob": 78.6,
+            "fair_odds": 1.27
+          },
+          "24.5": {
+            "prob": 67.1,
+            "fair_odds": 1.49
+          },
+          "26.5": {
+            "prob": 54.2,
+            "fair_odds": 1.84
+          }
+        },
+        "xyc_total": 4.2,
+        "xyc_home": 1.7,
+        "xyc_away": 2.5,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 15.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 74.0,
+            "fair_odds": 1.35
+          },
+          "3.5": {
+            "prob": 56.8,
+            "fair_odds": 1.76
+          },
+          "4.5": {
+            "prob": 40.2,
+            "fair_odds": 2.48
+          },
+          "5.5": {
+            "prob": 26.5,
+            "fair_odds": 3.77
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-7",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "12/12/2026",
+      "time": "13:00",
+      "home_team": "Levante",
+      "away_team": "Alaves",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.68,
+        "cpf_pct": 18.2,
+        "fc_h": 11.35,
+        "fd_h": 11.64,
+        "poss_h": 47,
+        "ppda_h": 11.2,
+        "fc_a": 14.1,
+        "fd_a": 12.89,
+        "poss_a": 51,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.68,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 24.7,
+        "xf_home": 10.3,
+        "xf_away": 14.5,
+        "ci_80": [
+          18,
+          32
+        ],
+        "expected_poss_home": 50,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 76.4,
+            "fair_odds": 1.31
+          },
+          "22.5": {
+            "prob": 63.7,
+            "fair_odds": 1.57
+          },
+          "24.5": {
+            "prob": 49.8,
+            "fair_odds": 2.01
+          },
+          "26.5": {
+            "prob": 36.3,
+            "fair_odds": 2.75
+          }
+        },
+        "xyc_total": 4.2,
+        "xyc_home": 1.7,
+        "xyc_away": 2.51,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.0,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 74.2,
+            "fair_odds": 1.35
+          },
+          "3.5": {
+            "prob": 57.0,
+            "fair_odds": 1.76
+          },
+          "4.5": {
+            "prob": 40.3,
+            "fair_odds": 2.48
+          },
+          "5.5": {
+            "prob": 26.5,
+            "fair_odds": 3.77
+          }
+        }
+      }
+    },
+    {
+      "id": "T1-8",
+      "league_code": "T1",
+      "league_name": "سوپرلیگ ترکیه",
+      "date": "12/12/2026",
+      "time": "13:00",
+      "home_team": "Alanyaspor",
+      "away_team": "Samsunspor",
+      "referee": "",
+      "inputs": {
+        "league_avg": 25.97,
+        "cpf_pct": 15.6,
+        "fc_h": 13.75,
+        "fd_h": 14.27,
+        "poss_h": 43,
+        "ppda_h": 11.2,
+        "fc_a": 13.2,
+        "fd_a": 13.31,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 25.97,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 29.1,
+        "xf_home": 12.8,
+        "xf_away": 16.3,
+        "ci_80": [
+          21,
+          37
+        ],
+        "expected_poss_home": 51,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 92.0,
+            "fair_odds": 1.09
+          },
+          "22.5": {
+            "prob": 85.4,
+            "fair_odds": 1.17
+          },
+          "24.5": {
+            "prob": 76.0,
+            "fair_odds": 1.31
+          },
+          "26.5": {
+            "prob": 64.6,
+            "fair_odds": 1.55
+          }
+        },
+        "xyc_total": 4.37,
+        "xyc_home": 2.01,
+        "xyc_away": 2.36,
+        "yc_ci_80": [
+          1,
+          8
+        ],
+        "card_per_foul": 15.0,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 75.9,
+            "fair_odds": 1.32
+          },
+          "3.5": {
+            "prob": 59.4,
+            "fair_odds": 1.68
+          },
+          "4.5": {
+            "prob": 43.0,
+            "fair_odds": 2.33
+          },
+          "5.5": {
+            "prob": 29.0,
+            "fair_odds": 3.45
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-9",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "12/12/2026",
+      "time": "14:00",
+      "home_team": "Cagliari",
+      "away_team": "Venezia",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.82,
+        "cpf_pct": 14.6,
+        "fc_h": 12.14,
+        "fd_h": 9.78,
+        "poss_h": 39,
+        "ppda_h": 11.2,
+        "fc_a": 10.76,
+        "fd_a": 9.56,
+        "poss_a": 48,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.82,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.3,
+        "xf_home": 8.8,
+        "xf_away": 11.5,
+        "ci_80": [
+          14,
+          27
+        ],
+        "expected_poss_home": 48,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 46.2,
+            "fair_odds": 2.16
+          },
+          "22.5": {
+            "prob": 32.1,
+            "fair_odds": 3.12
+          },
+          "24.5": {
+            "prob": 20.5,
+            "fair_odds": 4.87
+          },
+          "26.5": {
+            "prob": 12.1,
+            "fair_odds": 8.23
+          }
+        },
+        "xyc_total": 3.19,
+        "xyc_home": 1.23,
+        "xyc_away": 1.96,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 15.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 58.7,
+            "fair_odds": 1.7
+          },
+          "3.5": {
+            "prob": 38.9,
+            "fair_odds": 2.57
+          },
+          "4.5": {
+            "prob": 23.4,
+            "fair_odds": 4.27
+          },
+          "5.5": {
+            "prob": 12.9,
+            "fair_odds": 7.74
+          }
+        }
+      }
+    },
+    {
+      "id": "D1-10",
+      "league_code": "D1",
+      "league_name": "بوندس‌لیگا آلمان",
+      "date": "12/12/2026",
+      "time": "14:30",
+      "home_team": "Dortmund",
+      "away_team": "Augsburg",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.81,
+        "cpf_pct": 16.5,
+        "fc_h": 10.17,
+        "fd_h": 10.91,
+        "poss_h": 50,
+        "ppda_h": 11.2,
+        "fc_a": 9.41,
+        "fd_a": 9.93,
+        "poss_a": 55,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.81,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 18.6,
+        "xf_home": 7.4,
+        "xf_away": 11.2,
+        "ci_80": [
+          12,
+          25
+        ],
+        "expected_poss_home": 53,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 33.2,
+            "fair_odds": 3.01
+          },
+          "22.5": {
+            "prob": 20.9,
+            "fair_odds": 4.79
+          },
+          "24.5": {
+            "prob": 12.1,
+            "fair_odds": 8.29
+          },
+          "26.5": {
+            "prob": 6.4,
+            "fair_odds": 15.59
+          }
+        },
+        "xyc_total": 3.1,
+        "xyc_home": 1.23,
+        "xyc_away": 1.87,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 16.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 56.9,
+            "fair_odds": 1.76
+          },
+          "3.5": {
+            "prob": 37.1,
+            "fair_odds": 2.7
+          },
+          "4.5": {
+            "prob": 21.8,
+            "fair_odds": 4.58
+          },
+          "5.5": {
+            "prob": 11.8,
+            "fair_odds": 8.47
+          }
+        }
+      }
+    },
+    {
+      "id": "D1-11",
+      "league_code": "D1",
+      "league_name": "بوندس‌لیگا آلمان",
+      "date": "12/12/2026",
+      "time": "14:30",
+      "home_team": "FC Koln",
+      "away_team": "RB Leipzig",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.81,
+        "cpf_pct": 16.5,
+        "fc_h": 9.24,
+        "fd_h": 10.16,
+        "poss_h": 45,
+        "ppda_h": 11.2,
+        "fc_a": 10.87,
+        "fd_a": 12.38,
+        "poss_a": 57,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.81,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.5,
+        "xf_home": 8.4,
+        "xf_away": 12.1,
+        "ci_80": [
+          14,
+          28
+        ],
+        "expected_poss_home": 45,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 48.0,
+            "fair_odds": 2.08
+          },
+          "22.5": {
+            "prob": 33.8,
+            "fair_odds": 2.96
+          },
+          "24.5": {
+            "prob": 22.0,
+            "fair_odds": 4.54
+          },
+          "26.5": {
+            "prob": 13.3,
+            "fair_odds": 7.53
+          }
+        },
+        "xyc_total": 3.3,
+        "xyc_home": 1.6,
+        "xyc_away": 1.71,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 16.1,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 60.7,
+            "fair_odds": 1.65
+          },
+          "3.5": {
+            "prob": 41.1,
+            "fair_odds": 2.44
+          },
+          "4.5": {
+            "prob": 25.2,
+            "fair_odds": 3.97
+          },
+          "5.5": {
+            "prob": 14.2,
+            "fair_odds": 7.02
+          }
+        }
+      }
+    },
+    {
+      "id": "D1-12",
+      "league_code": "D1",
+      "league_name": "بوندس‌لیگا آلمان",
+      "date": "12/12/2026",
+      "time": "14:30",
+      "home_team": "Paderborn",
+      "away_team": "Elversberg",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.81,
+        "cpf_pct": 16.5,
+        "fc_h": 9.86,
+        "fd_h": 10.16,
+        "poss_h": 46,
+        "ppda_h": 11.2,
+        "fc_a": 11.25,
+        "fd_a": 12.19,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.81,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.0,
+        "xf_home": 10.0,
+        "xf_away": 11.0,
+        "ci_80": [
+          14,
+          28
+        ],
+        "expected_poss_home": 52,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 51.2,
+            "fair_odds": 1.95
+          },
+          "22.5": {
+            "prob": 36.8,
+            "fair_odds": 2.71
+          },
+          "24.5": {
+            "prob": 24.6,
+            "fair_odds": 4.07
+          },
+          "26.5": {
+            "prob": 15.2,
+            "fair_odds": 6.59
+          }
+        },
+        "xyc_total": 3.14,
+        "xyc_home": 1.42,
+        "xyc_away": 1.71,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 15.0,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 57.6,
+            "fair_odds": 1.73
+          },
+          "3.5": {
+            "prob": 37.9,
+            "fair_odds": 2.64
+          },
+          "4.5": {
+            "prob": 22.5,
+            "fair_odds": 4.44
+          },
+          "5.5": {
+            "prob": 12.3,
+            "fair_odds": 8.15
+          }
+        }
+      }
+    },
+    {
+      "id": "D1-13",
+      "league_code": "D1",
+      "league_name": "بوندس‌لیگا آلمان",
+      "date": "12/12/2026",
+      "time": "14:30",
+      "home_team": "Stuttgart",
+      "away_team": "Union Berlin",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.81,
+        "cpf_pct": 16.5,
+        "fc_h": 10.41,
+        "fd_h": 10.31,
+        "poss_h": 45,
+        "ppda_h": 11.2,
+        "fc_a": 11.48,
+        "fd_a": 10.8,
+        "poss_a": 40,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.81,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.9,
+        "xf_home": 9.4,
+        "xf_away": 11.5,
+        "ci_80": [
+          14,
+          28
+        ],
+        "expected_poss_home": 58,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 50.7,
+            "fair_odds": 1.97
+          },
+          "22.5": {
+            "prob": 36.3,
+            "fair_odds": 2.75
+          },
+          "24.5": {
+            "prob": 24.1,
+            "fair_odds": 4.15
+          },
+          "26.5": {
+            "prob": 14.9,
+            "fair_odds": 6.73
+          }
+        },
+        "xyc_total": 3.63,
+        "xyc_home": 1.55,
+        "xyc_away": 2.08,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 66.1,
+            "fair_odds": 1.51
+          },
+          "3.5": {
+            "prob": 47.2,
+            "fair_odds": 2.12
+          },
+          "4.5": {
+            "prob": 30.7,
+            "fair_odds": 3.26
+          },
+          "5.5": {
+            "prob": 18.4,
+            "fair_odds": 5.42
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-14",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "12/12/2026",
+      "time": "15:00",
+      "home_team": "Fulham",
+      "away_team": "Brentford",
+      "referee": "C Kavanagh",
+      "inputs": {
+        "league_avg": 23.53,
+        "cpf_pct": 17.2,
+        "fc_h": 11.08,
+        "fd_h": 10.18,
+        "poss_h": 47,
+        "ppda_h": 11.2,
+        "fc_a": 12.26,
+        "fd_a": 10.92,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.56,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.9,
+        "xf_home": 10.4,
+        "xf_away": 11.5,
+        "ci_80": [
+          15,
+          29
+        ],
+        "expected_poss_home": 51,
+        "ref_fpg": 24.6,
+        "derby": false,
+        "tight_match": true,
+        "over_lines": {
+          "20.5": {
+            "prob": 58.5,
+            "fair_odds": 1.71
+          },
+          "22.5": {
+            "prob": 43.5,
+            "fair_odds": 2.3
+          },
+          "24.5": {
+            "prob": 29.8,
+            "fair_odds": 3.35
+          },
+          "26.5": {
+            "prob": 18.9,
+            "fair_odds": 5.29
+          }
+        },
+        "xyc_total": 3.91,
+        "xyc_home": 1.94,
+        "xyc_away": 1.97,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 70.3,
+            "fair_odds": 1.42
+          },
+          "3.5": {
+            "prob": 52.2,
+            "fair_odds": 1.92
+          },
+          "4.5": {
+            "prob": 35.5,
+            "fair_odds": 2.82
+          },
+          "5.5": {
+            "prob": 22.3,
+            "fair_odds": 4.48
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-15",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "12/12/2026",
+      "time": "15:00",
+      "home_team": "Ipswich",
+      "away_team": "Newcastle",
+      "referee": "P Bankes",
+      "inputs": {
+        "league_avg": 23.53,
+        "cpf_pct": 18.8,
+        "fc_h": 12.05,
+        "fd_h": 11.91,
+        "poss_h": 41,
+        "ppda_h": 11.2,
+        "fc_a": 12.93,
+        "fd_a": 11.55,
+        "poss_a": 47,
+        "ppda_a": 11.2,
+        "ref_fpg": 23.9,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.3,
+        "xf_home": 10.4,
+        "xf_away": 14.9,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 47,
+        "ref_fpg": 23.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 78.9,
+            "fair_odds": 1.27
+          },
+          "22.5": {
+            "prob": 66.9,
+            "fair_odds": 1.5
+          },
+          "24.5": {
+            "prob": 53.3,
+            "fair_odds": 1.88
+          },
+          "26.5": {
+            "prob": 39.7,
+            "fair_odds": 2.52
+          }
+        },
+        "xyc_total": 4.96,
+        "xyc_home": 1.83,
+        "xyc_away": 3.13,
+        "yc_ci_80": [
+          2,
+          9
+        ],
+        "card_per_foul": 19.6,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 82.0,
+            "fair_odds": 1.22
+          },
+          "3.5": {
+            "prob": 67.7,
+            "fair_odds": 1.48
+          },
+          "4.5": {
+            "prob": 52.1,
+            "fair_odds": 1.92
+          },
+          "5.5": {
+            "prob": 37.6,
+            "fair_odds": 2.66
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-16",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "12/12/2026",
+      "time": "15:00",
+      "home_team": "Liverpool",
+      "away_team": "Leeds",
+      "referee": "S Attwell",
+      "inputs": {
+        "league_avg": 23.53,
+        "cpf_pct": 19.1,
+        "fc_h": 12.73,
+        "fd_h": 10.58,
+        "poss_h": 56,
+        "ppda_h": 11.2,
+        "fc_a": 12.79,
+        "fd_a": 11.36,
+        "poss_a": 54,
+        "ppda_a": 11.2,
+        "ref_fpg": 23.96,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.6,
+        "xf_home": 11.4,
+        "xf_away": 12.2,
+        "ci_80": [
+          17,
+          31
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 24.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 69.8,
+            "fair_odds": 1.43
+          },
+          "22.5": {
+            "prob": 55.8,
+            "fair_odds": 1.79
+          },
+          "24.5": {
+            "prob": 41.6,
+            "fair_odds": 2.41
+          },
+          "26.5": {
+            "prob": 28.8,
+            "fair_odds": 3.48
+          }
+        },
+        "xyc_total": 4.23,
+        "xyc_home": 2.19,
+        "xyc_away": 2.04,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 74.5,
+            "fair_odds": 1.34
+          },
+          "3.5": {
+            "prob": 57.4,
+            "fair_odds": 1.74
+          },
+          "4.5": {
+            "prob": 40.7,
+            "fair_odds": 2.45
+          },
+          "5.5": {
+            "prob": 26.9,
+            "fair_odds": 3.72
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-17",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "12/12/2026",
+      "time": "15:15",
+      "home_team": "Villarreal",
+      "away_team": "Vallecano",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.68,
+        "cpf_pct": 18.2,
+        "fc_h": 11.68,
+        "fd_h": 12.18,
+        "poss_h": 56,
+        "ppda_h": 11.2,
+        "fc_a": 12.01,
+        "fd_a": 13.26,
+        "poss_a": 50,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.68,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.6,
+        "xf_home": 11.8,
+        "xf_away": 11.8,
+        "ci_80": [
+          17,
+          31
+        ],
+        "expected_poss_home": 57,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 70.2,
+            "fair_odds": 1.42
+          },
+          "22.5": {
+            "prob": 56.3,
+            "fair_odds": 1.78
+          },
+          "24.5": {
+            "prob": 42.0,
+            "fair_odds": 2.38
+          },
+          "26.5": {
+            "prob": 29.2,
+            "fair_odds": 3.43
+          }
+        },
+        "xyc_total": 4.46,
+        "xyc_home": 2.29,
+        "xyc_away": 2.17,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 18.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 77.1,
+            "fair_odds": 1.3
+          },
+          "3.5": {
+            "prob": 60.8,
+            "fair_odds": 1.64
+          },
+          "4.5": {
+            "prob": 44.4,
+            "fair_odds": 2.25
+          },
+          "5.5": {
+            "prob": 30.2,
+            "fair_odds": 3.31
+          }
+        }
+      }
+    },
+    {
+      "id": "N1-18",
+      "league_code": "N1",
+      "league_name": "اردیویژه هلند",
+      "date": "12/12/2026",
+      "time": "15:30",
+      "home_team": "Utrecht",
+      "away_team": "For Sittard",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.78,
+        "cpf_pct": 14.1,
+        "fc_h": 15.68,
+        "fd_h": 10.18,
+        "poss_h": 45,
+        "ppda_h": 11.2,
+        "fc_a": 11.65,
+        "fd_a": 11.12,
+        "poss_a": 39,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.78,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.5,
+        "xf_home": 14.5,
+        "xf_away": 11.1,
+        "ci_80": [
+          17,
+          34
+        ],
+        "expected_poss_home": 57,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 76.8,
+            "fair_odds": 1.3
+          },
+          "22.5": {
+            "prob": 65.8,
+            "fair_odds": 1.52
+          },
+          "24.5": {
+            "prob": 53.8,
+            "fair_odds": 1.86
+          },
+          "26.5": {
+            "prob": 41.9,
+            "fair_odds": 2.38
+          }
+        },
+        "xyc_total": 3.65,
+        "xyc_home": 2.01,
+        "xyc_away": 1.64,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 14.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 65.0,
+            "fair_odds": 1.54
+          },
+          "3.5": {
+            "prob": 46.9,
+            "fair_odds": 2.13
+          },
+          "4.5": {
+            "prob": 31.2,
+            "fair_odds": 3.2
+          },
+          "5.5": {
+            "prob": 19.5,
+            "fair_odds": 5.13
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-19",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "12/12/2026",
+      "time": "15:30",
+      "home_team": "Estoril",
+      "away_team": "Santa Clara",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.01,
+        "cpf_pct": 17.5,
+        "fc_h": 11.68,
+        "fd_h": 14.58,
+        "poss_h": 50,
+        "ppda_h": 11.2,
+        "fc_a": 15.19,
+        "fd_a": 13.63,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 28.4,
+        "xf_home": 11.9,
+        "xf_away": 16.5,
+        "ci_80": [
+          21,
+          37
+        ],
+        "expected_poss_home": 53,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 90.4,
+            "fair_odds": 1.11
+          },
+          "22.5": {
+            "prob": 82.8,
+            "fair_odds": 1.21
+          },
+          "24.5": {
+            "prob": 72.6,
+            "fair_odds": 1.38
+          },
+          "26.5": {
+            "prob": 60.5,
+            "fair_odds": 1.65
+          }
+        },
+        "xyc_total": 5.22,
+        "xyc_home": 2.12,
+        "xyc_away": 3.1,
+        "yc_ci_80": [
+          2,
+          9
+        ],
+        "card_per_foul": 18.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 84.1,
+            "fair_odds": 1.19
+          },
+          "3.5": {
+            "prob": 70.9,
+            "fair_odds": 1.41
+          },
+          "4.5": {
+            "prob": 55.9,
+            "fair_odds": 1.79
+          },
+          "5.5": {
+            "prob": 41.4,
+            "fair_odds": 2.41
+          }
+        }
+      }
+    },
+    {
+      "id": "T1-20",
+      "league_code": "T1",
+      "league_name": "سوپرلیگ ترکیه",
+      "date": "12/12/2026",
+      "time": "16:00",
+      "home_team": "Eyupspor",
+      "away_team": "Galatasaray",
+      "referee": "",
+      "inputs": {
+        "league_avg": 25.97,
+        "cpf_pct": 15.6,
+        "fc_h": 10.72,
+        "fd_h": 14.99,
+        "poss_h": 42,
+        "ppda_h": 11.2,
+        "fc_a": 12.37,
+        "fd_a": 12.68,
+        "poss_a": 57,
+        "ppda_a": 11.2,
+        "ref_fpg": 25.97,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.9,
+        "xf_home": 8.9,
+        "xf_away": 17.0,
+        "ci_80": [
+          19,
+          34
+        ],
+        "expected_poss_home": 40,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 81.7,
+            "fair_odds": 1.22
+          },
+          "22.5": {
+            "prob": 70.5,
+            "fair_odds": 1.42
+          },
+          "24.5": {
+            "prob": 57.4,
+            "fair_odds": 1.74
+          },
+          "26.5": {
+            "prob": 43.8,
+            "fair_odds": 2.28
+          }
+        },
+        "xyc_total": 3.84,
+        "xyc_home": 1.33,
+        "xyc_away": 2.51,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 14.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 69.2,
+            "fair_odds": 1.44
+          },
+          "3.5": {
+            "prob": 50.9,
+            "fair_odds": 1.96
+          },
+          "4.5": {
+            "prob": 34.3,
+            "fair_odds": 2.91
+          },
+          "5.5": {
+            "prob": 21.4,
+            "fair_odds": 4.66
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-21",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "12/12/2026",
+      "time": "16:15",
+      "home_team": "Paris SG",
+      "away_team": "Paris FC",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.85,
+        "cpf_pct": 14.2,
+        "fc_h": 8.74,
+        "fd_h": 11.02,
+        "poss_h": 64,
+        "ppda_h": 11.2,
+        "fc_a": 13.71,
+        "fd_a": 12.86,
+        "poss_a": 60,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.85,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.9,
+        "xf_home": 8.7,
+        "xf_away": 13.2,
+        "ci_80": [
+          15,
+          29
+        ],
+        "expected_poss_home": 57,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 58.6,
+            "fair_odds": 1.71
+          },
+          "22.5": {
+            "prob": 43.6,
+            "fair_odds": 2.29
+          },
+          "24.5": {
+            "prob": 29.9,
+            "fair_odds": 3.34
+          },
+          "26.5": {
+            "prob": 19.0,
+            "fair_odds": 5.27
+          }
+        },
+        "xyc_total": 3.33,
+        "xyc_home": 1.32,
+        "xyc_away": 2.01,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 15.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 61.1,
+            "fair_odds": 1.64
+          },
+          "3.5": {
+            "prob": 41.5,
+            "fair_odds": 2.41
+          },
+          "4.5": {
+            "prob": 25.6,
+            "fair_odds": 3.9
+          },
+          "5.5": {
+            "prob": 14.5,
+            "fair_odds": 6.88
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-22",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "12/12/2026",
+      "time": "17:00",
+      "home_team": "Lecce",
+      "away_team": "Sassuolo",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.82,
+        "cpf_pct": 14.6,
+        "fc_h": 13.07,
+        "fd_h": 10.16,
+        "poss_h": 48,
+        "ppda_h": 11.2,
+        "fc_a": 10.49,
+        "fd_a": 11.34,
+        "poss_a": 42,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.82,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.0,
+        "xf_home": 13.6,
+        "xf_away": 9.4,
+        "ci_80": [
+          16,
+          30
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 65.2,
+            "fair_odds": 1.53
+          },
+          "22.5": {
+            "prob": 51.1,
+            "fair_odds": 1.96
+          },
+          "24.5": {
+            "prob": 37.5,
+            "fair_odds": 2.67
+          },
+          "26.5": {
+            "prob": 25.6,
+            "fair_odds": 3.9
+          }
+        },
+        "xyc_total": 3.39,
+        "xyc_home": 2.0,
+        "xyc_away": 1.38,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 62.2,
+            "fair_odds": 1.61
+          },
+          "3.5": {
+            "prob": 42.7,
+            "fair_odds": 2.34
+          },
+          "4.5": {
+            "prob": 26.6,
+            "fair_odds": 3.75
+          },
+          "5.5": {
+            "prob": 15.3,
+            "fair_odds": 6.54
+          }
+        }
+      }
+    },
+    {
+      "id": "D1-23",
+      "league_code": "D1",
+      "league_name": "بوندس‌لیگا آلمان",
+      "date": "12/12/2026",
+      "time": "17:30",
+      "home_team": "M'gladbach",
+      "away_team": "Ein Frankfurt",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.81,
+        "cpf_pct": 16.5,
+        "fc_h": 12.85,
+        "fd_h": 9.35,
+        "poss_h": 44,
+        "ppda_h": 11.2,
+        "fc_a": 10.76,
+        "fd_a": 11.76,
+        "poss_a": 55,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.81,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.2,
+        "xf_home": 11.0,
+        "xf_away": 11.1,
+        "ci_80": [
+          15,
+          29
+        ],
+        "expected_poss_home": 46,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 59.7,
+            "fair_odds": 1.68
+          },
+          "22.5": {
+            "prob": 45.4,
+            "fair_odds": 2.2
+          },
+          "24.5": {
+            "prob": 32.1,
+            "fair_odds": 3.12
+          },
+          "26.5": {
+            "prob": 21.2,
+            "fair_odds": 4.73
+          }
+        },
+        "xyc_total": 3.87,
+        "xyc_home": 1.98,
+        "xyc_away": 1.89,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.5,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 69.7,
+            "fair_odds": 1.43
+          },
+          "3.5": {
+            "prob": 51.4,
+            "fair_odds": 1.95
+          },
+          "4.5": {
+            "prob": 34.7,
+            "fair_odds": 2.88
+          },
+          "5.5": {
+            "prob": 21.7,
+            "fair_odds": 4.6
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-24",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "12/12/2026",
+      "time": "17:30",
+      "home_team": "Man City",
+      "away_team": "Chelsea",
+      "referee": "S Barrott",
+      "inputs": {
+        "league_avg": 23.53,
+        "cpf_pct": 16.0,
+        "fc_h": 11.13,
+        "fd_h": 14.11,
+        "poss_h": 57,
+        "ppda_h": 11.2,
+        "fc_a": 9.74,
+        "fd_a": 13.25,
+        "poss_a": 54,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.71,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.2,
+        "xf_home": 10.8,
+        "xf_away": 11.4,
+        "ci_80": [
+          16,
+          29
+        ],
+        "expected_poss_home": 56,
+        "ref_fpg": 21.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 61.0,
+            "fair_odds": 1.64
+          },
+          "22.5": {
+            "prob": 46.1,
+            "fair_odds": 2.17
+          },
+          "24.5": {
+            "prob": 32.2,
+            "fair_odds": 3.11
+          },
+          "26.5": {
+            "prob": 20.8,
+            "fair_odds": 4.81
+          }
+        },
+        "xyc_total": 3.73,
+        "xyc_home": 1.61,
+        "xyc_away": 2.12,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 16.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 67.8,
+            "fair_odds": 1.48
+          },
+          "3.5": {
+            "prob": 49.1,
+            "fair_odds": 2.04
+          },
+          "4.5": {
+            "prob": 32.5,
+            "fair_odds": 3.08
+          },
+          "5.5": {
+            "prob": 19.9,
+            "fair_odds": 5.03
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-25",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "12/12/2026",
+      "time": "17:30",
+      "home_team": "Malaga",
+      "away_team": "Barcelona",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.68,
+        "cpf_pct": 18.2,
+        "fc_h": 11.97,
+        "fd_h": 11.56,
+        "poss_h": 44,
+        "ppda_h": 11.2,
+        "fc_a": 11.18,
+        "fd_a": 12.4,
+        "poss_a": 64,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.68,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.7,
+        "xf_home": 9.2,
+        "xf_away": 13.5,
+        "ci_80": [
+          16,
+          30
+        ],
+        "expected_poss_home": 38,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 64.3,
+            "fair_odds": 1.56
+          },
+          "22.5": {
+            "prob": 49.6,
+            "fair_odds": 2.02
+          },
+          "24.5": {
+            "prob": 35.5,
+            "fair_odds": 2.82
+          },
+          "26.5": {
+            "prob": 23.5,
+            "fair_odds": 4.25
+          }
+        },
+        "xyc_total": 3.94,
+        "xyc_home": 1.66,
+        "xyc_away": 2.28,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 70.7,
+            "fair_odds": 1.41
+          },
+          "3.5": {
+            "prob": 52.6,
+            "fair_odds": 1.9
+          },
+          "4.5": {
+            "prob": 35.9,
+            "fair_odds": 2.78
+          },
+          "5.5": {
+            "prob": 22.7,
+            "fair_odds": 4.4
+          }
+        }
+      }
+    },
+    {
+      "id": "N1-26",
+      "league_code": "N1",
+      "league_name": "اردیویژه هلند",
+      "date": "12/12/2026",
+      "time": "17:45",
+      "home_team": "Heerenveen",
+      "away_team": "Go Ahead Eagles",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.78,
+        "cpf_pct": 14.1,
+        "fc_h": 9.15,
+        "fd_h": 10.98,
+        "poss_h": 50,
+        "ppda_h": 11.2,
+        "fc_a": 8.52,
+        "fd_a": 10.38,
+        "poss_a": 48,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.78,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 16.3,
+        "xf_home": 7.4,
+        "xf_away": 8.9,
+        "ci_80": [
+          10,
+          23
+        ],
+        "expected_poss_home": 55,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 18.8,
+            "fair_odds": 5.33
+          },
+          "22.5": {
+            "prob": 10.6,
+            "fair_odds": 9.4
+          },
+          "24.5": {
+            "prob": 5.6,
+            "fair_odds": 17.92
+          },
+          "26.5": {
+            "prob": 2.7,
+            "fair_odds": 36.71
+          }
+        },
+        "xyc_total": 2.16,
+        "xyc_home": 0.99,
+        "xyc_away": 1.17,
+        "yc_ci_80": [
+          1,
+          4
+        ],
+        "card_per_foul": 13.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 35.9,
+            "fair_odds": 2.78
+          },
+          "3.5": {
+            "prob": 19.0,
+            "fair_odds": 5.26
+          },
+          "4.5": {
+            "prob": 9.1,
+            "fair_odds": 11.01
+          },
+          "5.5": {
+            "prob": 4.0,
+            "fair_odds": 24.97
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-27",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "12/12/2026",
+      "time": "18:00",
+      "home_team": "Maritimo",
+      "away_team": "Rio Ave",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.01,
+        "cpf_pct": 17.5,
+        "fc_h": 14.84,
+        "fd_h": 12.88,
+        "poss_h": 46,
+        "ppda_h": 11.2,
+        "fc_a": 12.68,
+        "fd_a": 13.61,
+        "poss_a": 38,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 27.9,
+        "xf_home": 15.6,
+        "xf_away": 12.3,
+        "ci_80": [
+          20,
+          36
+        ],
+        "expected_poss_home": 56,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 89.0,
+            "fair_odds": 1.12
+          },
+          "22.5": {
+            "prob": 80.7,
+            "fair_odds": 1.24
+          },
+          "24.5": {
+            "prob": 69.9,
+            "fair_odds": 1.43
+          },
+          "26.5": {
+            "prob": 57.4,
+            "fair_odds": 1.74
+          }
+        },
+        "xyc_total": 4.87,
+        "xyc_home": 2.69,
+        "xyc_away": 2.17,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 17.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 81.2,
+            "fair_odds": 1.23
+          },
+          "3.5": {
+            "prob": 66.5,
+            "fair_odds": 1.5
+          },
+          "4.5": {
+            "prob": 50.8,
+            "fair_odds": 1.97
+          },
+          "5.5": {
+            "prob": 36.3,
+            "fair_odds": 2.76
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-28",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "12/12/2026",
+      "time": "19:45",
+      "home_team": "Angers",
+      "away_team": "Strasbourg",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.85,
+        "cpf_pct": 14.2,
+        "fc_h": 10.61,
+        "fd_h": 12.97,
+        "poss_h": 40,
+        "ppda_h": 11.2,
+        "fc_a": 12.08,
+        "fd_a": 12.04,
+        "poss_a": 51,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.85,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.3,
+        "xf_home": 8.4,
+        "xf_away": 14.9,
+        "ci_80": [
+          16,
+          31
+        ],
+        "expected_poss_home": 45,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 68.2,
+            "fair_odds": 1.47
+          },
+          "22.5": {
+            "prob": 53.9,
+            "fair_odds": 1.85
+          },
+          "24.5": {
+            "prob": 39.7,
+            "fair_odds": 2.52
+          },
+          "26.5": {
+            "prob": 27.1,
+            "fair_odds": 3.69
+          }
+        },
+        "xyc_total": 3.32,
+        "xyc_home": 1.22,
+        "xyc_away": 2.1,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 61.0,
+            "fair_odds": 1.64
+          },
+          "3.5": {
+            "prob": 41.4,
+            "fair_odds": 2.41
+          },
+          "4.5": {
+            "prob": 25.5,
+            "fair_odds": 3.92
+          },
+          "5.5": {
+            "prob": 14.5,
+            "fair_odds": 6.91
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-29",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "12/12/2026",
+      "time": "19:45",
+      "home_team": "Brest",
+      "away_team": "Troyes",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.85,
+        "cpf_pct": 14.2,
+        "fc_h": 13.36,
+        "fd_h": 13.05,
+        "poss_h": 46,
+        "ppda_h": 11.2,
+        "fc_a": 12.49,
+        "fd_a": 13.74,
+        "poss_a": 58,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.85,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 28.1,
+        "xf_home": 11.0,
+        "xf_away": 17.1,
+        "ci_80": [
+          20,
+          36
+        ],
+        "expected_poss_home": 50,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 89.5,
+            "fair_odds": 1.12
+          },
+          "22.5": {
+            "prob": 81.4,
+            "fair_odds": 1.23
+          },
+          "24.5": {
+            "prob": 70.8,
+            "fair_odds": 1.41
+          },
+          "26.5": {
+            "prob": 58.4,
+            "fair_odds": 1.71
+          }
+        },
+        "xyc_total": 3.68,
+        "xyc_home": 1.38,
+        "xyc_away": 2.31,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 13.1,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 67.0,
+            "fair_odds": 1.49
+          },
+          "3.5": {
+            "prob": 48.2,
+            "fair_odds": 2.08
+          },
+          "4.5": {
+            "prob": 31.6,
+            "fair_odds": 3.16
+          },
+          "5.5": {
+            "prob": 19.2,
+            "fair_odds": 5.21
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-30",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "12/12/2026",
+      "time": "19:45",
+      "home_team": "Le Havre",
+      "away_team": "Le Mans",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.85,
+        "cpf_pct": 14.2,
+        "fc_h": 14.98,
+        "fd_h": 14.04,
+        "poss_h": 49,
+        "ppda_h": 11.2,
+        "fc_a": 13.81,
+        "fd_a": 11.52,
+        "poss_a": 45,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.85,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 28.7,
+        "xf_home": 13.5,
+        "xf_away": 15.2,
+        "ci_80": [
+          21,
+          37
+        ],
+        "expected_poss_home": 53,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 91.0,
+            "fair_odds": 1.1
+          },
+          "22.5": {
+            "prob": 83.7,
+            "fair_odds": 1.19
+          },
+          "24.5": {
+            "prob": 73.9,
+            "fair_odds": 1.35
+          },
+          "26.5": {
+            "prob": 62.0,
+            "fair_odds": 1.61
+          }
+        },
+        "xyc_total": 4.0,
+        "xyc_home": 1.67,
+        "xyc_away": 2.33,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 13.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 71.6,
+            "fair_odds": 1.4
+          },
+          "3.5": {
+            "prob": 53.7,
+            "fair_odds": 1.86
+          },
+          "4.5": {
+            "prob": 37.0,
+            "fair_odds": 2.7
+          },
+          "5.5": {
+            "prob": 23.6,
+            "fair_odds": 4.23
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-31",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "12/12/2026",
+      "time": "19:45",
+      "home_team": "Nice",
+      "away_team": "Lens",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.85,
+        "cpf_pct": 14.2,
+        "fc_h": 10.24,
+        "fd_h": 10.08,
+        "poss_h": 50,
+        "ppda_h": 11.2,
+        "fc_a": 12.52,
+        "fd_a": 12.69,
+        "poss_a": 57,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.85,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.4,
+        "xf_home": 8.6,
+        "xf_away": 11.8,
+        "ci_80": [
+          14,
+          27
+        ],
+        "expected_poss_home": 50,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 47.4,
+            "fair_odds": 2.11
+          },
+          "22.5": {
+            "prob": 32.7,
+            "fair_odds": 3.06
+          },
+          "24.5": {
+            "prob": 20.7,
+            "fair_odds": 4.84
+          },
+          "26.5": {
+            "prob": 12.0,
+            "fair_odds": 8.34
+          }
+        },
+        "xyc_total": 3.21,
+        "xyc_home": 1.47,
+        "xyc_away": 1.74,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 15.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 59.0,
+            "fair_odds": 1.7
+          },
+          "3.5": {
+            "prob": 39.3,
+            "fair_odds": 2.55
+          },
+          "4.5": {
+            "prob": 23.7,
+            "fair_odds": 4.23
+          },
+          "5.5": {
+            "prob": 13.1,
+            "fair_odds": 7.63
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-32",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "12/12/2026",
+      "time": "19:45",
+      "home_team": "Como",
+      "away_team": "Bologna",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.82,
+        "cpf_pct": 14.6,
+        "fc_h": 8.08,
+        "fd_h": 10.68,
+        "poss_h": 59,
+        "ppda_h": 11.2,
+        "fc_a": 12.57,
+        "fd_a": 13.59,
+        "poss_a": 54,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.82,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.1,
+        "xf_home": 9.5,
+        "xf_away": 12.6,
+        "ci_80": [
+          15,
+          29
+        ],
+        "expected_poss_home": 57,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 59.4,
+            "fair_odds": 1.68
+          },
+          "22.5": {
+            "prob": 45.0,
+            "fair_odds": 2.22
+          },
+          "24.5": {
+            "prob": 31.7,
+            "fair_odds": 3.15
+          },
+          "26.5": {
+            "prob": 20.8,
+            "fair_odds": 4.81
+          }
+        },
+        "xyc_total": 3.19,
+        "xyc_home": 1.31,
+        "xyc_away": 1.88,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 58.7,
+            "fair_odds": 1.7
+          },
+          "3.5": {
+            "prob": 38.9,
+            "fair_odds": 2.57
+          },
+          "4.5": {
+            "prob": 23.4,
+            "fair_odds": 4.28
+          },
+          "5.5": {
+            "prob": 12.9,
+            "fair_odds": 7.75
+          }
+        }
+      }
+    },
+    {
+      "id": "N1-33",
+      "league_code": "N1",
+      "league_name": "اردیویژه هلند",
+      "date": "12/12/2026",
+      "time": "20:00",
+      "home_team": "Zwolle",
+      "away_team": "Excelsior",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.78,
+        "cpf_pct": 14.1,
+        "fc_h": 10.88,
+        "fd_h": 9.45,
+        "poss_h": 46,
+        "ppda_h": 11.2,
+        "fc_a": 10.96,
+        "fd_a": 7.86,
+        "poss_a": 48,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.78,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 18.0,
+        "xf_home": 7.2,
+        "xf_away": 10.7,
+        "ci_80": [
+          12,
+          25
+        ],
+        "expected_poss_home": 51,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": true,
+        "over_lines": {
+          "20.5": {
+            "prob": 29.6,
+            "fair_odds": 3.38
+          },
+          "22.5": {
+            "prob": 18.7,
+            "fair_odds": 5.34
+          },
+          "24.5": {
+            "prob": 11.0,
+            "fair_odds": 9.07
+          },
+          "26.5": {
+            "prob": 6.1,
+            "fair_odds": 16.52
+          }
+        },
+        "xyc_total": 2.49,
+        "xyc_home": 1.05,
+        "xyc_away": 1.44,
+        "yc_ci_80": [
+          1,
+          5
+        ],
+        "card_per_foul": 13.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 43.6,
+            "fair_odds": 2.29
+          },
+          "3.5": {
+            "prob": 25.3,
+            "fair_odds": 3.95
+          },
+          "4.5": {
+            "prob": 13.4,
+            "fair_odds": 7.49
+          },
+          "5.5": {
+            "prob": 6.5,
+            "fair_odds": 15.33
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-34",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "12/12/2026",
+      "time": "20:00",
+      "home_team": "Betis",
+      "away_team": "Santander",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.68,
+        "cpf_pct": 18.2,
+        "fc_h": 10.18,
+        "fd_h": 12.97,
+        "poss_h": 50,
+        "ppda_h": 11.2,
+        "fc_a": 11.47,
+        "fd_a": 12.89,
+        "poss_a": 43,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.68,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.0,
+        "xf_home": 10.0,
+        "xf_away": 12.0,
+        "ci_80": [
+          15,
+          29
+        ],
+        "expected_poss_home": 59,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 59.3,
+            "fair_odds": 1.69
+          },
+          "22.5": {
+            "prob": 44.3,
+            "fair_odds": 2.26
+          },
+          "24.5": {
+            "prob": 30.6,
+            "fair_odds": 3.27
+          },
+          "26.5": {
+            "prob": 19.5,
+            "fair_odds": 5.13
+          }
+        },
+        "xyc_total": 4.09,
+        "xyc_home": 1.82,
+        "xyc_away": 2.27,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 18.6,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 72.8,
+            "fair_odds": 1.37
+          },
+          "3.5": {
+            "prob": 55.2,
+            "fair_odds": 1.81
+          },
+          "4.5": {
+            "prob": 38.5,
+            "fair_odds": 2.6
+          },
+          "5.5": {
+            "prob": 25.0,
+            "fair_odds": 4.01
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-35",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "12/12/2026",
+      "time": "20:30",
+      "home_team": "Gil Vicente",
+      "away_team": "Sp Lisbon",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.01,
+        "cpf_pct": 17.5,
+        "fc_h": 14.01,
+        "fd_h": 13.89,
+        "poss_h": 52,
+        "ppda_h": 11.2,
+        "fc_a": 11.96,
+        "fd_a": 12.62,
+        "poss_a": 59,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 26.0,
+        "xf_home": 11.9,
+        "xf_away": 14.0,
+        "ci_80": [
+          19,
+          34
+        ],
+        "expected_poss_home": 46,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 82.2,
+            "fair_odds": 1.22
+          },
+          "22.5": {
+            "prob": 71.2,
+            "fair_odds": 1.41
+          },
+          "24.5": {
+            "prob": 58.1,
+            "fair_odds": 1.72
+          },
+          "26.5": {
+            "prob": 44.6,
+            "fair_odds": 2.24
+          }
+        },
+        "xyc_total": 4.45,
+        "xyc_home": 1.94,
+        "xyc_away": 2.5,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 17.1,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 77.0,
+            "fair_odds": 1.3
+          },
+          "3.5": {
+            "prob": 60.7,
+            "fair_odds": 1.65
+          },
+          "4.5": {
+            "prob": 44.2,
+            "fair_odds": 2.26
+          },
+          "5.5": {
+            "prob": 30.1,
+            "fair_odds": 3.33
+          }
+        }
+      }
+    },
+    {
+      "id": "T1-36",
+      "league_code": "T1",
+      "league_name": "سوپرلیگ ترکیه",
+      "date": "13/12/2026",
+      "time": "10:30",
+      "home_team": "Kocaelispor",
+      "away_team": "Genclerbirligi",
+      "referee": "",
+      "inputs": {
+        "league_avg": 25.97,
+        "cpf_pct": 15.6,
+        "fc_h": 13.33,
+        "fd_h": 14.89,
+        "poss_h": 49,
+        "ppda_h": 11.2,
+        "fc_a": 14.04,
+        "fd_a": 12.17,
+        "poss_a": 44,
+        "ppda_a": 11.2,
+        "ref_fpg": 25.97,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 28.8,
+        "xf_home": 12.0,
+        "xf_away": 16.8,
+        "ci_80": [
+          21,
+          37
+        ],
+        "expected_poss_home": 56,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 91.2,
+            "fair_odds": 1.1
+          },
+          "22.5": {
+            "prob": 84.1,
+            "fair_odds": 1.19
+          },
+          "24.5": {
+            "prob": 74.3,
+            "fair_odds": 1.35
+          },
+          "26.5": {
+            "prob": 62.6,
+            "fair_odds": 1.6
+          }
+        },
+        "xyc_total": 4.59,
+        "xyc_home": 1.97,
+        "xyc_away": 2.62,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 15.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 78.3,
+            "fair_odds": 1.28
+          },
+          "3.5": {
+            "prob": 62.6,
+            "fair_odds": 1.6
+          },
+          "4.5": {
+            "prob": 46.4,
+            "fair_odds": 2.15
+          },
+          "5.5": {
+            "prob": 32.2,
+            "fair_odds": 3.11
+          }
+        }
+      }
+    },
+    {
+      "id": "N1-37",
+      "league_code": "N1",
+      "league_name": "اردیویژه هلند",
+      "date": "13/12/2026",
+      "time": "11:15",
+      "home_team": "PSV Eindhoven",
+      "away_team": "Telstar",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.78,
+        "cpf_pct": 14.1,
+        "fc_h": 11.05,
+        "fd_h": 8.82,
+        "poss_h": 55,
+        "ppda_h": 11.2,
+        "fc_a": 10.55,
+        "fd_a": 14.25,
+        "poss_a": 44,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.78,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.0,
+        "xf_home": 12.8,
+        "xf_away": 8.3,
+        "ci_80": [
+          14,
+          29
+        ],
+        "expected_poss_home": 62,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 51.2,
+            "fair_odds": 1.95
+          },
+          "22.5": {
+            "prob": 37.9,
+            "fair_odds": 2.64
+          },
+          "24.5": {
+            "prob": 26.3,
+            "fair_odds": 3.8
+          },
+          "26.5": {
+            "prob": 17.2,
+            "fair_odds": 5.82
+          }
+        },
+        "xyc_total": 3.05,
+        "xyc_home": 1.94,
+        "xyc_away": 1.1,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.5,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 54.9,
+            "fair_odds": 1.82
+          },
+          "3.5": {
+            "prob": 35.9,
+            "fair_odds": 2.78
+          },
+          "4.5": {
+            "prob": 21.6,
+            "fair_odds": 4.64
+          },
+          "5.5": {
+            "prob": 12.0,
+            "fair_odds": 8.3
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-38",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "13/12/2026",
+      "time": "11:30",
+      "home_team": "Lazio",
+      "away_team": "Roma",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.82,
+        "cpf_pct": 14.6,
+        "fc_h": 10.55,
+        "fd_h": 12.47,
+        "poss_h": 56,
+        "ppda_h": 11.2,
+        "fc_a": 11.02,
+        "fd_a": 9.8,
+        "poss_a": 59,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.82,
+        "derby": true
+      },
+      "prediction": {
+        "xf_total": 24.8,
+        "xf_home": 9.8,
+        "xf_away": 15.0,
+        "ci_80": [
+          17,
+          33
+        ],
+        "expected_poss_home": 49,
+        "ref_fpg": 21.8,
+        "derby": true,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 75.0,
+            "fair_odds": 1.33
+          },
+          "22.5": {
+            "prob": 62.9,
+            "fair_odds": 1.59
+          },
+          "24.5": {
+            "prob": 49.9,
+            "fair_odds": 2.0
+          },
+          "26.5": {
+            "prob": 37.4,
+            "fair_odds": 2.68
+          }
+        },
+        "xyc_total": 4.28,
+        "xyc_home": 1.54,
+        "xyc_away": 2.74,
+        "yc_ci_80": [
+          1,
+          8
+        ],
+        "card_per_foul": 17.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 74.2,
+            "fair_odds": 1.35
+          },
+          "3.5": {
+            "prob": 57.5,
+            "fair_odds": 1.74
+          },
+          "4.5": {
+            "prob": 41.4,
+            "fair_odds": 2.42
+          },
+          "5.5": {
+            "prob": 27.9,
+            "fair_odds": 3.58
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-39",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "13/12/2026",
+      "time": "13:00",
+      "home_team": "Ath Madrid",
+      "away_team": "Valencia",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.68,
+        "cpf_pct": 18.2,
+        "fc_h": 11.94,
+        "fd_h": 11.22,
+        "poss_h": 56,
+        "ppda_h": 11.2,
+        "fc_a": 13.89,
+        "fd_a": 11.47,
+        "poss_a": 40,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.68,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.0,
+        "xf_home": 11.7,
+        "xf_away": 11.3,
+        "ci_80": [
+          16,
+          30
+        ],
+        "expected_poss_home": 63,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 66.2,
+            "fair_odds": 1.51
+          },
+          "22.5": {
+            "prob": 51.7,
+            "fair_odds": 1.94
+          },
+          "24.5": {
+            "prob": 37.5,
+            "fair_odds": 2.67
+          },
+          "26.5": {
+            "prob": 25.2,
+            "fair_odds": 3.97
+          }
+        },
+        "xyc_total": 4.18,
+        "xyc_home": 2.13,
+        "xyc_away": 2.05,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 18.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 73.8,
+            "fair_odds": 1.35
+          },
+          "3.5": {
+            "prob": 56.6,
+            "fair_odds": 1.77
+          },
+          "4.5": {
+            "prob": 39.9,
+            "fair_odds": 2.51
+          },
+          "5.5": {
+            "prob": 26.2,
+            "fair_odds": 3.82
+          }
+        }
+      }
+    },
+    {
+      "id": "T1-40",
+      "league_code": "T1",
+      "league_name": "سوپرلیگ ترکیه",
+      "date": "13/12/2026",
+      "time": "13:00",
+      "home_team": "Goztep",
+      "away_team": "Konyaspor",
+      "referee": "",
+      "inputs": {
+        "league_avg": 25.97,
+        "cpf_pct": 15.6,
+        "fc_h": 15.5,
+        "fd_h": 9.89,
+        "poss_h": 53,
+        "ppda_h": 11.2,
+        "fc_a": 12.26,
+        "fd_a": 13.46,
+        "poss_a": 43,
+        "ppda_a": 11.2,
+        "ref_fpg": 25.97,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.7,
+        "xf_home": 16.7,
+        "xf_away": 9.0,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 57,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 81.1,
+            "fair_odds": 1.23
+          },
+          "22.5": {
+            "prob": 69.7,
+            "fair_odds": 1.43
+          },
+          "24.5": {
+            "prob": 56.5,
+            "fair_odds": 1.77
+          },
+          "26.5": {
+            "prob": 42.9,
+            "fair_odds": 2.33
+          }
+        },
+        "xyc_total": 3.94,
+        "xyc_home": 2.47,
+        "xyc_away": 1.48,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 15.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 70.6,
+            "fair_odds": 1.42
+          },
+          "3.5": {
+            "prob": 52.6,
+            "fair_odds": 1.9
+          },
+          "4.5": {
+            "prob": 36.0,
+            "fair_odds": 2.78
+          },
+          "5.5": {
+            "prob": 22.9,
+            "fair_odds": 4.37
+          }
+        }
+      }
+    },
+    {
+      "id": "T1-41",
+      "league_code": "T1",
+      "league_name": "سوپرلیگ ترکیه",
+      "date": "13/12/2026",
+      "time": "13:00",
+      "home_team": "Rizespor",
+      "away_team": "Buyuksehyr",
+      "referee": "",
+      "inputs": {
+        "league_avg": 25.97,
+        "cpf_pct": 15.6,
+        "fc_h": 11.37,
+        "fd_h": 13.24,
+        "poss_h": 52,
+        "ppda_h": 11.2,
+        "fc_a": 12.64,
+        "fd_a": 11.39,
+        "poss_a": 51,
+        "ppda_a": 11.2,
+        "ref_fpg": 25.97,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.1,
+        "xf_home": 9.3,
+        "xf_away": 13.8,
+        "ci_80": [
+          16,
+          30
+        ],
+        "expected_poss_home": 53,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 66.8,
+            "fair_odds": 1.5
+          },
+          "22.5": {
+            "prob": 52.4,
+            "fair_odds": 1.91
+          },
+          "24.5": {
+            "prob": 38.2,
+            "fair_odds": 2.62
+          },
+          "26.5": {
+            "prob": 25.8,
+            "fair_odds": 3.87
+          }
+        },
+        "xyc_total": 3.64,
+        "xyc_home": 1.5,
+        "xyc_away": 2.14,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 15.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 66.2,
+            "fair_odds": 1.51
+          },
+          "3.5": {
+            "prob": 47.4,
+            "fair_odds": 2.11
+          },
+          "4.5": {
+            "prob": 31.0,
+            "fair_odds": 3.23
+          },
+          "5.5": {
+            "prob": 18.7,
+            "fair_odds": 5.34
+          }
+        }
+      }
+    },
+    {
+      "id": "N1-42",
+      "league_code": "N1",
+      "league_name": "اردیویژه هلند",
+      "date": "13/12/2026",
+      "time": "13:30",
+      "home_team": "Groningen",
+      "away_team": "Feyenoord",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.78,
+        "cpf_pct": 14.1,
+        "fc_h": 11.65,
+        "fd_h": 11.28,
+        "poss_h": 54,
+        "ppda_h": 11.2,
+        "fc_a": 8.65,
+        "fd_a": 12.75,
+        "poss_a": 58,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.78,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.3,
+        "xf_home": 11.9,
+        "xf_away": 9.3,
+        "ci_80": [
+          14,
+          29
+        ],
+        "expected_poss_home": 48,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 52.7,
+            "fair_odds": 1.9
+          },
+          "22.5": {
+            "prob": 39.4,
+            "fair_odds": 2.54
+          },
+          "24.5": {
+            "prob": 27.6,
+            "fair_odds": 3.62
+          },
+          "26.5": {
+            "prob": 18.2,
+            "fair_odds": 5.49
+          }
+        },
+        "xyc_total": 2.83,
+        "xyc_home": 1.6,
+        "xyc_away": 1.22,
+        "yc_ci_80": [
+          1,
+          5
+        ],
+        "card_per_foul": 13.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 50.7,
+            "fair_odds": 1.97
+          },
+          "3.5": {
+            "prob": 31.8,
+            "fair_odds": 3.15
+          },
+          "4.5": {
+            "prob": 18.2,
+            "fair_odds": 5.49
+          },
+          "5.5": {
+            "prob": 9.7,
+            "fair_odds": 10.31
+          }
+        }
+      }
+    },
+    {
+      "id": "N1-43",
+      "league_code": "N1",
+      "league_name": "اردیویژه هلند",
+      "date": "13/12/2026",
+      "time": "13:30",
+      "home_team": "Willem II",
+      "away_team": "Den Haag",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.78,
+        "cpf_pct": 14.1,
+        "fc_h": 10.82,
+        "fd_h": 9.52,
+        "poss_h": 37,
+        "ppda_h": 11.2,
+        "fc_a": 12.07,
+        "fd_a": 10.73,
+        "poss_a": 47,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.78,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.6,
+        "xf_home": 9.3,
+        "xf_away": 13.3,
+        "ci_80": [
+          15,
+          31
+        ],
+        "expected_poss_home": 47,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": true,
+        "over_lines": {
+          "20.5": {
+            "prob": 61.5,
+            "fair_odds": 1.63
+          },
+          "22.5": {
+            "prob": 48.4,
+            "fair_odds": 2.07
+          },
+          "24.5": {
+            "prob": 35.9,
+            "fair_odds": 2.79
+          },
+          "26.5": {
+            "prob": 25.2,
+            "fair_odds": 3.97
+          }
+        },
+        "xyc_total": 3.31,
+        "xyc_home": 1.39,
+        "xyc_away": 1.92,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.6,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 59.6,
+            "fair_odds": 1.68
+          },
+          "3.5": {
+            "prob": 40.8,
+            "fair_odds": 2.45
+          },
+          "4.5": {
+            "prob": 25.8,
+            "fair_odds": 3.88
+          },
+          "5.5": {
+            "prob": 15.2,
+            "fair_odds": 6.6
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-44",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "13/12/2026",
+      "time": "14:00",
+      "home_team": "Arsenal",
+      "away_team": "Bournemouth",
+      "referee": "A Madley",
+      "inputs": {
+        "league_avg": 23.53,
+        "cpf_pct": 17.6,
+        "fc_h": 10.85,
+        "fd_h": 14.27,
+        "poss_h": 53,
+        "ppda_h": 11.2,
+        "fc_a": 13.1,
+        "fd_a": 12.4,
+        "poss_a": 55,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.46,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 28.3,
+        "xf_home": 9.9,
+        "xf_away": 18.4,
+        "ci_80": [
+          21,
+          36
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 24.5,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 90.1,
+            "fair_odds": 1.11
+          },
+          "22.5": {
+            "prob": 82.4,
+            "fair_odds": 1.21
+          },
+          "24.5": {
+            "prob": 72.0,
+            "fair_odds": 1.39
+          },
+          "26.5": {
+            "prob": 59.9,
+            "fair_odds": 1.67
+          }
+        },
+        "xyc_total": 5.06,
+        "xyc_home": 1.76,
+        "xyc_away": 3.3,
+        "yc_ci_80": [
+          2,
+          9
+        ],
+        "card_per_foul": 17.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 82.8,
+            "fair_odds": 1.21
+          },
+          "3.5": {
+            "prob": 68.9,
+            "fair_odds": 1.45
+          },
+          "4.5": {
+            "prob": 53.5,
+            "fair_odds": 1.87
+          },
+          "5.5": {
+            "prob": 39.0,
+            "fair_odds": 2.56
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-45",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "13/12/2026",
+      "time": "14:00",
+      "home_team": "Brighton",
+      "away_team": "Everton",
+      "referee": "D England",
+      "inputs": {
+        "league_avg": 23.53,
+        "cpf_pct": 17.4,
+        "fc_h": 13.09,
+        "fd_h": 10.47,
+        "poss_h": 59,
+        "ppda_h": 11.2,
+        "fc_a": 9.53,
+        "fd_a": 11.0,
+        "poss_a": 47,
+        "ppda_a": 11.2,
+        "ref_fpg": 23.07,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.3,
+        "xf_home": 12.7,
+        "xf_away": 7.5,
+        "ci_80": [
+          14,
+          27
+        ],
+        "expected_poss_home": 58,
+        "ref_fpg": 23.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 46.1,
+            "fair_odds": 2.17
+          },
+          "22.5": {
+            "prob": 31.5,
+            "fair_odds": 3.18
+          },
+          "24.5": {
+            "prob": 19.7,
+            "fair_odds": 5.08
+          },
+          "26.5": {
+            "prob": 11.3,
+            "fair_odds": 8.86
+          }
+        },
+        "xyc_total": 3.72,
+        "xyc_home": 2.29,
+        "xyc_away": 1.43,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 18.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 67.5,
+            "fair_odds": 1.48
+          },
+          "3.5": {
+            "prob": 48.8,
+            "fair_odds": 2.05
+          },
+          "4.5": {
+            "prob": 32.2,
+            "fair_odds": 3.1
+          },
+          "5.5": {
+            "prob": 19.7,
+            "fair_odds": 5.08
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-46",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "13/12/2026",
+      "time": "14:00",
+      "home_team": "Sunderland",
+      "away_team": "Nott'm Forest",
+      "referee": "R Jones",
+      "inputs": {
+        "league_avg": 23.53,
+        "cpf_pct": 15.5,
+        "fc_h": 12.42,
+        "fd_h": 12.39,
+        "poss_h": 42,
+        "ppda_h": 11.2,
+        "fc_a": 13.07,
+        "fd_a": 10.85,
+        "poss_a": 51,
+        "ppda_a": 11.2,
+        "ref_fpg": 25.18,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 26.9,
+        "xf_home": 10.0,
+        "xf_away": 16.9,
+        "ci_80": [
+          19,
+          35
+        ],
+        "expected_poss_home": 46,
+        "ref_fpg": 25.2,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 85.6,
+            "fair_odds": 1.17
+          },
+          "22.5": {
+            "prob": 75.8,
+            "fair_odds": 1.32
+          },
+          "24.5": {
+            "prob": 63.7,
+            "fair_odds": 1.57
+          },
+          "26.5": {
+            "prob": 50.5,
+            "fair_odds": 1.98
+          }
+        },
+        "xyc_total": 4.09,
+        "xyc_home": 1.6,
+        "xyc_away": 2.49,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 15.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 72.7,
+            "fair_odds": 1.38
+          },
+          "3.5": {
+            "prob": 55.1,
+            "fair_odds": 1.81
+          },
+          "4.5": {
+            "prob": 38.4,
+            "fair_odds": 2.6
+          },
+          "5.5": {
+            "prob": 24.9,
+            "fair_odds": 4.02
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-47",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "13/12/2026",
+      "time": "14:00",
+      "home_team": "Lorient",
+      "away_team": "Lille",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.85,
+        "cpf_pct": 14.2,
+        "fc_h": 10.79,
+        "fd_h": 14.08,
+        "poss_h": 42,
+        "ppda_h": 11.2,
+        "fc_a": 11.86,
+        "fd_a": 14.17,
+        "poss_a": 48,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.85,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.7,
+        "xf_home": 10.5,
+        "xf_away": 15.3,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 48,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 81.2,
+            "fair_odds": 1.23
+          },
+          "22.5": {
+            "prob": 69.8,
+            "fair_odds": 1.43
+          },
+          "24.5": {
+            "prob": 56.6,
+            "fair_odds": 1.77
+          },
+          "26.5": {
+            "prob": 43.1,
+            "fair_odds": 2.32
+          }
+        },
+        "xyc_total": 3.66,
+        "xyc_home": 1.41,
+        "xyc_away": 2.25,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 14.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 66.6,
+            "fair_odds": 1.5
+          },
+          "3.5": {
+            "prob": 47.8,
+            "fair_odds": 2.09
+          },
+          "4.5": {
+            "prob": 31.2,
+            "fair_odds": 3.2
+          },
+          "5.5": {
+            "prob": 18.9,
+            "fair_odds": 5.3
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-48",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "13/12/2026",
+      "time": "14:00",
+      "home_team": "Inter",
+      "away_team": "Torino",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.82,
+        "cpf_pct": 14.6,
+        "fc_h": 10.18,
+        "fd_h": 9.68,
+        "poss_h": 62,
+        "ppda_h": 11.2,
+        "fc_a": 10.69,
+        "fd_a": 12.09,
+        "poss_a": 43,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.82,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.6,
+        "xf_home": 12.4,
+        "xf_away": 8.2,
+        "ci_80": [
+          14,
+          28
+        ],
+        "expected_poss_home": 63,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 48.9,
+            "fair_odds": 2.04
+          },
+          "22.5": {
+            "prob": 34.6,
+            "fair_odds": 2.89
+          },
+          "24.5": {
+            "prob": 22.6,
+            "fair_odds": 4.42
+          },
+          "26.5": {
+            "prob": 13.7,
+            "fair_odds": 7.31
+          }
+        },
+        "xyc_total": 2.96,
+        "xyc_home": 1.8,
+        "xyc_away": 1.16,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 54.2,
+            "fair_odds": 1.84
+          },
+          "3.5": {
+            "prob": 34.4,
+            "fair_odds": 2.91
+          },
+          "4.5": {
+            "prob": 19.7,
+            "fair_odds": 5.08
+          },
+          "5.5": {
+            "prob": 10.3,
+            "fair_odds": 9.7
+          }
+        }
+      }
+    },
+    {
+      "id": "D1-49",
+      "league_code": "D1",
+      "league_name": "بوندس‌لیگا آلمان",
+      "date": "13/12/2026",
+      "time": "14:30",
+      "home_team": "Mainz",
+      "away_team": "Freiburg",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.81,
+        "cpf_pct": 16.5,
+        "fc_h": 12.96,
+        "fd_h": 9.84,
+        "poss_h": 49,
+        "ppda_h": 11.2,
+        "fc_a": 10.12,
+        "fd_a": 12.57,
+        "poss_a": 54,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.81,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.8,
+        "xf_home": 12.7,
+        "xf_away": 10.1,
+        "ci_80": [
+          16,
+          30
+        ],
+        "expected_poss_home": 51,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 64.3,
+            "fair_odds": 1.56
+          },
+          "22.5": {
+            "prob": 50.2,
+            "fair_odds": 1.99
+          },
+          "24.5": {
+            "prob": 36.7,
+            "fair_odds": 2.73
+          },
+          "26.5": {
+            "prob": 25.0,
+            "fair_odds": 4.0
+          }
+        },
+        "xyc_total": 4.02,
+        "xyc_home": 2.23,
+        "xyc_away": 1.79,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.6,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 71.8,
+            "fair_odds": 1.39
+          },
+          "3.5": {
+            "prob": 53.9,
+            "fair_odds": 1.85
+          },
+          "4.5": {
+            "prob": 37.2,
+            "fair_odds": 2.69
+          },
+          "5.5": {
+            "prob": 23.8,
+            "fair_odds": 4.2
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-50",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "13/12/2026",
+      "time": "15:15",
+      "home_team": "La Coruna",
+      "away_team": "Ath Bilbao",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.68,
+        "cpf_pct": 18.2,
+        "fc_h": 11.76,
+        "fd_h": 12.68,
+        "poss_h": 44,
+        "ppda_h": 11.2,
+        "fc_a": 13.22,
+        "fd_a": 12.26,
+        "poss_a": 55,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.68,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.6,
+        "xf_home": 9.4,
+        "xf_away": 16.3,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 46,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 80.6,
+            "fair_odds": 1.24
+          },
+          "22.5": {
+            "prob": 69.0,
+            "fair_odds": 1.45
+          },
+          "24.5": {
+            "prob": 55.7,
+            "fair_odds": 1.8
+          },
+          "26.5": {
+            "prob": 42.2,
+            "fair_odds": 2.37
+          }
+        },
+        "xyc_total": 4.59,
+        "xyc_home": 1.66,
+        "xyc_away": 2.94,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 17.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 78.5,
+            "fair_odds": 1.27
+          },
+          "3.5": {
+            "prob": 62.8,
+            "fair_odds": 1.59
+          },
+          "4.5": {
+            "prob": 46.6,
+            "fair_odds": 2.15
+          },
+          "5.5": {
+            "prob": 32.2,
+            "fair_odds": 3.1
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-51",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "13/12/2026",
+      "time": "15:30",
+      "home_team": "Casa Pia",
+      "away_team": "Nacional",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.01,
+        "cpf_pct": 17.5,
+        "fc_h": 12.5,
+        "fd_h": 14.27,
+        "poss_h": 42,
+        "ppda_h": 11.2,
+        "fc_a": 11.77,
+        "fd_a": 11.76,
+        "poss_a": 42,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 24.2,
+        "xf_home": 10.3,
+        "xf_away": 13.9,
+        "ci_80": [
+          17,
+          32
+        ],
+        "expected_poss_home": 53,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 73.5,
+            "fair_odds": 1.36
+          },
+          "22.5": {
+            "prob": 60.1,
+            "fair_odds": 1.66
+          },
+          "24.5": {
+            "prob": 46.0,
+            "fair_odds": 2.18
+          },
+          "26.5": {
+            "prob": 32.8,
+            "fair_odds": 3.05
+          }
+        },
+        "xyc_total": 4.2,
+        "xyc_home": 1.81,
+        "xyc_away": 2.39,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 74.1,
+            "fair_odds": 1.35
+          },
+          "3.5": {
+            "prob": 56.9,
+            "fair_odds": 1.76
+          },
+          "4.5": {
+            "prob": 40.3,
+            "fair_odds": 2.48
+          },
+          "5.5": {
+            "prob": 26.5,
+            "fair_odds": 3.78
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-52",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "13/12/2026",
+      "time": "15:30",
+      "home_team": "Moreirense",
+      "away_team": "Famalicao",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.01,
+        "cpf_pct": 17.5,
+        "fc_h": 12.84,
+        "fd_h": 14.62,
+        "poss_h": 42,
+        "ppda_h": 11.2,
+        "fc_a": 11.74,
+        "fd_a": 15.47,
+        "poss_a": 49,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 27.9,
+        "xf_home": 13.0,
+        "xf_away": 15.0,
+        "ci_80": [
+          20,
+          36
+        ],
+        "expected_poss_home": 47,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 89.0,
+            "fair_odds": 1.12
+          },
+          "22.5": {
+            "prob": 80.7,
+            "fair_odds": 1.24
+          },
+          "24.5": {
+            "prob": 69.9,
+            "fair_odds": 1.43
+          },
+          "26.5": {
+            "prob": 57.4,
+            "fair_odds": 1.74
+          }
+        },
+        "xyc_total": 4.93,
+        "xyc_home": 2.24,
+        "xyc_away": 2.68,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 17.6,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 81.7,
+            "fair_odds": 1.22
+          },
+          "3.5": {
+            "prob": 67.3,
+            "fair_odds": 1.49
+          },
+          "4.5": {
+            "prob": 51.6,
+            "fair_odds": 1.94
+          },
+          "5.5": {
+            "prob": 37.1,
+            "fair_odds": 2.69
+          }
+        }
+      }
+    },
+    {
+      "id": "N1-53",
+      "league_code": "N1",
+      "league_name": "اردیویژه هلند",
+      "date": "13/12/2026",
+      "time": "15:45",
+      "home_team": "AZ Alkmaar",
+      "away_team": "Nijmegen",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.78,
+        "cpf_pct": 14.1,
+        "fc_h": 10.95,
+        "fd_h": 11.62,
+        "poss_h": 62,
+        "ppda_h": 11.2,
+        "fc_a": 9.92,
+        "fd_a": 12.78,
+        "poss_a": 58,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.78,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.8,
+        "xf_home": 11.8,
+        "xf_away": 10.9,
+        "ci_80": [
+          15,
+          31
+        ],
+        "expected_poss_home": 56,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 62.3,
+            "fair_odds": 1.6
+          },
+          "22.5": {
+            "prob": 49.3,
+            "fair_odds": 2.03
+          },
+          "24.5": {
+            "prob": 36.8,
+            "fair_odds": 2.72
+          },
+          "26.5": {
+            "prob": 25.9,
+            "fair_odds": 3.86
+          }
+        },
+        "xyc_total": 3.36,
+        "xyc_home": 1.68,
+        "xyc_away": 1.68,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 60.5,
+            "fair_odds": 1.65
+          },
+          "3.5": {
+            "prob": 41.8,
+            "fair_odds": 2.39
+          },
+          "4.5": {
+            "prob": 26.6,
+            "fair_odds": 3.76
+          },
+          "5.5": {
+            "prob": 15.8,
+            "fair_odds": 6.32
+          }
+        }
+      }
+    },
+    {
+      "id": "T1-54",
+      "league_code": "T1",
+      "league_name": "سوپرلیگ ترکیه",
+      "date": "13/12/2026",
+      "time": "16:00",
+      "home_team": "Fenerbahce",
+      "away_team": "Trabzonspor",
+      "referee": "",
+      "inputs": {
+        "league_avg": 25.97,
+        "cpf_pct": 15.6,
+        "fc_h": 12.42,
+        "fd_h": 12.19,
+        "poss_h": 54,
+        "ppda_h": 11.2,
+        "fc_a": 10.79,
+        "fd_a": 14.72,
+        "poss_a": 53,
+        "ppda_a": 11.2,
+        "ref_fpg": 25.97,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 24.0,
+        "xf_home": 12.9,
+        "xf_away": 11.1,
+        "ci_80": [
+          17,
+          31
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 72.1,
+            "fair_odds": 1.39
+          },
+          "22.5": {
+            "prob": 58.5,
+            "fair_odds": 1.71
+          },
+          "24.5": {
+            "prob": 44.3,
+            "fair_odds": 2.26
+          },
+          "26.5": {
+            "prob": 31.2,
+            "fair_odds": 3.2
+          }
+        },
+        "xyc_total": 3.63,
+        "xyc_home": 1.94,
+        "xyc_away": 1.69,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 15.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 66.1,
+            "fair_odds": 1.51
+          },
+          "3.5": {
+            "prob": 47.2,
+            "fair_odds": 2.12
+          },
+          "4.5": {
+            "prob": 30.8,
+            "fair_odds": 3.25
+          },
+          "5.5": {
+            "prob": 18.6,
+            "fair_odds": 5.39
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-55",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "13/12/2026",
+      "time": "16:15",
+      "home_team": "Rennes",
+      "away_team": "Monaco",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.85,
+        "cpf_pct": 14.2,
+        "fc_h": 12.46,
+        "fd_h": 11.74,
+        "poss_h": 56,
+        "ppda_h": 11.2,
+        "fc_a": 12.09,
+        "fd_a": 12.81,
+        "poss_a": 52,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.85,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.7,
+        "xf_home": 12.4,
+        "xf_away": 11.3,
+        "ci_80": [
+          17,
+          31
+        ],
+        "expected_poss_home": 53,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 70.3,
+            "fair_odds": 1.42
+          },
+          "22.5": {
+            "prob": 56.3,
+            "fair_odds": 1.77
+          },
+          "24.5": {
+            "prob": 42.1,
+            "fair_odds": 2.38
+          },
+          "26.5": {
+            "prob": 29.2,
+            "fair_odds": 3.42
+          }
+        },
+        "xyc_total": 3.5,
+        "xyc_home": 1.89,
+        "xyc_away": 1.62,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 64.1,
+            "fair_odds": 1.56
+          },
+          "3.5": {
+            "prob": 44.9,
+            "fair_odds": 2.23
+          },
+          "4.5": {
+            "prob": 28.6,
+            "fair_odds": 3.5
+          },
+          "5.5": {
+            "prob": 16.8,
+            "fair_odds": 5.95
+          }
+        }
+      }
+    },
+    {
+      "id": "D1-56",
+      "league_code": "D1",
+      "league_name": "بوندس‌لیگا آلمان",
+      "date": "13/12/2026",
+      "time": "16:30",
+      "home_team": "Hoffenheim",
+      "away_team": "Bayern Munich",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.81,
+        "cpf_pct": 16.5,
+        "fc_h": 11.66,
+        "fd_h": 10.27,
+        "poss_h": 50,
+        "ppda_h": 11.2,
+        "fc_a": 9.2,
+        "fd_a": 8.84,
+        "poss_a": 64,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.81,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 18.6,
+        "xf_home": 7.5,
+        "xf_away": 11.1,
+        "ci_80": [
+          12,
+          25
+        ],
+        "expected_poss_home": 45,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 33.3,
+            "fair_odds": 3.0
+          },
+          "22.5": {
+            "prob": 21.0,
+            "fair_odds": 4.76
+          },
+          "24.5": {
+            "prob": 12.1,
+            "fair_odds": 8.24
+          },
+          "26.5": {
+            "prob": 6.5,
+            "fair_odds": 15.47
+          }
+        },
+        "xyc_total": 2.68,
+        "xyc_home": 1.1,
+        "xyc_away": 1.58,
+        "yc_ci_80": [
+          1,
+          5
+        ],
+        "card_per_foul": 14.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 48.4,
+            "fair_odds": 2.07
+          },
+          "3.5": {
+            "prob": 28.9,
+            "fair_odds": 3.47
+          },
+          "4.5": {
+            "prob": 15.4,
+            "fair_odds": 6.48
+          },
+          "5.5": {
+            "prob": 7.5,
+            "fair_odds": 13.25
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-57",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "13/12/2026",
+      "time": "16:30",
+      "home_team": "Coventry",
+      "away_team": "Aston Villa",
+      "referee": "J Gillett",
+      "inputs": {
+        "league_avg": 23.53,
+        "cpf_pct": 18.5,
+        "fc_h": 10.71,
+        "fd_h": 11.73,
+        "poss_h": 43,
+        "ppda_h": 11.2,
+        "fc_a": 11.21,
+        "fd_a": 13.56,
+        "poss_a": 51,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.17,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.6,
+        "xf_home": 10.6,
+        "xf_away": 13.0,
+        "ci_80": [
+          17,
+          31
+        ],
+        "expected_poss_home": 46,
+        "ref_fpg": 24.2,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 69.8,
+            "fair_odds": 1.43
+          },
+          "22.5": {
+            "prob": 55.8,
+            "fair_odds": 1.79
+          },
+          "24.5": {
+            "prob": 41.6,
+            "fair_odds": 2.41
+          },
+          "26.5": {
+            "prob": 28.8,
+            "fair_odds": 3.48
+          }
+        },
+        "xyc_total": 4.08,
+        "xyc_home": 1.59,
+        "xyc_away": 2.49,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 72.5,
+            "fair_odds": 1.38
+          },
+          "3.5": {
+            "prob": 54.9,
+            "fair_odds": 1.82
+          },
+          "4.5": {
+            "prob": 38.2,
+            "fair_odds": 2.62
+          },
+          "5.5": {
+            "prob": 24.7,
+            "fair_odds": 4.05
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-58",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "13/12/2026",
+      "time": "17:00",
+      "home_team": "Parma",
+      "away_team": "Fiorentina",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.82,
+        "cpf_pct": 14.6,
+        "fc_h": 9.83,
+        "fd_h": 12.35,
+        "poss_h": 35,
+        "ppda_h": 11.2,
+        "fc_a": 12.37,
+        "fd_a": 12.12,
+        "poss_a": 55,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.82,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 26.9,
+        "xf_home": 8.3,
+        "xf_away": 18.6,
+        "ci_80": [
+          19,
+          35
+        ],
+        "expected_poss_home": 40,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 84.5,
+            "fair_odds": 1.18
+          },
+          "22.5": {
+            "prob": 74.8,
+            "fair_odds": 1.34
+          },
+          "24.5": {
+            "prob": 63.0,
+            "fair_odds": 1.59
+          },
+          "26.5": {
+            "prob": 50.3,
+            "fair_odds": 1.99
+          }
+        },
+        "xyc_total": 4.03,
+        "xyc_home": 1.17,
+        "xyc_away": 2.86,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 15.0,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 71.9,
+            "fair_odds": 1.39
+          },
+          "3.5": {
+            "prob": 54.1,
+            "fair_odds": 1.85
+          },
+          "4.5": {
+            "prob": 37.4,
+            "fair_odds": 2.67
+          },
+          "5.5": {
+            "prob": 24.0,
+            "fair_odds": 4.16
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-59",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "13/12/2026",
+      "time": "17:30",
+      "home_team": "Sociedad",
+      "away_team": "Getafe",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.68,
+        "cpf_pct": 18.2,
+        "fc_h": 11.19,
+        "fd_h": 10.2,
+        "poss_h": 52,
+        "ppda_h": 11.2,
+        "fc_a": 14.26,
+        "fd_a": 12.47,
+        "poss_a": 45,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.68,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.3,
+        "xf_home": 10.8,
+        "xf_away": 11.5,
+        "ci_80": [
+          16,
+          29
+        ],
+        "expected_poss_home": 58,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 61.5,
+            "fair_odds": 1.63
+          },
+          "22.5": {
+            "prob": 46.6,
+            "fair_odds": 2.14
+          },
+          "24.5": {
+            "prob": 32.7,
+            "fair_odds": 3.06
+          },
+          "26.5": {
+            "prob": 21.2,
+            "fair_odds": 4.71
+          }
+        },
+        "xyc_total": 4.14,
+        "xyc_home": 1.93,
+        "xyc_away": 2.21,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 18.6,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 73.4,
+            "fair_odds": 1.36
+          },
+          "3.5": {
+            "prob": 56.0,
+            "fair_odds": 1.79
+          },
+          "4.5": {
+            "prob": 39.3,
+            "fair_odds": 2.54
+          },
+          "5.5": {
+            "prob": 25.7,
+            "fair_odds": 3.9
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-60",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "13/12/2026",
+      "time": "18:00",
+      "home_team": "Guimaraes",
+      "away_team": "Alverca",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.01,
+        "cpf_pct": 17.5,
+        "fc_h": 15.96,
+        "fd_h": 11.88,
+        "poss_h": 60,
+        "ppda_h": 11.2,
+        "fc_a": 13.96,
+        "fd_a": 12.6,
+        "poss_a": 47,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 28.0,
+        "xf_home": 16.6,
+        "xf_away": 11.4,
+        "ci_80": [
+          20,
+          36
+        ],
+        "expected_poss_home": 58,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 89.3,
+            "fair_odds": 1.12
+          },
+          "22.5": {
+            "prob": 81.1,
+            "fair_odds": 1.23
+          },
+          "24.5": {
+            "prob": 70.3,
+            "fair_odds": 1.42
+          },
+          "26.5": {
+            "prob": 57.9,
+            "fair_odds": 1.73
+          }
+        },
+        "xyc_total": 4.78,
+        "xyc_home": 2.9,
+        "xyc_away": 1.88,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 17.1,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 80.4,
+            "fair_odds": 1.24
+          },
+          "3.5": {
+            "prob": 65.4,
+            "fair_odds": 1.53
+          },
+          "4.5": {
+            "prob": 49.5,
+            "fair_odds": 2.02
+          },
+          "5.5": {
+            "prob": 35.0,
+            "fair_odds": 2.86
+          }
+        }
+      }
+    },
+    {
+      "id": "D1-61",
+      "league_code": "D1",
+      "league_name": "بوندس‌لیگا آلمان",
+      "date": "13/12/2026",
+      "time": "18:30",
+      "home_team": "Werder Bremen",
+      "away_team": "Leverkusen",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.81,
+        "cpf_pct": 16.5,
+        "fc_h": 10.56,
+        "fd_h": 10.34,
+        "poss_h": 48,
+        "ppda_h": 11.2,
+        "fc_a": 10.27,
+        "fd_a": 10.76,
+        "poss_a": 63,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.81,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.7,
+        "xf_home": 8.0,
+        "xf_away": 12.6,
+        "ci_80": [
+          14,
+          28
+        ],
+        "expected_poss_home": 44,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 48.9,
+            "fair_odds": 2.04
+          },
+          "22.5": {
+            "prob": 34.7,
+            "fair_odds": 2.88
+          },
+          "24.5": {
+            "prob": 22.7,
+            "fair_odds": 4.4
+          },
+          "26.5": {
+            "prob": 13.8,
+            "fair_odds": 7.24
+          }
+        },
+        "xyc_total": 3.55,
+        "xyc_home": 1.32,
+        "xyc_away": 2.22,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 17.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 64.8,
+            "fair_odds": 1.54
+          },
+          "3.5": {
+            "prob": 45.7,
+            "fair_odds": 2.19
+          },
+          "4.5": {
+            "prob": 29.3,
+            "fair_odds": 3.41
+          },
+          "5.5": {
+            "prob": 17.4,
+            "fair_odds": 5.76
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-62",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "13/12/2026",
+      "time": "19:00",
+      "home_team": "Crystal Palace",
+      "away_team": "Man United",
+      "referee": "S Hooper",
+      "inputs": {
+        "league_avg": 23.53,
+        "cpf_pct": 19.2,
+        "fc_h": 11.08,
+        "fd_h": 10.73,
+        "poss_h": 41,
+        "ppda_h": 11.2,
+        "fc_a": 11.55,
+        "fd_a": 12.28,
+        "poss_a": 56,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.31,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 24.0,
+        "xf_home": 9.2,
+        "xf_away": 14.7,
+        "ci_80": [
+          17,
+          31
+        ],
+        "expected_poss_home": 45,
+        "ref_fpg": 24.3,
+        "derby": false,
+        "tight_match": true,
+        "over_lines": {
+          "20.5": {
+            "prob": 72.1,
+            "fair_odds": 1.39
+          },
+          "22.5": {
+            "prob": 58.5,
+            "fair_odds": 1.71
+          },
+          "24.5": {
+            "prob": 44.3,
+            "fair_odds": 2.26
+          },
+          "26.5": {
+            "prob": 31.3,
+            "fair_odds": 3.2
+          }
+        },
+        "xyc_total": 4.82,
+        "xyc_home": 1.84,
+        "xyc_away": 2.98,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 20.1,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 80.8,
+            "fair_odds": 1.24
+          },
+          "3.5": {
+            "prob": 65.9,
+            "fair_odds": 1.52
+          },
+          "4.5": {
+            "prob": 50.1,
+            "fair_odds": 2.0
+          },
+          "5.5": {
+            "prob": 35.6,
+            "fair_odds": 2.81
+          }
+        }
+      }
+    },
+    {
+      "id": "N1-63",
+      "league_code": "N1",
+      "league_name": "اردیویژه هلند",
+      "date": "13/12/2026",
+      "time": "19:00",
+      "home_team": "Ajax",
+      "away_team": "Cambuur",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.78,
+        "cpf_pct": 14.1,
+        "fc_h": 9.92,
+        "fd_h": 10.35,
+        "poss_h": 52,
+        "ppda_h": 11.2,
+        "fc_a": 11.75,
+        "fd_a": 13.88,
+        "poss_a": 49,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.78,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.1,
+        "xf_home": 10.6,
+        "xf_away": 11.6,
+        "ci_80": [
+          15,
+          30
+        ],
+        "expected_poss_home": 57,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 58.5,
+            "fair_odds": 1.71
+          },
+          "22.5": {
+            "prob": 45.2,
+            "fair_odds": 2.21
+          },
+          "24.5": {
+            "prob": 32.9,
+            "fair_odds": 3.04
+          },
+          "26.5": {
+            "prob": 22.6,
+            "fair_odds": 4.43
+          }
+        },
+        "xyc_total": 3.4,
+        "xyc_home": 1.71,
+        "xyc_away": 1.7,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 15.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 61.2,
+            "fair_odds": 1.63
+          },
+          "3.5": {
+            "prob": 42.6,
+            "fair_odds": 2.35
+          },
+          "4.5": {
+            "prob": 27.3,
+            "fair_odds": 3.66
+          },
+          "5.5": {
+            "prob": 16.3,
+            "fair_odds": 6.12
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-64",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "13/12/2026",
+      "time": "19:45",
+      "home_team": "Lyon",
+      "away_team": "Marseille",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.85,
+        "cpf_pct": 14.2,
+        "fc_h": 12.9,
+        "fd_h": 12.07,
+        "poss_h": 47,
+        "ppda_h": 11.2,
+        "fc_a": 11.36,
+        "fd_a": 11.83,
+        "poss_a": 48,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.85,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.6,
+        "xf_home": 10.9,
+        "xf_away": 11.7,
+        "ci_80": [
+          16,
+          30
+        ],
+        "expected_poss_home": 52,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 63.6,
+            "fair_odds": 1.57
+          },
+          "22.5": {
+            "prob": 48.9,
+            "fair_odds": 2.05
+          },
+          "24.5": {
+            "prob": 34.8,
+            "fair_odds": 2.87
+          },
+          "26.5": {
+            "prob": 22.9,
+            "fair_odds": 4.36
+          }
+        },
+        "xyc_total": 3.03,
+        "xyc_home": 1.42,
+        "xyc_away": 1.61,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 13.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 55.5,
+            "fair_odds": 1.8
+          },
+          "3.5": {
+            "prob": 35.7,
+            "fair_odds": 2.8
+          },
+          "4.5": {
+            "prob": 20.7,
+            "fair_odds": 4.82
+          },
+          "5.5": {
+            "prob": 11.0,
+            "fair_odds": 9.05
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-65",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "13/12/2026",
+      "time": "19:45",
+      "home_team": "Napoli",
+      "away_team": "Milan",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.82,
+        "cpf_pct": 14.6,
+        "fc_h": 10.1,
+        "fd_h": 9.55,
+        "poss_h": 54,
+        "ppda_h": 11.2,
+        "fc_a": 9.79,
+        "fd_a": 12.42,
+        "poss_a": 48,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.82,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 19.5,
+        "xf_home": 11.2,
+        "xf_away": 8.3,
+        "ci_80": [
+          13,
+          26
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 40.0,
+            "fair_odds": 2.5
+          },
+          "22.5": {
+            "prob": 26.5,
+            "fair_odds": 3.77
+          },
+          "24.5": {
+            "prob": 16.2,
+            "fair_odds": 6.19
+          },
+          "26.5": {
+            "prob": 9.1,
+            "fair_odds": 11.01
+          }
+        },
+        "xyc_total": 2.82,
+        "xyc_home": 1.53,
+        "xyc_away": 1.29,
+        "yc_ci_80": [
+          1,
+          5
+        ],
+        "card_per_foul": 14.5,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 51.4,
+            "fair_odds": 1.95
+          },
+          "3.5": {
+            "prob": 31.6,
+            "fair_odds": 3.16
+          },
+          "4.5": {
+            "prob": 17.5,
+            "fair_odds": 5.71
+          },
+          "5.5": {
+            "prob": 8.9,
+            "fair_odds": 11.27
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-66",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "13/12/2026",
+      "time": "20:00",
+      "home_team": "Real Madrid",
+      "away_team": "Osasuna",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.68,
+        "cpf_pct": 18.2,
+        "fc_h": 8.67,
+        "fd_h": 15.05,
+        "poss_h": 60,
+        "ppda_h": 11.2,
+        "fc_a": 14.39,
+        "fd_a": 11.22,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.68,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 24.3,
+        "xf_home": 7.8,
+        "xf_away": 16.5,
+        "ci_80": [
+          17,
+          32
+        ],
+        "expected_poss_home": 62,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 74.2,
+            "fair_odds": 1.35
+          },
+          "22.5": {
+            "prob": 61.0,
+            "fair_odds": 1.64
+          },
+          "24.5": {
+            "prob": 46.9,
+            "fair_odds": 2.13
+          },
+          "26.5": {
+            "prob": 33.6,
+            "fair_odds": 2.97
+          }
+        },
+        "xyc_total": 4.67,
+        "xyc_home": 1.64,
+        "xyc_away": 3.02,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 19.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 79.3,
+            "fair_odds": 1.26
+          },
+          "3.5": {
+            "prob": 63.8,
+            "fair_odds": 1.57
+          },
+          "4.5": {
+            "prob": 47.7,
+            "fair_odds": 2.1
+          },
+          "5.5": {
+            "prob": 33.3,
+            "fair_odds": 3.0
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-67",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "13/12/2026",
+      "time": "20:30",
+      "home_team": "Porto",
+      "away_team": "Estrela",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.01,
+        "cpf_pct": 17.5,
+        "fc_h": 14.12,
+        "fd_h": 11.98,
+        "poss_h": 59,
+        "ppda_h": 11.2,
+        "fc_a": 13.03,
+        "fd_a": 12.54,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 24.8,
+        "xf_home": 13.5,
+        "xf_away": 11.3,
+        "ci_80": [
+          18,
+          32
+        ],
+        "expected_poss_home": 62,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 76.4,
+            "fair_odds": 1.31
+          },
+          "22.5": {
+            "prob": 63.7,
+            "fair_odds": 1.57
+          },
+          "24.5": {
+            "prob": 49.8,
+            "fair_odds": 2.01
+          },
+          "26.5": {
+            "prob": 36.4,
+            "fair_odds": 2.75
+          }
+        },
+        "xyc_total": 4.01,
+        "xyc_home": 1.96,
+        "xyc_away": 2.05,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 16.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 71.6,
+            "fair_odds": 1.4
+          },
+          "3.5": {
+            "prob": 53.8,
+            "fair_odds": 1.86
+          },
+          "4.5": {
+            "prob": 37.1,
+            "fair_odds": 2.7
+          },
+          "5.5": {
+            "prob": 23.7,
+            "fair_odds": 4.22
+          }
+        }
+      }
+    },
+    {
+      "id": "T1-68",
+      "league_code": "T1",
+      "league_name": "سوپرلیگ ترکیه",
+      "date": "14/12/2026",
+      "time": "17:00",
+      "home_team": "Gaziantep",
+      "away_team": "Besiktas",
+      "referee": "",
+      "inputs": {
+        "league_avg": 25.97,
+        "cpf_pct": 15.6,
+        "fc_h": 11.95,
+        "fd_h": 14.14,
+        "poss_h": 54,
+        "ppda_h": 11.2,
+        "fc_a": 14.15,
+        "fd_a": 14.22,
+        "poss_a": 61,
+        "ppda_a": 11.2,
+        "ref_fpg": 25.97,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 29.6,
+        "xf_home": 12.1,
+        "xf_away": 17.4,
+        "ci_80": [
+          22,
+          38
+        ],
+        "expected_poss_home": 45,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 92.9,
+            "fair_odds": 1.08
+          },
+          "22.5": {
+            "prob": 86.8,
+            "fair_odds": 1.15
+          },
+          "24.5": {
+            "prob": 78.0,
+            "fair_odds": 1.28
+          },
+          "26.5": {
+            "prob": 67.1,
+            "fair_odds": 1.49
+          }
+        },
+        "xyc_total": 4.64,
+        "xyc_home": 1.93,
+        "xyc_away": 2.71,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 15.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 78.8,
+            "fair_odds": 1.27
+          },
+          "3.5": {
+            "prob": 63.3,
+            "fair_odds": 1.58
+          },
+          "4.5": {
+            "prob": 47.2,
+            "fair_odds": 2.12
+          },
+          "5.5": {
+            "prob": 32.9,
+            "fair_odds": 3.04
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-69",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "14/12/2026",
+      "time": "17:30",
+      "home_team": "Atalanta",
+      "away_team": "Genoa",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.82,
+        "cpf_pct": 14.6,
+        "fc_h": 9.83,
+        "fd_h": 10.18,
+        "poss_h": 44,
+        "ppda_h": 11.2,
+        "fc_a": 9.88,
+        "fd_a": 11.66,
+        "poss_a": 47,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.82,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 19.3,
+        "xf_home": 8.9,
+        "xf_away": 10.3,
+        "ci_80": [
+          13,
+          26
+        ],
+        "expected_poss_home": 53,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 38.4,
+            "fair_odds": 2.61
+          },
+          "22.5": {
+            "prob": 25.1,
+            "fair_odds": 3.98
+          },
+          "24.5": {
+            "prob": 15.1,
+            "fair_odds": 6.62
+          },
+          "26.5": {
+            "prob": 8.4,
+            "fair_odds": 11.94
+          }
+        },
+        "xyc_total": 2.94,
+        "xyc_home": 1.25,
+        "xyc_away": 1.69,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 15.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 53.8,
+            "fair_odds": 1.86
+          },
+          "3.5": {
+            "prob": 34.0,
+            "fair_odds": 2.94
+          },
+          "4.5": {
+            "prob": 19.3,
+            "fair_odds": 5.17
+          },
+          "5.5": {
+            "prob": 10.1,
+            "fair_odds": 9.91
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-70",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "14/12/2026",
+      "time": "19:45",
+      "home_team": "Juventus",
+      "away_team": "Monza",
+      "referee": "",
+      "inputs": {
+        "league_avg": 21.82,
+        "cpf_pct": 14.6,
+        "fc_h": 11.37,
+        "fd_h": 10.22,
+        "poss_h": 57,
+        "ppda_h": 11.2,
+        "fc_a": 11.53,
+        "fd_a": 10.2,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 21.82,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.7,
+        "xf_home": 10.6,
+        "xf_away": 10.1,
+        "ci_80": [
+          14,
+          28
+        ],
+        "expected_poss_home": 60,
+        "ref_fpg": 21.8,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 49.7,
+            "fair_odds": 2.01
+          },
+          "22.5": {
+            "prob": 35.3,
+            "fair_odds": 2.83
+          },
+          "24.5": {
+            "prob": 23.2,
+            "fair_odds": 4.31
+          },
+          "26.5": {
+            "prob": 14.1,
+            "fair_odds": 7.09
+          }
+        },
+        "xyc_total": 2.8,
+        "xyc_home": 1.34,
+        "xyc_away": 1.46,
+        "yc_ci_80": [
+          1,
+          5
+        ],
+        "card_per_foul": 13.5,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 50.9,
+            "fair_odds": 1.96
+          },
+          "3.5": {
+            "prob": 31.2,
+            "fair_odds": 3.2
+          },
+          "4.5": {
+            "prob": 17.2,
+            "fair_odds": 5.82
+          },
+          "5.5": {
+            "prob": 8.7,
+            "fair_odds": 11.54
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-71",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "14/12/2026",
+      "time": "20:00",
+      "home_team": "Hull",
+      "away_team": "Tottenham",
+      "referee": "T Harrington",
+      "inputs": {
+        "league_avg": 23.53,
+        "cpf_pct": 17.0,
+        "fc_h": 11.05,
+        "fd_h": 10.21,
+        "poss_h": 43,
+        "ppda_h": 11.2,
+        "fc_a": 13.67,
+        "fd_a": 12.26,
+        "poss_a": 56,
+        "ppda_a": 11.2,
+        "ref_fpg": 23.46,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.5,
+        "xf_home": 9.1,
+        "xf_away": 14.4,
+        "ci_80": [
+          17,
+          31
+        ],
+        "expected_poss_home": 44,
+        "ref_fpg": 23.5,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 69.3,
+            "fair_odds": 1.44
+          },
+          "22.5": {
+            "prob": 55.3,
+            "fair_odds": 1.81
+          },
+          "24.5": {
+            "prob": 41.0,
+            "fair_odds": 2.44
+          },
+          "26.5": {
+            "prob": 28.3,
+            "fair_odds": 3.54
+          }
+        },
+        "xyc_total": 3.96,
+        "xyc_home": 1.79,
+        "xyc_away": 2.17,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 16.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 71.0,
+            "fair_odds": 1.41
+          },
+          "3.5": {
+            "prob": 52.9,
+            "fair_odds": 1.89
+          },
+          "4.5": {
+            "prob": 36.2,
+            "fair_odds": 2.76
+          },
+          "5.5": {
+            "prob": 23.0,
+            "fair_odds": 4.35
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-72",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "14/12/2026",
+      "time": "20:00",
+      "home_team": "Espanol",
+      "away_team": "Celta",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.68,
+        "cpf_pct": 18.2,
+        "fc_h": 14.39,
+        "fd_h": 12.72,
+        "poss_h": 45,
+        "ppda_h": 11.2,
+        "fc_a": 12.43,
+        "fd_a": 12.39,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.68,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 26.6,
+        "xf_home": 13.1,
+        "xf_away": 13.6,
+        "ci_80": [
+          19,
+          34
+        ],
+        "expected_poss_home": 51,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 84.7,
+            "fair_odds": 1.18
+          },
+          "22.5": {
+            "prob": 74.6,
+            "fair_odds": 1.34
+          },
+          "24.5": {
+            "prob": 62.2,
+            "fair_odds": 1.61
+          },
+          "26.5": {
+            "prob": 48.9,
+            "fair_odds": 2.04
+          }
+        },
+        "xyc_total": 4.71,
+        "xyc_home": 2.43,
+        "xyc_away": 2.28,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 17.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 79.7,
+            "fair_odds": 1.25
+          },
+          "3.5": {
+            "prob": 64.4,
+            "fair_odds": 1.55
+          },
+          "4.5": {
+            "prob": 48.4,
+            "fair_odds": 2.07
+          },
+          "5.5": {
+            "prob": 33.9,
+            "fair_odds": 2.95
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-73",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "14/12/2026",
+      "time": "20:15",
+      "home_team": "Benfica",
+      "away_team": "Sp Braga",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.01,
+        "cpf_pct": 17.5,
+        "fc_h": 11.71,
+        "fd_h": 14.89,
+        "poss_h": 65,
+        "ppda_h": 11.2,
+        "fc_a": 14.58,
+        "fd_a": 12.38,
+        "poss_a": 64,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 30.0,
+        "xf_home": 10.5,
+        "xf_away": 19.5,
+        "ci_80": [
+          22,
+          38
+        ],
+        "expected_poss_home": 56,
+        "ref_fpg": 26.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 93.8,
+            "fair_odds": 1.07
+          },
+          "22.5": {
+            "prob": 88.1,
+            "fair_odds": 1.13
+          },
+          "24.5": {
+            "prob": 80.0,
+            "fair_odds": 1.25
+          },
+          "26.5": {
+            "prob": 69.5,
+            "fair_odds": 1.44
+          }
+        },
+        "xyc_total": 4.92,
+        "xyc_home": 1.74,
+        "xyc_away": 3.18,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 16.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 81.6,
+            "fair_odds": 1.22
+          },
+          "3.5": {
+            "prob": 67.2,
+            "fair_odds": 1.49
+          },
+          "4.5": {
+            "prob": 51.5,
+            "fair_odds": 1.94
+          },
+          "5.5": {
+            "prob": 37.0,
+            "fair_odds": 2.7
+          }
+        }
+      }
+    }
+  ],
   "completed_matches": [
     {
       "league_code": "E0",
