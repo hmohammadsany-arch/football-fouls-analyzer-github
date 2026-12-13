@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-13T13:00:00.758817+00:00",
+  "updated_at_utc": "2026-12-13T18:58:04.975825+00:00",
   "source": "football-data.co.uk + ESPN Live Fixtures",
   "model": "Unified Hierarchical xF -> xYC Negative Binomial v3.1",
   "backtest": {
