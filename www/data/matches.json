@@ -1,18 +1,18 @@
 {
-  "updated_at_utc": "2026-12-24T06:49:01.712755+00:00",
+  "updated_at_utc": "2026-12-24T12:44:18.296019+00:00",
   "source": "football-data.co.uk + ESPN Live Fixtures",
   "model": "Unified Hierarchical xF -> xYC Negative Binomial v3.1",
   "backtest": {
     "overall": {
-      "n_matches": 1051,
-      "mae": 4.27,
-      "bias": 0.11,
+      "n_matches": 1053,
+      "mae": 4.28,
+      "bias": 0.12,
       "ci80_coverage": 86.7,
-      "ou_hit_rate": 64.0,
-      "high_conf_hit_rate": 68.8,
-      "high_conf_n": 635,
+      "ou_hit_rate": 64.1,
+      "high_conf_hit_rate": 68.9,
+      "high_conf_n": 637,
       "brier_score": 0.226,
-      "yc_mae": 1.64,
+      "yc_mae": 1.65,
       "yc_ou_hit_rate": 58.7
     },
     "by_league": [
@@ -189,18 +189,18 @@
         "league_name": "لیگ برتر پرتغال",
         "ou_line": 26.5,
         "yc_line": 4.5,
-        "n_matches": 117,
-        "mae": 4.24,
-        "bias": -0.59,
-        "ci80_coverage": 89.7,
-        "ou_hit_rate": 64.1,
-        "high_conf_hit_rate": 61.8,
-        "high_conf_n": 68,
-        "brier_score": 0.23,
-        "yc_mae": 1.78,
-        "yc_ou_hit_rate": 55.6,
-        "baseline_mae": 4.33,
-        "mae_delta": -0.09,
+        "n_matches": 119,
+        "mae": 4.27,
+        "bias": -0.47,
+        "ci80_coverage": 89.9,
+        "ou_hit_rate": 64.7,
+        "high_conf_hit_rate": 62.9,
+        "high_conf_n": 70,
+        "brier_score": 0.228,
+        "yc_mae": 1.8,
+        "yc_ou_hit_rate": 55.5,
+        "baseline_mae": 4.37,
+        "mae_delta": -0.1,
         "calibrated_params": {
           "gamma": 0.8,
           "w_ref": 0.78,
@@ -210,7 +210,7 @@
           "scale_bias": 0.97
         },
         "calibration_source": "prev_season",
-        "league_cpf_pct": 17.4
+        "league_cpf_pct": 17.5
       },
       {
         "league_code": "T1",
