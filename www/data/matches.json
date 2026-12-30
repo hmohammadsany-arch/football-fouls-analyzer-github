@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T23:06:00.109597+00:00",
+  "updated_at_utc": "2026-12-30T04:58:09.141054+00:00",
   "source": "football-data.co.uk + ESPN Live Fixtures",
   "model": "Unified Hierarchical xF -> xYC Negative Binomial v3.1",
   "backtest": {
@@ -244,412 +244,7 @@
   },
   "upcoming_matches": [
     {
-      "id": "P1-0",
-      "league_code": "P1",
-      "league_name": "لیگ برتر پرتغال",
-      "date": "29/12/2026",
-      "time": "18:45",
-      "home_team": "Casa Pia",
-      "away_team": "Famalicao",
-      "referee": "",
-      "inputs": {
-        "league_avg": 26.05,
-        "cpf_pct": 17.5,
-        "fc_h": 12.46,
-        "fd_h": 15.13,
-        "poss_h": 44,
-        "ppda_h": 11.2,
-        "fc_a": 11.42,
-        "fd_a": 14.84,
-        "poss_a": 49,
-        "ppda_a": 11.2,
-        "ref_fpg": 26.05,
-        "derby": false
-      },
-      "prediction": {
-        "xf_total": 26.9,
-        "xf_home": 12.2,
-        "xf_away": 14.8,
-        "ci_80": [
-          19,
-          35
-        ],
-        "expected_poss_home": 49,
-        "ref_fpg": 26.1,
-        "derby": false,
-        "tight_match": false,
-        "over_lines": {
-          "20.5": {
-            "prob": 85.9,
-            "fair_odds": 1.16
-          },
-          "22.5": {
-            "prob": 76.2,
-            "fair_odds": 1.31
-          },
-          "24.5": {
-            "prob": 64.2,
-            "fair_odds": 1.56
-          },
-          "26.5": {
-            "prob": 51.0,
-            "fair_odds": 1.96
-          }
-        },
-        "xyc_total": 4.87,
-        "xyc_home": 2.15,
-        "xyc_away": 2.72,
-        "yc_ci_80": [
-          2,
-          8
-        ],
-        "card_per_foul": 18.1,
-        "yc_over_lines": {
-          "2.5": {
-            "prob": 84.0,
-            "fair_odds": 1.19
-          },
-          "3.5": {
-            "prob": 69.2,
-            "fair_odds": 1.45
-          },
-          "4.5": {
-            "prob": 52.3,
-            "fair_odds": 1.91
-          },
-          "5.5": {
-            "prob": 36.3,
-            "fair_odds": 2.75
-          }
-        }
-      }
-    },
-    {
-      "id": "E0-1",
-      "league_code": "E0",
-      "league_name": "لیگ برتر انگلیس",
-      "date": "29/12/2026",
-      "time": "19:30",
-      "home_team": "Hull",
-      "away_team": "Leeds",
-      "referee": "T Bramall",
-      "inputs": {
-        "league_avg": 23.42,
-        "cpf_pct": 17.2,
-        "fc_h": 10.8,
-        "fd_h": 10.13,
-        "poss_h": 40,
-        "ppda_h": 11.2,
-        "fc_a": 12.09,
-        "fd_a": 11.58,
-        "poss_a": 51,
-        "ppda_a": 11.2,
-        "ref_fpg": 22.01,
-        "derby": false
-      },
-      "prediction": {
-        "xf_total": 20.1,
-        "xf_home": 8.3,
-        "xf_away": 11.8,
-        "ci_80": [
-          14,
-          27
-        ],
-        "expected_poss_home": 44,
-        "ref_fpg": 22.0,
-        "derby": false,
-        "tight_match": false,
-        "over_lines": {
-          "20.5": {
-            "prob": 45.1,
-            "fair_odds": 2.22
-          },
-          "22.5": {
-            "prob": 30.5,
-            "fair_odds": 3.27
-          },
-          "24.5": {
-            "prob": 18.9,
-            "fair_odds": 5.28
-          },
-          "26.5": {
-            "prob": 10.8,
-            "fair_odds": 9.28
-          }
-        },
-        "xyc_total": 3.58,
-        "xyc_home": 1.72,
-        "xyc_away": 1.86,
-        "yc_ci_80": [
-          1,
-          6
-        ],
-        "card_per_foul": 17.8,
-        "yc_over_lines": {
-          "2.5": {
-            "prob": 65.4,
-            "fair_odds": 1.53
-          },
-          "3.5": {
-            "prob": 46.3,
-            "fair_odds": 2.16
-          },
-          "4.5": {
-            "prob": 29.9,
-            "fair_odds": 3.35
-          },
-          "5.5": {
-            "prob": 17.8,
-            "fair_odds": 5.61
-          }
-        }
-      }
-    },
-    {
-      "id": "E0-2",
-      "league_code": "E0",
-      "league_name": "لیگ برتر انگلیس",
-      "date": "29/12/2026",
-      "time": "19:30",
-      "home_team": "Tottenham",
-      "away_team": "Brighton",
-      "referee": "J Gillett",
-      "inputs": {
-        "league_avg": 23.42,
-        "cpf_pct": 19.0,
-        "fc_h": 13.45,
-        "fd_h": 12.34,
-        "poss_h": 57,
-        "ppda_h": 11.2,
-        "fc_a": 12.56,
-        "fd_a": 9.95,
-        "poss_a": 59,
-        "ppda_a": 11.2,
-        "ref_fpg": 23.92,
-        "derby": false
-      },
-      "prediction": {
-        "xf_total": 26.1,
-        "xf_home": 11.1,
-        "xf_away": 15.0,
-        "ci_80": [
-          19,
-          34
-        ],
-        "expected_poss_home": 50,
-        "ref_fpg": 23.9,
-        "derby": false,
-        "tight_match": true,
-        "over_lines": {
-          "20.5": {
-            "prob": 82.9,
-            "fair_odds": 1.21
-          },
-          "22.5": {
-            "prob": 72.0,
-            "fair_odds": 1.39
-          },
-          "24.5": {
-            "prob": 59.2,
-            "fair_odds": 1.69
-          },
-          "26.5": {
-            "prob": 45.7,
-            "fair_odds": 2.19
-          }
-        },
-        "xyc_total": 4.96,
-        "xyc_home": 1.96,
-        "xyc_away": 3.0,
-        "yc_ci_80": [
-          2,
-          9
-        ],
-        "card_per_foul": 19.0,
-        "yc_over_lines": {
-          "2.5": {
-            "prob": 82.0,
-            "fair_odds": 1.22
-          },
-          "3.5": {
-            "prob": 67.7,
-            "fair_odds": 1.48
-          },
-          "4.5": {
-            "prob": 52.2,
-            "fair_odds": 1.92
-          },
-          "5.5": {
-            "prob": 37.7,
-            "fair_odds": 2.66
-          }
-        }
-      }
-    },
-    {
-      "id": "E0-3",
-      "league_code": "E0",
-      "league_name": "لیگ برتر انگلیس",
-      "date": "29/12/2026",
-      "time": "20:15",
-      "home_team": "Everton",
-      "away_team": "Man City",
-      "referee": "C Kavanagh",
-      "inputs": {
-        "league_avg": 23.42,
-        "cpf_pct": 17.8,
-        "fc_h": 9.55,
-        "fd_h": 11.47,
-        "poss_h": 49,
-        "ppda_h": 11.2,
-        "fc_a": 11.75,
-        "fd_a": 13.31,
-        "poss_a": 58,
-        "ppda_a": 11.2,
-        "ref_fpg": 24.47,
-        "derby": false
-      },
-      "prediction": {
-        "xf_total": 23.0,
-        "xf_home": 9.5,
-        "xf_away": 13.6,
-        "ci_80": [
-          16,
-          30
-        ],
-        "expected_poss_home": 45,
-        "ref_fpg": 24.5,
-        "derby": false,
-        "tight_match": false,
-        "over_lines": {
-          "20.5": {
-            "prob": 66.3,
-            "fair_odds": 1.51
-          },
-          "22.5": {
-            "prob": 51.8,
-            "fair_odds": 1.93
-          },
-          "24.5": {
-            "prob": 37.6,
-            "fair_odds": 2.66
-          },
-          "26.5": {
-            "prob": 25.3,
-            "fair_odds": 3.95
-          }
-        },
-        "xyc_total": 3.99,
-        "xyc_home": 1.86,
-        "xyc_away": 2.13,
-        "yc_ci_80": [
-          1,
-          7
-        ],
-        "card_per_foul": 17.3,
-        "yc_over_lines": {
-          "2.5": {
-            "prob": 71.4,
-            "fair_odds": 1.4
-          },
-          "3.5": {
-            "prob": 53.5,
-            "fair_odds": 1.87
-          },
-          "4.5": {
-            "prob": 36.8,
-            "fair_odds": 2.72
-          },
-          "5.5": {
-            "prob": 23.4,
-            "fair_odds": 4.27
-          }
-        }
-      }
-    },
-    {
-      "id": "P1-4",
-      "league_code": "P1",
-      "league_name": "لیگ برتر پرتغال",
-      "date": "29/12/2026",
-      "time": "20:45",
-      "home_team": "Benfica",
-      "away_team": "Sp Lisbon",
-      "referee": "",
-      "inputs": {
-        "league_avg": 26.05,
-        "cpf_pct": 17.5,
-        "fc_h": 11.13,
-        "fd_h": 13.96,
-        "poss_h": 65,
-        "ppda_h": 11.2,
-        "fc_a": 12.0,
-        "fd_a": 12.38,
-        "poss_a": 59,
-        "ppda_a": 11.2,
-        "ref_fpg": 26.05,
-        "derby": false
-      },
-      "prediction": {
-        "xf_total": 24.2,
-        "xf_home": 10.8,
-        "xf_away": 13.4,
-        "ci_80": [
-          17,
-          32
-        ],
-        "expected_poss_home": 56,
-        "ref_fpg": 26.1,
-        "derby": false,
-        "tight_match": false,
-        "over_lines": {
-          "20.5": {
-            "prob": 73.4,
-            "fair_odds": 1.36
-          },
-          "22.5": {
-            "prob": 60.0,
-            "fair_odds": 1.67
-          },
-          "24.5": {
-            "prob": 45.9,
-            "fair_odds": 2.18
-          },
-          "26.5": {
-            "prob": 32.7,
-            "fair_odds": 3.06
-          }
-        },
-        "xyc_total": 4.16,
-        "xyc_home": 1.77,
-        "xyc_away": 2.39,
-        "yc_ci_80": [
-          2,
-          7
-        ],
-        "card_per_foul": 17.2,
-        "yc_over_lines": {
-          "2.5": {
-            "prob": 76.2,
-            "fair_odds": 1.31
-          },
-          "3.5": {
-            "prob": 58.1,
-            "fair_odds": 1.72
-          },
-          "4.5": {
-            "prob": 40.0,
-            "fair_odds": 2.5
-          },
-          "5.5": {
-            "prob": 25.1,
-            "fair_odds": 3.99
-          }
-        }
-      }
-    },
-    {
-      "id": "E0-5",
+      "id": "E0-0",
       "league_code": "E0",
       "league_name": "لیگ برتر انگلیس",
       "date": "30/12/2026",
@@ -730,7 +325,7 @@
       }
     },
     {
-      "id": "E0-6",
+      "id": "E0-1",
       "league_code": "E0",
       "league_name": "لیگ برتر انگلیس",
       "date": "30/12/2026",
@@ -811,7 +406,7 @@
       }
     },
     {
-      "id": "E0-7",
+      "id": "E0-2",
       "league_code": "E0",
       "league_name": "لیگ برتر انگلیس",
       "date": "30/12/2026",
@@ -892,7 +487,7 @@
       }
     },
     {
-      "id": "E0-8",
+      "id": "E0-3",
       "league_code": "E0",
       "league_name": "لیگ برتر انگلیس",
       "date": "30/12/2026",
@@ -973,7 +568,7 @@
       }
     },
     {
-      "id": "E0-9",
+      "id": "E0-4",
       "league_code": "E0",
       "league_name": "لیگ برتر انگلیس",
       "date": "30/12/2026",
@@ -1054,7 +649,7 @@
       }
     },
     {
-      "id": "E0-10",
+      "id": "E0-5",
       "league_code": "E0",
       "league_name": "لیگ برتر انگلیس",
       "date": "30/12/2026",
@@ -1135,7 +730,7 @@
       }
     },
     {
-      "id": "E0-11",
+      "id": "E0-6",
       "league_code": "E0",
       "league_name": "لیگ برتر انگلیس",
       "date": "30/12/2026",
@@ -1216,7 +811,7 @@
       }
     },
     {
-      "id": "P1-12",
+      "id": "P1-7",
       "league_code": "P1",
       "league_name": "لیگ برتر پرتغال",
       "date": "30/12/2026",
