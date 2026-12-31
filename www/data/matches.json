@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-31T13:54:16.344095+00:00",
+  "updated_at_utc": "2026-12-31T23:10:19.126543+00:00",
   "source": "football-data.co.uk + ESPN Live Fixtures",
   "model": "Unified Hierarchical xF -> xYC Negative Binomial v3.1",
   "backtest": {
@@ -242,7 +242,3491 @@
       }
     ]
   },
-  "upcoming_matches": [],
+  "upcoming_matches": [
+    {
+      "id": "E0-0",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "01/01/2027",
+      "time": "20:00",
+      "home_team": "Leeds",
+      "away_team": "Everton",
+      "referee": "F Hallam",
+      "inputs": {
+        "league_avg": 23.31,
+        "cpf_pct": 18.3,
+        "fc_h": 11.45,
+        "fd_h": 11.78,
+        "poss_h": 53,
+        "ppda_h": 11.2,
+        "fc_a": 9.66,
+        "fd_a": 11.38,
+        "poss_a": 50,
+        "ppda_a": 11.2,
+        "ref_fpg": 23.27,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.2,
+        "xf_home": 10.3,
+        "xf_away": 9.9,
+        "ci_80": [
+          14,
+          27
+        ],
+        "expected_poss_home": 55,
+        "ref_fpg": 23.3,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 45.5,
+            "fair_odds": 2.2
+          },
+          "22.5": {
+            "prob": 31.0,
+            "fair_odds": 3.23
+          },
+          "24.5": {
+            "prob": 19.3,
+            "fair_odds": 5.19
+          },
+          "26.5": {
+            "prob": 11.0,
+            "fair_odds": 9.08
+          }
+        },
+        "xyc_total": 3.61,
+        "xyc_home": 1.69,
+        "xyc_away": 1.93,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 65.9,
+            "fair_odds": 1.52
+          },
+          "3.5": {
+            "prob": 46.9,
+            "fair_odds": 2.13
+          },
+          "4.5": {
+            "prob": 30.4,
+            "fair_odds": 3.29
+          },
+          "5.5": {
+            "prob": 18.2,
+            "fair_odds": 5.48
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-1",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "02/01/2027",
+      "time": "11:30",
+      "home_team": "Cagliari",
+      "away_team": "Genoa",
+      "referee": "",
+      "inputs": {
+        "league_avg": 22.07,
+        "cpf_pct": 15.1,
+        "fc_h": 11.64,
+        "fd_h": 10.28,
+        "poss_h": 42,
+        "ppda_h": 11.2,
+        "fc_a": 10.3,
+        "fd_a": 10.99,
+        "poss_a": 44,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.07,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.8,
+        "xf_home": 10.5,
+        "xf_away": 10.3,
+        "ci_80": [
+          14,
+          28
+        ],
+        "expected_poss_home": 51,
+        "ref_fpg": 22.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 50.2,
+            "fair_odds": 1.99
+          },
+          "22.5": {
+            "prob": 36.0,
+            "fair_odds": 2.77
+          },
+          "24.5": {
+            "prob": 24.0,
+            "fair_odds": 4.17
+          },
+          "26.5": {
+            "prob": 14.8,
+            "fair_odds": 6.74
+          }
+        },
+        "xyc_total": 3.13,
+        "xyc_home": 1.47,
+        "xyc_away": 1.65,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 15.0,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 58.2,
+            "fair_odds": 1.72
+          },
+          "3.5": {
+            "prob": 37.8,
+            "fair_odds": 2.65
+          },
+          "4.5": {
+            "prob": 21.9,
+            "fair_odds": 4.56
+          },
+          "5.5": {
+            "prob": 11.5,
+            "fair_odds": 8.66
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-2",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "02/01/2027",
+      "time": "12:30",
+      "home_team": "Brighton",
+      "away_team": "Man United",
+      "referee": "P Tierney",
+      "inputs": {
+        "league_avg": 23.31,
+        "cpf_pct": 17.6,
+        "fc_h": 12.62,
+        "fd_h": 9.67,
+        "poss_h": 58,
+        "ppda_h": 11.2,
+        "fc_a": 11.71,
+        "fd_a": 12.02,
+        "poss_a": 58,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.9,
+        "xf_home": 12.2,
+        "xf_away": 10.8,
+        "ci_80": [
+          16,
+          30
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 24.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 65.7,
+            "fair_odds": 1.52
+          },
+          "22.5": {
+            "prob": 51.2,
+            "fair_odds": 1.95
+          },
+          "24.5": {
+            "prob": 37.0,
+            "fair_odds": 2.7
+          },
+          "26.5": {
+            "prob": 24.8,
+            "fair_odds": 4.04
+          }
+        },
+        "xyc_total": 4.21,
+        "xyc_home": 2.21,
+        "xyc_away": 2.0,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 18.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 74.2,
+            "fair_odds": 1.35
+          },
+          "3.5": {
+            "prob": 57.0,
+            "fair_odds": 1.75
+          },
+          "4.5": {
+            "prob": 40.4,
+            "fair_odds": 2.48
+          },
+          "5.5": {
+            "prob": 26.6,
+            "fair_odds": 3.76
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-3",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "02/01/2027",
+      "time": "13:00",
+      "home_team": "Vallecano",
+      "away_team": "Ath Madrid",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.74,
+        "cpf_pct": 18.4,
+        "fc_h": 11.92,
+        "fd_h": 12.7,
+        "poss_h": 49,
+        "ppda_h": 11.2,
+        "fc_a": 11.83,
+        "fd_a": 11.87,
+        "poss_a": 57,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.74,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.4,
+        "xf_home": 9.7,
+        "xf_away": 13.6,
+        "ci_80": [
+          16,
+          31
+        ],
+        "expected_poss_home": 45,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 68.5,
+            "fair_odds": 1.46
+          },
+          "22.5": {
+            "prob": 54.3,
+            "fair_odds": 1.84
+          },
+          "24.5": {
+            "prob": 40.0,
+            "fair_odds": 2.5
+          },
+          "26.5": {
+            "prob": 27.4,
+            "fair_odds": 3.65
+          }
+        },
+        "xyc_total": 4.39,
+        "xyc_home": 1.85,
+        "xyc_away": 2.54,
+        "yc_ci_80": [
+          1,
+          8
+        ],
+        "card_per_foul": 18.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 76.3,
+            "fair_odds": 1.31
+          },
+          "3.5": {
+            "prob": 59.8,
+            "fair_odds": 1.67
+          },
+          "4.5": {
+            "prob": 43.3,
+            "fair_odds": 2.31
+          },
+          "5.5": {
+            "prob": 29.2,
+            "fair_odds": 3.42
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-4",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "02/01/2027",
+      "time": "14:00",
+      "home_team": "Fiorentina",
+      "away_team": "Lazio",
+      "referee": "",
+      "inputs": {
+        "league_avg": 22.07,
+        "cpf_pct": 15.1,
+        "fc_h": 12.54,
+        "fd_h": 12.52,
+        "poss_h": 56,
+        "ppda_h": 11.2,
+        "fc_a": 11.04,
+        "fd_a": 12.9,
+        "poss_a": 53,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.07,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 26.6,
+        "xf_home": 14.5,
+        "xf_away": 12.1,
+        "ci_80": [
+          19,
+          35
+        ],
+        "expected_poss_home": 50,
+        "ref_fpg": 22.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 83.0,
+            "fair_odds": 1.21
+          },
+          "22.5": {
+            "prob": 72.8,
+            "fair_odds": 1.37
+          },
+          "24.5": {
+            "prob": 60.9,
+            "fair_odds": 1.64
+          },
+          "26.5": {
+            "prob": 48.3,
+            "fair_odds": 2.07
+          }
+        },
+        "xyc_total": 4.11,
+        "xyc_home": 2.3,
+        "xyc_away": 1.81,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 15.5,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 74.2,
+            "fair_odds": 1.35
+          },
+          "3.5": {
+            "prob": 56.3,
+            "fair_odds": 1.78
+          },
+          "4.5": {
+            "prob": 38.9,
+            "fair_odds": 2.57
+          },
+          "5.5": {
+            "prob": 24.7,
+            "fair_odds": 4.05
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-5",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "02/01/2027",
+      "time": "14:00",
+      "home_team": "Torino",
+      "away_team": "Venezia",
+      "referee": "",
+      "inputs": {
+        "league_avg": 22.07,
+        "cpf_pct": 15.1,
+        "fc_h": 11.02,
+        "fd_h": 11.46,
+        "poss_h": 42,
+        "ppda_h": 11.2,
+        "fc_a": 10.17,
+        "fd_a": 10.17,
+        "poss_a": 47,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.07,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.6,
+        "xf_home": 8.6,
+        "xf_away": 12.0,
+        "ci_80": [
+          14,
+          28
+        ],
+        "expected_poss_home": 51,
+        "ref_fpg": 22.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 48.8,
+            "fair_odds": 2.05
+          },
+          "22.5": {
+            "prob": 34.7,
+            "fair_odds": 2.88
+          },
+          "24.5": {
+            "prob": 22.8,
+            "fair_odds": 4.38
+          },
+          "26.5": {
+            "prob": 14.0,
+            "fair_odds": 7.16
+          }
+        },
+        "xyc_total": 3.48,
+        "xyc_home": 1.3,
+        "xyc_away": 2.18,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 16.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 64.7,
+            "fair_odds": 1.54
+          },
+          "3.5": {
+            "prob": 44.8,
+            "fair_odds": 2.23
+          },
+          "4.5": {
+            "prob": 28.0,
+            "fair_odds": 3.58
+          },
+          "5.5": {
+            "prob": 15.9,
+            "fair_odds": 6.29
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-6",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "02/01/2027",
+      "time": "15:00",
+      "home_team": "Arsenal",
+      "away_team": "Ipswich",
+      "referee": "R Jones",
+      "inputs": {
+        "league_avg": 23.31,
+        "cpf_pct": 16.0,
+        "fc_h": 10.71,
+        "fd_h": 13.61,
+        "poss_h": 54,
+        "ppda_h": 11.2,
+        "fc_a": 11.18,
+        "fd_a": 10.89,
+        "poss_a": 40,
+        "ppda_a": 11.2,
+        "ref_fpg": 25.21,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.6,
+        "xf_home": 10.8,
+        "xf_away": 12.8,
+        "ci_80": [
+          17,
+          31
+        ],
+        "expected_poss_home": 63,
+        "ref_fpg": 25.2,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 70.0,
+            "fair_odds": 1.43
+          },
+          "22.5": {
+            "prob": 56.0,
+            "fair_odds": 1.79
+          },
+          "24.5": {
+            "prob": 41.8,
+            "fair_odds": 2.39
+          },
+          "26.5": {
+            "prob": 28.9,
+            "fair_odds": 3.46
+          }
+        },
+        "xyc_total": 3.81,
+        "xyc_home": 1.74,
+        "xyc_away": 2.07,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 16.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 68.9,
+            "fair_odds": 1.45
+          },
+          "3.5": {
+            "prob": 50.5,
+            "fair_odds": 1.98
+          },
+          "4.5": {
+            "prob": 33.8,
+            "fair_odds": 2.96
+          },
+          "5.5": {
+            "prob": 21.0,
+            "fair_odds": 4.77
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-7",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "02/01/2027",
+      "time": "15:00",
+      "home_team": "Brentford",
+      "away_team": "Crystal Palace",
+      "referee": "L Smith",
+      "inputs": {
+        "league_avg": 23.31,
+        "cpf_pct": 19.0,
+        "fc_h": 11.92,
+        "fd_h": 10.86,
+        "poss_h": 47,
+        "ppda_h": 11.2,
+        "fc_a": 11.59,
+        "fd_a": 11.06,
+        "poss_a": 36,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.09,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.2,
+        "xf_home": 11.4,
+        "xf_away": 9.8,
+        "ci_80": [
+          15,
+          28
+        ],
+        "expected_poss_home": 60,
+        "ref_fpg": 22.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 53.5,
+            "fair_odds": 1.87
+          },
+          "22.5": {
+            "prob": 38.4,
+            "fair_odds": 2.6
+          },
+          "24.5": {
+            "prob": 25.4,
+            "fair_odds": 3.93
+          },
+          "26.5": {
+            "prob": 15.5,
+            "fair_odds": 6.46
+          }
+        },
+        "xyc_total": 3.76,
+        "xyc_home": 1.9,
+        "xyc_away": 1.86,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 68.1,
+            "fair_odds": 1.47
+          },
+          "3.5": {
+            "prob": 49.5,
+            "fair_odds": 2.02
+          },
+          "4.5": {
+            "prob": 32.9,
+            "fair_odds": 3.04
+          },
+          "5.5": {
+            "prob": 20.2,
+            "fair_odds": 4.95
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-8",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "02/01/2027",
+      "time": "15:00",
+      "home_team": "Liverpool",
+      "away_team": "Coventry",
+      "referee": "T Harrington",
+      "inputs": {
+        "league_avg": 23.31,
+        "cpf_pct": 18.3,
+        "fc_h": 12.9,
+        "fd_h": 10.4,
+        "poss_h": 56,
+        "ppda_h": 11.2,
+        "fc_a": 10.94,
+        "fd_a": 11.03,
+        "poss_a": 42,
+        "ppda_a": 11.2,
+        "ref_fpg": 23.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.2,
+        "xf_home": 12.5,
+        "xf_away": 8.8,
+        "ci_80": [
+          15,
+          28
+        ],
+        "expected_poss_home": 62,
+        "ref_fpg": 23.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 53.7,
+            "fair_odds": 1.86
+          },
+          "22.5": {
+            "prob": 38.7,
+            "fair_odds": 2.58
+          },
+          "24.5": {
+            "prob": 25.7,
+            "fair_odds": 3.9
+          },
+          "26.5": {
+            "prob": 15.7,
+            "fair_odds": 6.39
+          }
+        },
+        "xyc_total": 3.65,
+        "xyc_home": 2.29,
+        "xyc_away": 1.36,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 17.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 66.5,
+            "fair_odds": 1.5
+          },
+          "3.5": {
+            "prob": 47.6,
+            "fair_odds": 2.1
+          },
+          "4.5": {
+            "prob": 31.1,
+            "fair_odds": 3.21
+          },
+          "5.5": {
+            "prob": 18.8,
+            "fair_odds": 5.32
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-9",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "02/01/2027",
+      "time": "15:00",
+      "home_team": "Nott'm Forest",
+      "away_team": "Fulham",
+      "referee": "J Gillett",
+      "inputs": {
+        "league_avg": 23.31,
+        "cpf_pct": 19.6,
+        "fc_h": 13.16,
+        "fd_h": 10.76,
+        "poss_h": 53,
+        "ppda_h": 11.2,
+        "fc_a": 10.87,
+        "fd_a": 10.24,
+        "poss_a": 45,
+        "ppda_a": 11.2,
+        "ref_fpg": 23.91,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.4,
+        "xf_home": 11.7,
+        "xf_away": 9.7,
+        "ci_80": [
+          15,
+          28
+        ],
+        "expected_poss_home": 56,
+        "ref_fpg": 23.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 54.9,
+            "fair_odds": 1.82
+          },
+          "22.5": {
+            "prob": 39.9,
+            "fair_odds": 2.51
+          },
+          "24.5": {
+            "prob": 26.7,
+            "fair_odds": 3.75
+          },
+          "26.5": {
+            "prob": 16.4,
+            "fair_odds": 6.08
+          }
+        },
+        "xyc_total": 3.99,
+        "xyc_home": 2.06,
+        "xyc_away": 1.93,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 18.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 71.5,
+            "fair_odds": 1.4
+          },
+          "3.5": {
+            "prob": 53.6,
+            "fair_odds": 1.87
+          },
+          "4.5": {
+            "prob": 36.9,
+            "fair_odds": 2.71
+          },
+          "5.5": {
+            "prob": 23.5,
+            "fair_odds": 4.25
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-10",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "02/01/2027",
+      "time": "15:00",
+      "home_team": "Sunderland",
+      "away_team": "Hull",
+      "referee": "S Barrott",
+      "inputs": {
+        "league_avg": 23.31,
+        "cpf_pct": 16.7,
+        "fc_h": 12.15,
+        "fd_h": 13.28,
+        "poss_h": 47,
+        "ppda_h": 11.2,
+        "fc_a": 10.93,
+        "fd_a": 9.57,
+        "poss_a": 38,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.27,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.4,
+        "xf_home": 10.0,
+        "xf_away": 11.4,
+        "ci_80": [
+          15,
+          28
+        ],
+        "expected_poss_home": 57,
+        "ref_fpg": 22.3,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 55.1,
+            "fair_odds": 1.81
+          },
+          "22.5": {
+            "prob": 40.1,
+            "fair_odds": 2.49
+          },
+          "24.5": {
+            "prob": 26.8,
+            "fair_odds": 3.73
+          },
+          "26.5": {
+            "prob": 16.6,
+            "fair_odds": 6.04
+          }
+        },
+        "xyc_total": 3.98,
+        "xyc_home": 1.68,
+        "xyc_away": 2.3,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 18.5,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 71.2,
+            "fair_odds": 1.4
+          },
+          "3.5": {
+            "prob": 53.2,
+            "fair_odds": 1.88
+          },
+          "4.5": {
+            "prob": 36.5,
+            "fair_odds": 2.74
+          },
+          "5.5": {
+            "prob": 23.2,
+            "fair_odds": 4.3
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-11",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "02/01/2027",
+      "time": "15:15",
+      "home_team": "Levante",
+      "away_team": "Valencia",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.74,
+        "cpf_pct": 18.4,
+        "fc_h": 11.99,
+        "fd_h": 12.9,
+        "poss_h": 47,
+        "ppda_h": 11.2,
+        "fc_a": 13.74,
+        "fd_a": 11.98,
+        "poss_a": 41,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.74,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.5,
+        "xf_home": 11.7,
+        "xf_away": 13.9,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 80.2,
+            "fair_odds": 1.25
+          },
+          "22.5": {
+            "prob": 68.5,
+            "fair_odds": 1.46
+          },
+          "24.5": {
+            "prob": 55.1,
+            "fair_odds": 1.82
+          },
+          "26.5": {
+            "prob": 41.5,
+            "fair_odds": 2.41
+          }
+        },
+        "xyc_total": 4.62,
+        "xyc_home": 2.09,
+        "xyc_away": 2.53,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 18.1,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 78.8,
+            "fair_odds": 1.27
+          },
+          "3.5": {
+            "prob": 63.2,
+            "fair_odds": 1.58
+          },
+          "4.5": {
+            "prob": 47.0,
+            "fair_odds": 2.13
+          },
+          "5.5": {
+            "prob": 32.7,
+            "fair_odds": 3.06
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-12",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "02/01/2027",
+      "time": "16:00",
+      "home_team": "Brest",
+      "away_team": "Marseille",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.89,
+        "cpf_pct": 14.2,
+        "fc_h": 13.56,
+        "fd_h": 12.78,
+        "poss_h": 46,
+        "ppda_h": 11.2,
+        "fc_a": 11.39,
+        "fd_a": 11.68,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.89,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 23.8,
+        "xf_home": 11.8,
+        "xf_away": 12.0,
+        "ci_80": [
+          17,
+          31
+        ],
+        "expected_poss_home": 51,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 71.2,
+            "fair_odds": 1.4
+          },
+          "22.5": {
+            "prob": 57.4,
+            "fair_odds": 1.74
+          },
+          "24.5": {
+            "prob": 43.2,
+            "fair_odds": 2.32
+          },
+          "26.5": {
+            "prob": 30.2,
+            "fair_odds": 3.31
+          }
+        },
+        "xyc_total": 3.14,
+        "xyc_home": 1.54,
+        "xyc_away": 1.61,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 13.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 57.8,
+            "fair_odds": 1.73
+          },
+          "3.5": {
+            "prob": 38.0,
+            "fair_odds": 2.63
+          },
+          "4.5": {
+            "prob": 22.6,
+            "fair_odds": 4.42
+          },
+          "5.5": {
+            "prob": 12.4,
+            "fair_odds": 8.09
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-13",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "02/01/2027",
+      "time": "17:00",
+      "home_team": "Roma",
+      "away_team": "Frosinone",
+      "referee": "",
+      "inputs": {
+        "league_avg": 22.07,
+        "cpf_pct": 15.1,
+        "fc_h": 11.96,
+        "fd_h": 10.18,
+        "poss_h": 60,
+        "ppda_h": 11.2,
+        "fc_a": 15.44,
+        "fd_a": 10.49,
+        "poss_a": 54,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.07,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.3,
+        "xf_home": 10.8,
+        "xf_away": 14.5,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 57,
+        "ref_fpg": 22.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 77.4,
+            "fair_odds": 1.29
+          },
+          "22.5": {
+            "prob": 65.7,
+            "fair_odds": 1.52
+          },
+          "24.5": {
+            "prob": 52.8,
+            "fair_odds": 1.89
+          },
+          "26.5": {
+            "prob": 40.0,
+            "fair_odds": 2.5
+          }
+        },
+        "xyc_total": 3.88,
+        "xyc_home": 1.85,
+        "xyc_away": 2.03,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 15.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 71.1,
+            "fair_odds": 1.41
+          },
+          "3.5": {
+            "prob": 52.4,
+            "fair_odds": 1.91
+          },
+          "4.5": {
+            "prob": 35.0,
+            "fair_odds": 2.86
+          },
+          "5.5": {
+            "prob": 21.5,
+            "fair_odds": 4.66
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-14",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "02/01/2027",
+      "time": "17:30",
+      "home_team": "Bournemouth",
+      "away_team": "Aston Villa",
+      "referee": "S Hooper",
+      "inputs": {
+        "league_avg": 23.31,
+        "cpf_pct": 19.8,
+        "fc_h": 12.17,
+        "fd_h": 11.85,
+        "poss_h": 57,
+        "ppda_h": 11.2,
+        "fc_a": 11.7,
+        "fd_a": 12.81,
+        "poss_a": 50,
+        "ppda_a": 11.2,
+        "ref_fpg": 23.24,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.7,
+        "xf_home": 14.2,
+        "xf_away": 11.6,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 55,
+        "ref_fpg": 23.2,
+        "derby": false,
+        "tight_match": true,
+        "over_lines": {
+          "20.5": {
+            "prob": 81.1,
+            "fair_odds": 1.23
+          },
+          "22.5": {
+            "prob": 69.6,
+            "fair_odds": 1.44
+          },
+          "24.5": {
+            "prob": 56.4,
+            "fair_odds": 1.77
+          },
+          "26.5": {
+            "prob": 42.9,
+            "fair_odds": 2.33
+          }
+        },
+        "xyc_total": 5.34,
+        "xyc_home": 2.85,
+        "xyc_away": 2.48,
+        "yc_ci_80": [
+          2,
+          9
+        ],
+        "card_per_foul": 20.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 85.0,
+            "fair_odds": 1.18
+          },
+          "3.5": {
+            "prob": 72.1,
+            "fair_odds": 1.39
+          },
+          "4.5": {
+            "prob": 57.4,
+            "fair_odds": 1.74
+          },
+          "5.5": {
+            "prob": 43.0,
+            "fair_odds": 2.32
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-15",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "02/01/2027",
+      "time": "17:30",
+      "home_team": "Sociedad",
+      "away_team": "Osasuna",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.74,
+        "cpf_pct": 18.4,
+        "fc_h": 11.26,
+        "fd_h": 10.73,
+        "poss_h": 51,
+        "ppda_h": 11.2,
+        "fc_a": 14.23,
+        "fd_a": 12.11,
+        "poss_a": 45,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.74,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 22.6,
+        "xf_home": 10.3,
+        "xf_away": 12.4,
+        "ci_80": [
+          16,
+          30
+        ],
+        "expected_poss_home": 57,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 63.8,
+            "fair_odds": 1.57
+          },
+          "22.5": {
+            "prob": 49.1,
+            "fair_odds": 2.04
+          },
+          "24.5": {
+            "prob": 35.0,
+            "fair_odds": 2.86
+          },
+          "26.5": {
+            "prob": 23.1,
+            "fair_odds": 4.33
+          }
+        },
+        "xyc_total": 4.18,
+        "xyc_home": 1.89,
+        "xyc_away": 2.29,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 18.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 73.8,
+            "fair_odds": 1.35
+          },
+          "3.5": {
+            "prob": 56.5,
+            "fair_odds": 1.77
+          },
+          "4.5": {
+            "prob": 39.9,
+            "fair_odds": 2.51
+          },
+          "5.5": {
+            "prob": 26.2,
+            "fair_odds": 3.82
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-16",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "02/01/2027",
+      "time": "19:45",
+      "home_team": "Monza",
+      "away_team": "Milan",
+      "referee": "",
+      "inputs": {
+        "league_avg": 22.07,
+        "cpf_pct": 15.1,
+        "fc_h": 10.4,
+        "fd_h": 9.37,
+        "poss_h": 46,
+        "ppda_h": 11.2,
+        "fc_a": 9.93,
+        "fd_a": 11.67,
+        "poss_a": 53,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.07,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 18.7,
+        "xf_home": 9.6,
+        "xf_away": 9.2,
+        "ci_80": [
+          12,
+          25
+        ],
+        "expected_poss_home": 46,
+        "ref_fpg": 22.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 34.3,
+            "fair_odds": 2.91
+          },
+          "22.5": {
+            "prob": 21.9,
+            "fair_odds": 4.56
+          },
+          "24.5": {
+            "prob": 12.9,
+            "fair_odds": 7.77
+          },
+          "26.5": {
+            "prob": 7.0,
+            "fair_odds": 14.33
+          }
+        },
+        "xyc_total": 2.86,
+        "xyc_home": 1.45,
+        "xyc_away": 1.41,
+        "yc_ci_80": [
+          1,
+          5
+        ],
+        "card_per_foul": 15.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 52.8,
+            "fair_odds": 1.9
+          },
+          "3.5": {
+            "prob": 32.3,
+            "fair_odds": 3.09
+          },
+          "4.5": {
+            "prob": 17.6,
+            "fair_odds": 5.67
+          },
+          "5.5": {
+            "prob": 8.7,
+            "fair_odds": 11.51
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-17",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "02/01/2027",
+      "time": "20:00",
+      "home_team": "Lorient",
+      "away_team": "Auxerre",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.89,
+        "cpf_pct": 14.2,
+        "fc_h": 10.98,
+        "fd_h": 13.31,
+        "poss_h": 43,
+        "ppda_h": 11.2,
+        "fc_a": 16.09,
+        "fd_a": 11.63,
+        "poss_a": 41,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.89,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 27.8,
+        "xf_home": 9.4,
+        "xf_away": 18.4,
+        "ci_80": [
+          20,
+          36
+        ],
+        "expected_poss_home": 56,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 88.7,
+            "fair_odds": 1.13
+          },
+          "22.5": {
+            "prob": 80.2,
+            "fair_odds": 1.25
+          },
+          "24.5": {
+            "prob": 69.2,
+            "fair_odds": 1.45
+          },
+          "26.5": {
+            "prob": 56.6,
+            "fair_odds": 1.77
+          }
+        },
+        "xyc_total": 3.72,
+        "xyc_home": 1.25,
+        "xyc_away": 2.47,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 13.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 67.6,
+            "fair_odds": 1.48
+          },
+          "3.5": {
+            "prob": 48.8,
+            "fair_odds": 2.05
+          },
+          "4.5": {
+            "prob": 32.3,
+            "fair_odds": 3.1
+          },
+          "5.5": {
+            "prob": 19.7,
+            "fair_odds": 5.08
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-18",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "02/01/2027",
+      "time": "20:00",
+      "home_team": "Monaco",
+      "away_team": "Nice",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.89,
+        "cpf_pct": 14.2,
+        "fc_h": 12.05,
+        "fd_h": 12.84,
+        "poss_h": 50,
+        "ppda_h": 11.2,
+        "fc_a": 10.22,
+        "fd_a": 10.25,
+        "poss_a": 50,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.89,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 19.9,
+        "xf_home": 8.8,
+        "xf_away": 11.1,
+        "ci_80": [
+          14,
+          26
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 43.4,
+            "fair_odds": 2.3
+          },
+          "22.5": {
+            "prob": 29.1,
+            "fair_odds": 3.44
+          },
+          "24.5": {
+            "prob": 17.8,
+            "fair_odds": 5.62
+          },
+          "26.5": {
+            "prob": 10.0,
+            "fair_odds": 10.02
+          }
+        },
+        "xyc_total": 3.15,
+        "xyc_home": 1.27,
+        "xyc_away": 1.89,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 15.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 58.0,
+            "fair_odds": 1.72
+          },
+          "3.5": {
+            "prob": 38.2,
+            "fair_odds": 2.62
+          },
+          "4.5": {
+            "prob": 22.8,
+            "fair_odds": 4.39
+          },
+          "5.5": {
+            "prob": 12.5,
+            "fair_odds": 8.01
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-19",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "02/01/2027",
+      "time": "20:00",
+      "home_team": "Toulouse",
+      "away_team": "Angers",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.89,
+        "cpf_pct": 14.2,
+        "fc_h": 14.43,
+        "fd_h": 12.73,
+        "poss_h": 48,
+        "ppda_h": 11.2,
+        "fc_a": 11.5,
+        "fd_a": 12.52,
+        "poss_a": 40,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.89,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.7,
+        "xf_home": 13.9,
+        "xf_away": 11.8,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 59,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 80.9,
+            "fair_odds": 1.24
+          },
+          "22.5": {
+            "prob": 69.5,
+            "fair_odds": 1.44
+          },
+          "24.5": {
+            "prob": 56.2,
+            "fair_odds": 1.78
+          },
+          "26.5": {
+            "prob": 42.7,
+            "fair_odds": 2.34
+          }
+        },
+        "xyc_total": 3.68,
+        "xyc_home": 1.95,
+        "xyc_away": 1.73,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 14.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 67.0,
+            "fair_odds": 1.49
+          },
+          "3.5": {
+            "prob": 48.2,
+            "fair_odds": 2.08
+          },
+          "4.5": {
+            "prob": 31.7,
+            "fair_odds": 3.16
+          },
+          "5.5": {
+            "prob": 19.2,
+            "fair_odds": 5.21
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-20",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "02/01/2027",
+      "time": "20:00",
+      "home_team": "Troyes",
+      "away_team": "Rennes",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.89,
+        "cpf_pct": 14.2,
+        "fc_h": 12.09,
+        "fd_h": 13.94,
+        "poss_h": 56,
+        "ppda_h": 11.2,
+        "fc_a": 12.6,
+        "fd_a": 11.99,
+        "poss_a": 58,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.89,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.6,
+        "xf_home": 11.0,
+        "xf_away": 14.6,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 49,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 80.6,
+            "fair_odds": 1.24
+          },
+          "22.5": {
+            "prob": 69.1,
+            "fair_odds": 1.45
+          },
+          "24.5": {
+            "prob": 55.8,
+            "fair_odds": 1.79
+          },
+          "26.5": {
+            "prob": 42.2,
+            "fair_odds": 2.37
+          }
+        },
+        "xyc_total": 3.76,
+        "xyc_home": 1.53,
+        "xyc_away": 2.23,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 14.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 68.2,
+            "fair_odds": 1.47
+          },
+          "3.5": {
+            "prob": 49.6,
+            "fair_odds": 2.02
+          },
+          "4.5": {
+            "prob": 33.0,
+            "fair_odds": 3.03
+          },
+          "5.5": {
+            "prob": 20.3,
+            "fair_odds": 4.93
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-21",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "02/01/2027",
+      "time": "20:00",
+      "home_team": "Espanol",
+      "away_team": "Barcelona",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.74,
+        "cpf_pct": 18.4,
+        "fc_h": 14.34,
+        "fd_h": 13.33,
+        "poss_h": 46,
+        "ppda_h": 11.2,
+        "fc_a": 10.42,
+        "fd_a": 12.28,
+        "poss_a": 64,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.74,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.4,
+        "xf_home": 11.2,
+        "xf_away": 14.2,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 40,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 79.5,
+            "fair_odds": 1.26
+          },
+          "22.5": {
+            "prob": 67.6,
+            "fair_odds": 1.48
+          },
+          "24.5": {
+            "prob": 54.1,
+            "fair_odds": 1.85
+          },
+          "26.5": {
+            "prob": 40.5,
+            "fair_odds": 2.47
+          }
+        },
+        "xyc_total": 4.38,
+        "xyc_home": 2.05,
+        "xyc_away": 2.34,
+        "yc_ci_80": [
+          1,
+          8
+        ],
+        "card_per_foul": 17.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 76.3,
+            "fair_odds": 1.31
+          },
+          "3.5": {
+            "prob": 59.7,
+            "fair_odds": 1.67
+          },
+          "4.5": {
+            "prob": 43.2,
+            "fair_odds": 2.31
+          },
+          "5.5": {
+            "prob": 29.1,
+            "fair_odds": 3.43
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-22",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "02/01/2027",
+      "time": "20:30",
+      "home_team": "Sp Lisbon",
+      "away_team": "Santa Clara",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.09,
+        "cpf_pct": 17.4,
+        "fc_h": 13.06,
+        "fd_h": 12.69,
+        "poss_h": 57,
+        "ppda_h": 11.2,
+        "fc_a": 15.15,
+        "fd_a": 13.69,
+        "poss_a": 51,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.09,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 27.6,
+        "xf_home": 12.6,
+        "xf_away": 15.1,
+        "ci_80": [
+          20,
+          36
+        ],
+        "expected_poss_home": 59,
+        "ref_fpg": 26.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 88.2,
+            "fair_odds": 1.13
+          },
+          "22.5": {
+            "prob": 79.5,
+            "fair_odds": 1.26
+          },
+          "24.5": {
+            "prob": 68.3,
+            "fair_odds": 1.46
+          },
+          "26.5": {
+            "prob": 55.6,
+            "fair_odds": 1.8
+          }
+        },
+        "xyc_total": 5.01,
+        "xyc_home": 2.26,
+        "xyc_away": 2.75,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 18.1,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 85.2,
+            "fair_odds": 1.17
+          },
+          "3.5": {
+            "prob": 71.0,
+            "fair_odds": 1.41
+          },
+          "4.5": {
+            "prob": 54.4,
+            "fair_odds": 1.84
+          },
+          "5.5": {
+            "prob": 38.4,
+            "fair_odds": 2.6
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-23",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "03/01/2027",
+      "time": "11:30",
+      "home_team": "Inter",
+      "away_team": "Sassuolo",
+      "referee": "",
+      "inputs": {
+        "league_avg": 22.07,
+        "cpf_pct": 15.1,
+        "fc_h": 9.54,
+        "fd_h": 10.71,
+        "poss_h": 57,
+        "ppda_h": 11.2,
+        "fc_a": 10.56,
+        "fd_a": 12.14,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.07,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 20.0,
+        "xf_home": 10.0,
+        "xf_away": 9.9,
+        "ci_80": [
+          13,
+          27
+        ],
+        "expected_poss_home": 61,
+        "ref_fpg": 22.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 43.7,
+            "fair_odds": 2.29
+          },
+          "22.5": {
+            "prob": 30.0,
+            "fair_odds": 3.33
+          },
+          "24.5": {
+            "prob": 19.0,
+            "fair_odds": 5.26
+          },
+          "26.5": {
+            "prob": 11.2,
+            "fair_odds": 8.95
+          }
+        },
+        "xyc_total": 2.97,
+        "xyc_home": 1.44,
+        "xyc_away": 1.53,
+        "yc_ci_80": [
+          1,
+          5
+        ],
+        "card_per_foul": 14.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 55.1,
+            "fair_odds": 1.82
+          },
+          "3.5": {
+            "prob": 34.6,
+            "fair_odds": 2.89
+          },
+          "4.5": {
+            "prob": 19.4,
+            "fair_odds": 5.16
+          },
+          "5.5": {
+            "prob": 9.8,
+            "fair_odds": 10.18
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-24",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "03/01/2027",
+      "time": "13:00",
+      "home_team": "Villarreal",
+      "away_team": "Sevilla",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.74,
+        "cpf_pct": 18.4,
+        "fc_h": 12.33,
+        "fd_h": 12.24,
+        "poss_h": 55,
+        "ppda_h": 11.2,
+        "fc_a": 15.22,
+        "fd_a": 12.33,
+        "poss_a": 53,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.74,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 26.9,
+        "xf_home": 11.1,
+        "xf_away": 15.7,
+        "ci_80": [
+          19,
+          35
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 85.7,
+            "fair_odds": 1.17
+          },
+          "22.5": {
+            "prob": 75.9,
+            "fair_odds": 1.32
+          },
+          "24.5": {
+            "prob": 63.8,
+            "fair_odds": 1.57
+          },
+          "26.5": {
+            "prob": 50.6,
+            "fair_odds": 1.98
+          }
+        },
+        "xyc_total": 5.04,
+        "xyc_home": 2.17,
+        "xyc_away": 2.87,
+        "yc_ci_80": [
+          2,
+          9
+        ],
+        "card_per_foul": 18.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 82.7,
+            "fair_odds": 1.21
+          },
+          "3.5": {
+            "prob": 68.7,
+            "fair_odds": 1.46
+          },
+          "4.5": {
+            "prob": 53.3,
+            "fair_odds": 1.88
+          },
+          "5.5": {
+            "prob": 38.7,
+            "fair_odds": 2.58
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-25",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "03/01/2027",
+      "time": "14:00",
+      "home_team": "Chelsea",
+      "away_team": "Newcastle",
+      "referee": "C Kavanagh",
+      "inputs": {
+        "league_avg": 23.31,
+        "cpf_pct": 17.6,
+        "fc_h": 10.12,
+        "fd_h": 13.73,
+        "poss_h": 54,
+        "ppda_h": 11.2,
+        "fc_a": 11.89,
+        "fd_a": 11.43,
+        "poss_a": 49,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.22,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 24.0,
+        "xf_home": 9.7,
+        "xf_away": 14.3,
+        "ci_80": [
+          17,
+          31
+        ],
+        "expected_poss_home": 56,
+        "ref_fpg": 24.2,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 72.1,
+            "fair_odds": 1.39
+          },
+          "22.5": {
+            "prob": 58.5,
+            "fair_odds": 1.71
+          },
+          "24.5": {
+            "prob": 44.3,
+            "fair_odds": 2.26
+          },
+          "26.5": {
+            "prob": 31.2,
+            "fair_odds": 3.21
+          }
+        },
+        "xyc_total": 4.8,
+        "xyc_home": 1.97,
+        "xyc_away": 2.83,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 20.0,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 80.6,
+            "fair_odds": 1.24
+          },
+          "3.5": {
+            "prob": 65.6,
+            "fair_odds": 1.52
+          },
+          "4.5": {
+            "prob": 49.8,
+            "fair_odds": 2.01
+          },
+          "5.5": {
+            "prob": 35.3,
+            "fair_odds": 2.83
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-26",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "03/01/2027",
+      "time": "14:00",
+      "home_team": "Le Mans",
+      "away_team": "Lyon",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.89,
+        "cpf_pct": 14.2,
+        "fc_h": 14.33,
+        "fd_h": 11.51,
+        "poss_h": 49,
+        "ppda_h": 11.2,
+        "fc_a": 12.63,
+        "fd_a": 12.38,
+        "poss_a": 49,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.89,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.1,
+        "xf_home": 13.4,
+        "xf_away": 11.7,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 49,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 78.1,
+            "fair_odds": 1.28
+          },
+          "22.5": {
+            "prob": 65.9,
+            "fair_odds": 1.52
+          },
+          "24.5": {
+            "prob": 52.2,
+            "fair_odds": 1.92
+          },
+          "26.5": {
+            "prob": 38.6,
+            "fair_odds": 2.59
+          }
+        },
+        "xyc_total": 3.56,
+        "xyc_home": 2.05,
+        "xyc_away": 1.51,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 65.0,
+            "fair_odds": 1.54
+          },
+          "3.5": {
+            "prob": 45.9,
+            "fair_odds": 2.18
+          },
+          "4.5": {
+            "prob": 29.5,
+            "fair_odds": 3.39
+          },
+          "5.5": {
+            "prob": 17.5,
+            "fair_odds": 5.71
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-27",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "03/01/2027",
+      "time": "14:00",
+      "home_team": "Como",
+      "away_team": "Lecce",
+      "referee": "",
+      "inputs": {
+        "league_avg": 22.07,
+        "cpf_pct": 15.1,
+        "fc_h": 9.27,
+        "fd_h": 11.7,
+        "poss_h": 59,
+        "ppda_h": 11.2,
+        "fc_a": 13.01,
+        "fd_a": 10.17,
+        "poss_a": 51,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.07,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.8,
+        "xf_home": 8.0,
+        "xf_away": 13.8,
+        "ci_80": [
+          15,
+          29
+        ],
+        "expected_poss_home": 60,
+        "ref_fpg": 22.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 57.5,
+            "fair_odds": 1.74
+          },
+          "22.5": {
+            "prob": 43.2,
+            "fair_odds": 2.31
+          },
+          "24.5": {
+            "prob": 30.3,
+            "fair_odds": 3.31
+          },
+          "26.5": {
+            "prob": 19.7,
+            "fair_odds": 5.06
+          }
+        },
+        "xyc_total": 3.12,
+        "xyc_home": 1.08,
+        "xyc_away": 2.04,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 58.0,
+            "fair_odds": 1.72
+          },
+          "3.5": {
+            "prob": 37.6,
+            "fair_odds": 2.66
+          },
+          "4.5": {
+            "prob": 21.8,
+            "fair_odds": 4.6
+          },
+          "5.5": {
+            "prob": 11.4,
+            "fair_odds": 8.75
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-28",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "03/01/2027",
+      "time": "14:00",
+      "home_team": "Udinese",
+      "away_team": "Atalanta",
+      "referee": "",
+      "inputs": {
+        "league_avg": 22.07,
+        "cpf_pct": 15.1,
+        "fc_h": 10.55,
+        "fd_h": 11.85,
+        "poss_h": 47,
+        "ppda_h": 11.2,
+        "fc_a": 9.94,
+        "fd_a": 10.14,
+        "poss_a": 44,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.07,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 19.9,
+        "xf_home": 9.6,
+        "xf_away": 10.4,
+        "ci_80": [
+          13,
+          27
+        ],
+        "expected_poss_home": 51,
+        "ref_fpg": 22.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 43.4,
+            "fair_odds": 2.31
+          },
+          "22.5": {
+            "prob": 29.7,
+            "fair_odds": 3.37
+          },
+          "24.5": {
+            "prob": 18.8,
+            "fair_odds": 5.33
+          },
+          "26.5": {
+            "prob": 11.0,
+            "fair_odds": 9.1
+          }
+        },
+        "xyc_total": 2.95,
+        "xyc_home": 1.47,
+        "xyc_away": 1.47,
+        "yc_ci_80": [
+          1,
+          5
+        ],
+        "card_per_foul": 14.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 54.6,
+            "fair_odds": 1.83
+          },
+          "3.5": {
+            "prob": 34.1,
+            "fair_odds": 2.93
+          },
+          "4.5": {
+            "prob": 19.0,
+            "fair_odds": 5.27
+          },
+          "5.5": {
+            "prob": 9.6,
+            "fair_odds": 10.45
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-29",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "03/01/2027",
+      "time": "15:15",
+      "home_team": "Real Madrid",
+      "away_team": "Getafe",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.74,
+        "cpf_pct": 18.4,
+        "fc_h": 9.4,
+        "fd_h": 15.03,
+        "poss_h": 59,
+        "ppda_h": 11.2,
+        "fc_a": 14.55,
+        "fd_a": 12.44,
+        "poss_a": 47,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.74,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 26.1,
+        "xf_home": 9.1,
+        "xf_away": 17.0,
+        "ci_80": [
+          19,
+          34
+        ],
+        "expected_poss_home": 62,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 82.6,
+            "fair_odds": 1.21
+          },
+          "22.5": {
+            "prob": 71.7,
+            "fair_odds": 1.39
+          },
+          "24.5": {
+            "prob": 58.8,
+            "fair_odds": 1.7
+          },
+          "26.5": {
+            "prob": 45.4,
+            "fair_odds": 2.2
+          }
+        },
+        "xyc_total": 5.16,
+        "xyc_home": 1.88,
+        "xyc_away": 3.28,
+        "yc_ci_80": [
+          2,
+          9
+        ],
+        "card_per_foul": 19.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 83.6,
+            "fair_odds": 1.2
+          },
+          "3.5": {
+            "prob": 70.1,
+            "fair_odds": 1.43
+          },
+          "4.5": {
+            "prob": 54.9,
+            "fair_odds": 1.82
+          },
+          "5.5": {
+            "prob": 40.5,
+            "fair_odds": 2.47
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-30",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "03/01/2027",
+      "time": "15:30",
+      "home_team": "Moreirense",
+      "away_team": "Academico Viseu",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.09,
+        "cpf_pct": 17.4,
+        "fc_h": 13.05,
+        "fd_h": 14.47,
+        "poss_h": 41,
+        "ppda_h": 11.2,
+        "fc_a": 12.01,
+        "fd_a": 12.3,
+        "poss_a": 46,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.09,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.7,
+        "xf_home": 10.6,
+        "xf_away": 15.0,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 50,
+        "ref_fpg": 26.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 80.9,
+            "fair_odds": 1.24
+          },
+          "22.5": {
+            "prob": 69.4,
+            "fair_odds": 1.44
+          },
+          "24.5": {
+            "prob": 56.1,
+            "fair_odds": 1.78
+          },
+          "26.5": {
+            "prob": 42.6,
+            "fair_odds": 2.35
+          }
+        },
+        "xyc_total": 4.8,
+        "xyc_home": 1.91,
+        "xyc_away": 2.9,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 18.7,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 83.3,
+            "fair_odds": 1.2
+          },
+          "3.5": {
+            "prob": 68.2,
+            "fair_odds": 1.47
+          },
+          "4.5": {
+            "prob": 51.1,
+            "fair_odds": 1.96
+          },
+          "5.5": {
+            "prob": 35.2,
+            "fair_odds": 2.84
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-31",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "03/01/2027",
+      "time": "16:15",
+      "home_team": "Lille",
+      "away_team": "Strasbourg",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.89,
+        "cpf_pct": 14.2,
+        "fc_h": 11.56,
+        "fd_h": 14.08,
+        "poss_h": 45,
+        "ppda_h": 11.2,
+        "fc_a": 11.86,
+        "fd_a": 12.43,
+        "poss_a": 52,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.89,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.2,
+        "xf_home": 9.2,
+        "xf_away": 16.0,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 51,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 78.6,
+            "fair_odds": 1.27
+          },
+          "22.5": {
+            "prob": 66.5,
+            "fair_odds": 1.5
+          },
+          "24.5": {
+            "prob": 52.8,
+            "fair_odds": 1.89
+          },
+          "26.5": {
+            "prob": 39.3,
+            "fair_odds": 2.55
+          }
+        },
+        "xyc_total": 3.72,
+        "xyc_home": 1.39,
+        "xyc_away": 2.33,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 14.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 67.5,
+            "fair_odds": 1.48
+          },
+          "3.5": {
+            "prob": 48.8,
+            "fair_odds": 2.05
+          },
+          "4.5": {
+            "prob": 32.2,
+            "fair_odds": 3.11
+          },
+          "5.5": {
+            "prob": 19.6,
+            "fair_odds": 5.09
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-32",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "03/01/2027",
+      "time": "16:15",
+      "home_team": "Paris FC",
+      "away_team": "Le Havre",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.89,
+        "cpf_pct": 14.2,
+        "fc_h": 13.34,
+        "fd_h": 12.46,
+        "poss_h": 57,
+        "ppda_h": 11.2,
+        "fc_a": 14.88,
+        "fd_a": 14.76,
+        "poss_a": 47,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.89,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 29.7,
+        "xf_home": 15.3,
+        "xf_away": 14.4,
+        "ci_80": [
+          22,
+          38
+        ],
+        "expected_poss_home": 60,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 93.1,
+            "fair_odds": 1.07
+          },
+          "22.5": {
+            "prob": 87.1,
+            "fair_odds": 1.15
+          },
+          "24.5": {
+            "prob": 78.4,
+            "fair_odds": 1.27
+          },
+          "26.5": {
+            "prob": 67.6,
+            "fair_odds": 1.48
+          }
+        },
+        "xyc_total": 4.12,
+        "xyc_home": 2.32,
+        "xyc_away": 1.8,
+        "yc_ci_80": [
+          1,
+          7
+        ],
+        "card_per_foul": 13.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 73.1,
+            "fair_odds": 1.37
+          },
+          "3.5": {
+            "prob": 55.7,
+            "fair_odds": 1.8
+          },
+          "4.5": {
+            "prob": 39.0,
+            "fair_odds": 2.56
+          },
+          "5.5": {
+            "prob": 25.4,
+            "fair_odds": 3.94
+          }
+        }
+      }
+    },
+    {
+      "id": "E0-33",
+      "league_code": "E0",
+      "league_name": "لیگ برتر انگلیس",
+      "date": "03/01/2027",
+      "time": "16:30",
+      "home_team": "Man City",
+      "away_team": "Tottenham",
+      "referee": "A Madley",
+      "inputs": {
+        "league_avg": 23.31,
+        "cpf_pct": 17.3,
+        "fc_h": 11.66,
+        "fd_h": 13.14,
+        "poss_h": 57,
+        "ppda_h": 11.2,
+        "fc_a": 12.99,
+        "fd_a": 12.83,
+        "poss_a": 55,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.01,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 27.8,
+        "xf_home": 12.0,
+        "xf_away": 15.8,
+        "ci_80": [
+          20,
+          36
+        ],
+        "expected_poss_home": 55,
+        "ref_fpg": 24.0,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 88.6,
+            "fair_odds": 1.13
+          },
+          "22.5": {
+            "prob": 80.1,
+            "fair_odds": 1.25
+          },
+          "24.5": {
+            "prob": 69.1,
+            "fair_odds": 1.45
+          },
+          "26.5": {
+            "prob": 56.5,
+            "fair_odds": 1.77
+          }
+        },
+        "xyc_total": 4.41,
+        "xyc_home": 1.86,
+        "xyc_away": 2.54,
+        "yc_ci_80": [
+          1,
+          8
+        ],
+        "card_per_foul": 15.9,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 76.5,
+            "fair_odds": 1.31
+          },
+          "3.5": {
+            "prob": 60.1,
+            "fair_odds": 1.66
+          },
+          "4.5": {
+            "prob": 43.6,
+            "fair_odds": 2.29
+          },
+          "5.5": {
+            "prob": 29.5,
+            "fair_odds": 3.39
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-34",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "03/01/2027",
+      "time": "17:00",
+      "home_team": "Parma",
+      "away_team": "Napoli",
+      "referee": "",
+      "inputs": {
+        "league_avg": 22.07,
+        "cpf_pct": 15.1,
+        "fc_h": 11.05,
+        "fd_h": 13.01,
+        "poss_h": 36,
+        "ppda_h": 11.2,
+        "fc_a": 9.59,
+        "fd_a": 8.88,
+        "poss_a": 57,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.07,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 21.7,
+        "xf_home": 6.7,
+        "xf_away": 15.0,
+        "ci_80": [
+          15,
+          29
+        ],
+        "expected_poss_home": 39,
+        "ref_fpg": 22.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 56.4,
+            "fair_odds": 1.77
+          },
+          "22.5": {
+            "prob": 42.1,
+            "fair_odds": 2.38
+          },
+          "24.5": {
+            "prob": 29.2,
+            "fair_odds": 3.42
+          },
+          "26.5": {
+            "prob": 18.9,
+            "fair_odds": 5.28
+          }
+        },
+        "xyc_total": 3.12,
+        "xyc_home": 1.07,
+        "xyc_away": 2.05,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.4,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 58.1,
+            "fair_odds": 1.72
+          },
+          "3.5": {
+            "prob": 37.7,
+            "fair_odds": 2.66
+          },
+          "4.5": {
+            "prob": 21.8,
+            "fair_odds": 4.58
+          },
+          "5.5": {
+            "prob": 11.5,
+            "fair_odds": 8.72
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-35",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "03/01/2027",
+      "time": "17:30",
+      "home_team": "Malaga",
+      "away_team": "Elche",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.74,
+        "cpf_pct": 18.4,
+        "fc_h": 11.74,
+        "fd_h": 11.0,
+        "poss_h": 43,
+        "ppda_h": 11.2,
+        "fc_a": 13.11,
+        "fd_a": 13.5,
+        "poss_a": 50,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.74,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 24.1,
+        "xf_home": 10.7,
+        "xf_away": 13.4,
+        "ci_80": [
+          17,
+          31
+        ],
+        "expected_poss_home": 49,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 72.8,
+            "fair_odds": 1.37
+          },
+          "22.5": {
+            "prob": 59.4,
+            "fair_odds": 1.68
+          },
+          "24.5": {
+            "prob": 45.2,
+            "fair_odds": 2.21
+          },
+          "26.5": {
+            "prob": 32.0,
+            "fair_odds": 3.12
+          }
+        },
+        "xyc_total": 4.42,
+        "xyc_home": 1.97,
+        "xyc_away": 2.44,
+        "yc_ci_80": [
+          1,
+          8
+        ],
+        "card_per_foul": 18.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 76.7,
+            "fair_odds": 1.3
+          },
+          "3.5": {
+            "prob": 60.3,
+            "fair_odds": 1.66
+          },
+          "4.5": {
+            "prob": 43.8,
+            "fair_odds": 2.28
+          },
+          "5.5": {
+            "prob": 29.7,
+            "fair_odds": 3.37
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-36",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "03/01/2027",
+      "time": "17:30",
+      "home_team": "Santander",
+      "away_team": "Ath Bilbao",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.74,
+        "cpf_pct": 18.4,
+        "fc_h": 10.88,
+        "fd_h": 13.07,
+        "poss_h": 41,
+        "ppda_h": 11.2,
+        "fc_a": 12.87,
+        "fd_a": 11.03,
+        "poss_a": 57,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.74,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 24.7,
+        "xf_home": 7.5,
+        "xf_away": 17.3,
+        "ci_80": [
+          18,
+          32
+        ],
+        "expected_poss_home": 43,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 76.2,
+            "fair_odds": 1.31
+          },
+          "22.5": {
+            "prob": 63.5,
+            "fair_odds": 1.58
+          },
+          "24.5": {
+            "prob": 49.5,
+            "fair_odds": 2.02
+          },
+          "26.5": {
+            "prob": 36.1,
+            "fair_odds": 2.77
+          }
+        },
+        "xyc_total": 4.52,
+        "xyc_home": 1.44,
+        "xyc_away": 3.07,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 18.3,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 77.7,
+            "fair_odds": 1.29
+          },
+          "3.5": {
+            "prob": 61.7,
+            "fair_odds": 1.62
+          },
+          "4.5": {
+            "prob": 45.4,
+            "fair_odds": 2.2
+          },
+          "5.5": {
+            "prob": 31.1,
+            "fair_odds": 3.22
+          }
+        }
+      }
+    },
+    {
+      "id": "F1-37",
+      "league_code": "F1",
+      "league_name": "لیگ ۱ فرانسه",
+      "date": "03/01/2027",
+      "time": "19:45",
+      "home_team": "Lens",
+      "away_team": "Paris SG",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.89,
+        "cpf_pct": 14.2,
+        "fc_h": 12.43,
+        "fd_h": 12.6,
+        "poss_h": 58,
+        "ppda_h": 11.2,
+        "fc_a": 8.68,
+        "fd_a": 10.71,
+        "poss_a": 65,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.89,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 19.9,
+        "xf_home": 9.7,
+        "xf_away": 10.2,
+        "ci_80": [
+          14,
+          26
+        ],
+        "expected_poss_home": 46,
+        "ref_fpg": 24.9,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 43.4,
+            "fair_odds": 2.31
+          },
+          "22.5": {
+            "prob": 29.0,
+            "fair_odds": 3.45
+          },
+          "24.5": {
+            "prob": 17.8,
+            "fair_odds": 5.63
+          },
+          "26.5": {
+            "prob": 10.0,
+            "fair_odds": 10.05
+          }
+        },
+        "xyc_total": 2.9,
+        "xyc_home": 1.41,
+        "xyc_away": 1.49,
+        "yc_ci_80": [
+          1,
+          5
+        ],
+        "card_per_foul": 14.6,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 53.0,
+            "fair_odds": 1.89
+          },
+          "3.5": {
+            "prob": 33.2,
+            "fair_odds": 3.01
+          },
+          "4.5": {
+            "prob": 18.7,
+            "fair_odds": 5.33
+          },
+          "5.5": {
+            "prob": 9.7,
+            "fair_odds": 10.32
+          }
+        }
+      }
+    },
+    {
+      "id": "I1-38",
+      "league_code": "I1",
+      "league_name": "سری آ ایتالیا",
+      "date": "03/01/2027",
+      "time": "19:45",
+      "home_team": "Bologna",
+      "away_team": "Juventus",
+      "referee": "",
+      "inputs": {
+        "league_avg": 22.07,
+        "cpf_pct": 15.1,
+        "fc_h": 12.92,
+        "fd_h": 13.43,
+        "poss_h": 50,
+        "ppda_h": 11.2,
+        "fc_a": 10.72,
+        "fd_a": 9.5,
+        "poss_a": 56,
+        "ppda_a": 11.2,
+        "ref_fpg": 22.07,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 24.0,
+        "xf_home": 9.5,
+        "xf_away": 14.5,
+        "ci_80": [
+          17,
+          32
+        ],
+        "expected_poss_home": 47,
+        "ref_fpg": 22.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 71.2,
+            "fair_odds": 1.41
+          },
+          "22.5": {
+            "prob": 58.1,
+            "fair_odds": 1.72
+          },
+          "24.5": {
+            "prob": 44.7,
+            "fair_odds": 2.24
+          },
+          "26.5": {
+            "prob": 32.3,
+            "fair_odds": 3.1
+          }
+        },
+        "xyc_total": 3.36,
+        "xyc_home": 1.5,
+        "xyc_away": 1.86,
+        "yc_ci_80": [
+          1,
+          6
+        ],
+        "card_per_foul": 14.0,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 62.6,
+            "fair_odds": 1.6
+          },
+          "3.5": {
+            "prob": 42.5,
+            "fair_odds": 2.36
+          },
+          "4.5": {
+            "prob": 25.9,
+            "fair_odds": 3.87
+          },
+          "5.5": {
+            "prob": 14.3,
+            "fair_odds": 6.97
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-39",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "03/01/2027",
+      "time": "20:00",
+      "home_team": "Celta",
+      "away_team": "La Coruna",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.74,
+        "cpf_pct": 18.4,
+        "fc_h": 13.06,
+        "fd_h": 12.73,
+        "poss_h": 44,
+        "ppda_h": 11.2,
+        "fc_a": 12.07,
+        "fd_a": 12.4,
+        "poss_a": 42,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.74,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 25.2,
+        "xf_home": 11.9,
+        "xf_away": 13.2,
+        "ci_80": [
+          18,
+          33
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 78.6,
+            "fair_odds": 1.27
+          },
+          "22.5": {
+            "prob": 66.5,
+            "fair_odds": 1.5
+          },
+          "24.5": {
+            "prob": 52.8,
+            "fair_odds": 1.89
+          },
+          "26.5": {
+            "prob": 39.3,
+            "fair_odds": 2.55
+          }
+        },
+        "xyc_total": 4.42,
+        "xyc_home": 2.04,
+        "xyc_away": 2.38,
+        "yc_ci_80": [
+          1,
+          8
+        ],
+        "card_per_foul": 17.6,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 76.7,
+            "fair_odds": 1.3
+          },
+          "3.5": {
+            "prob": 60.3,
+            "fair_odds": 1.66
+          },
+          "4.5": {
+            "prob": 43.9,
+            "fair_odds": 2.28
+          },
+          "5.5": {
+            "prob": 29.7,
+            "fair_odds": 3.37
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-40",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "03/01/2027",
+      "time": "20:30",
+      "home_team": "Guimaraes",
+      "away_team": "Rio Ave",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.09,
+        "cpf_pct": 17.4,
+        "fc_h": 16.34,
+        "fd_h": 12.34,
+        "poss_h": 58,
+        "ppda_h": 11.2,
+        "fc_a": 12.34,
+        "fd_a": 13.97,
+        "poss_a": 37,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.09,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 30.3,
+        "xf_home": 20.6,
+        "xf_away": 9.7,
+        "ci_80": [
+          22,
+          39
+        ],
+        "expected_poss_home": 63,
+        "ref_fpg": 26.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 94.2,
+            "fair_odds": 1.06
+          },
+          "22.5": {
+            "prob": 88.8,
+            "fair_odds": 1.13
+          },
+          "24.5": {
+            "prob": 81.0,
+            "fair_odds": 1.23
+          },
+          "26.5": {
+            "prob": 70.8,
+            "fair_odds": 1.41
+          }
+        },
+        "xyc_total": 5.22,
+        "xyc_home": 3.55,
+        "xyc_away": 1.66,
+        "yc_ci_80": [
+          2,
+          9
+        ],
+        "card_per_foul": 17.2,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 86.9,
+            "fair_odds": 1.15
+          },
+          "3.5": {
+            "prob": 73.7,
+            "fair_odds": 1.36
+          },
+          "4.5": {
+            "prob": 57.8,
+            "fair_odds": 1.73
+          },
+          "5.5": {
+            "prob": 41.8,
+            "fair_odds": 2.39
+          }
+        }
+      }
+    },
+    {
+      "id": "SP1-41",
+      "league_code": "SP1",
+      "league_name": "لالیگا اسپانیا",
+      "date": "04/01/2027",
+      "time": "20:00",
+      "home_team": "Betis",
+      "away_team": "Alaves",
+      "referee": "",
+      "inputs": {
+        "league_avg": 24.74,
+        "cpf_pct": 18.4,
+        "fc_h": 9.72,
+        "fd_h": 11.86,
+        "poss_h": 50,
+        "ppda_h": 11.2,
+        "fc_a": 14.76,
+        "fd_a": 12.9,
+        "poss_a": 52,
+        "ppda_a": 11.2,
+        "ref_fpg": 24.74,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 24.3,
+        "xf_home": 8.5,
+        "xf_away": 15.8,
+        "ci_80": [
+          17,
+          32
+        ],
+        "expected_poss_home": 54,
+        "ref_fpg": 24.7,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 74.1,
+            "fair_odds": 1.35
+          },
+          "22.5": {
+            "prob": 60.9,
+            "fair_odds": 1.64
+          },
+          "24.5": {
+            "prob": 46.8,
+            "fair_odds": 2.14
+          },
+          "26.5": {
+            "prob": 33.5,
+            "fair_odds": 2.98
+          }
+        },
+        "xyc_total": 4.32,
+        "xyc_home": 1.57,
+        "xyc_away": 2.75,
+        "yc_ci_80": [
+          1,
+          8
+        ],
+        "card_per_foul": 17.8,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 75.6,
+            "fair_odds": 1.32
+          },
+          "3.5": {
+            "prob": 58.8,
+            "fair_odds": 1.7
+          },
+          "4.5": {
+            "prob": 42.3,
+            "fair_odds": 2.37
+          },
+          "5.5": {
+            "prob": 28.3,
+            "fair_odds": 3.54
+          }
+        }
+      }
+    },
+    {
+      "id": "P1-42",
+      "league_code": "P1",
+      "league_name": "لیگ برتر پرتغال",
+      "date": "04/01/2027",
+      "time": "20:15",
+      "home_team": "Estoril",
+      "away_team": "Maritimo",
+      "referee": "",
+      "inputs": {
+        "league_avg": 26.09,
+        "cpf_pct": 17.4,
+        "fc_h": 10.84,
+        "fd_h": 14.63,
+        "poss_h": 47,
+        "ppda_h": 11.2,
+        "fc_a": 14.88,
+        "fd_a": 13.05,
+        "poss_a": 49,
+        "ppda_a": 11.2,
+        "ref_fpg": 26.09,
+        "derby": false
+      },
+      "prediction": {
+        "xf_total": 27.5,
+        "xf_home": 9.4,
+        "xf_away": 18.1,
+        "ci_80": [
+          20,
+          36
+        ],
+        "expected_poss_home": 52,
+        "ref_fpg": 26.1,
+        "derby": false,
+        "tight_match": false,
+        "over_lines": {
+          "20.5": {
+            "prob": 87.8,
+            "fair_odds": 1.14
+          },
+          "22.5": {
+            "prob": 78.9,
+            "fair_odds": 1.27
+          },
+          "24.5": {
+            "prob": 67.6,
+            "fair_odds": 1.48
+          },
+          "26.5": {
+            "prob": 54.7,
+            "fair_odds": 1.83
+          }
+        },
+        "xyc_total": 4.95,
+        "xyc_home": 1.73,
+        "xyc_away": 3.22,
+        "yc_ci_80": [
+          2,
+          8
+        ],
+        "card_per_foul": 18.0,
+        "yc_over_lines": {
+          "2.5": {
+            "prob": 84.7,
+            "fair_odds": 1.18
+          },
+          "3.5": {
+            "prob": 70.3,
+            "fair_odds": 1.42
+          },
+          "4.5": {
+            "prob": 53.6,
+            "fair_odds": 1.87
+          },
+          "5.5": {
+            "prob": 37.6,
+            "fair_odds": 2.66
+          }
+        }
+      }
+    }
+  ],
   "completed_matches": [
     {
       "league_code": "E0",
